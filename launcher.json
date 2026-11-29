@@ -1,489 +1,282 @@
 {
- "version": 1,
- "updated": "2026-11-29",
- "spaces": [
-  {
-   "name": "VPS 总台",
-   "slug": "vps-zi-chan-guan-li",
-   "color": "#5B8DEF",
-   "mark": "VPS",
-   "cat": "常用",
-   "fav": true
-  },
-  {
-   "name": "API 与 AI 管理",
-   "slug": "api-yu-ai-guan-li",
-   "color": "#7C5CFC",
-   "mark": "API",
-   "cat": "常用",
-   "fav": true
-  },
-  {
-   "name": "薅羊毛",
-   "slug": "dian-zi-chan-pin-hao-yang-mao",
-   "color": "#FF9F43",
-   "mark": "羊毛",
-   "cat": "常用",
-   "fav": true
-  },
-  {
-   "name": "AV 个性化推荐",
-   "slug": "av-ge-xing-hua-tui-jian",
-   "color": "#FF5C7A",
-   "mark": "AV",
-   "cat": "常用",
-   "fav": true
-  },
-  {
-   "name": "Muse 宠物房",
-   "slug": "muse-chong-wu-fang",
-   "color": "#6366F1",
-   "mark": "宠物",
-   "cat": "内容创作",
-   "fav": false,
-   "added": "2026-11-18"
-  },
-  {
-   "name": "星核真3D小样",
-   "slug": "xing-he-zhen-3dxiao-yang",
-   "color": "#818CF8",
-   "mark": "小样",
-   "cat": "内容创作",
-   "fav": false,
-   "added": "2026-11-18"
-  },
-  {
-   "name": "3D 办公室",
-   "slug": "3d-ban-gong-shi",
-   "color": "#38B2AC",
-   "mark": "3D",
-   "cat": "日常总台",
-   "fav": false
-  },
-  {
-   "name": "搁置与未完成总览",
-   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan",
-   "color": "#9AA3B2",
-   "mark": "搁置",
-   "cat": "日常总台",
-   "fav": false
-  },
-  {
-   "name": "Telegram 管理看板",
-   "slug": "telegram-guan-li-kan-ban",
-   "color": "#37AEE2",
-   "mark": "TG",
-   "cat": "日常总台",
-   "fav": false
-  },
-  {
-   "name": "自慰记录看板",
-   "slug": "zi-wei-ji-lu-kan-ban",
-   "color": "#A55EEA",
-   "mark": "记录",
-   "cat": "日常总台",
-   "fav": false
-  },
-  {
-   "name": "捡垃圾情报站",
-   "slug": "jian-la-ji-qing-bao-zhan",
-   "color": "#26C281",
-   "mark": "捡漏",
-   "cat": "情报羊毛",
-   "fav": false
-  },
-  {
-   "name": "闲鱼蹲货看板",
-   "slug": "xian-yu-dun-huo-kan-ban",
-   "color": "#FF7B54",
-   "mark": "闲鱼",
-   "cat": "情报羊毛",
-   "fav": false
-  },
-  {
-   "name": "VPS 监控看板",
-   "slug": "vps-jian-kong-kan-ban",
-   "color": "#4BCFFA",
-   "mark": "监控",
-   "cat": "情报羊毛",
-   "fav": false
-  },
-  {
-   "name": "网名雷达",
-   "slug": "sherlock-kan-ban",
-   "color": "#FD79A8",
-   "mark": "雷达",
-   "cat": "情报羊毛",
-   "fav": false
-  },
-  {
-   "name": "HGhub Web 看板",
-   "slug": "hghub-web-kan-ban",
-   "color": "#F6B93B",
-   "mark": "HG",
-   "cat": "内容创作",
-   "fav": false
-  },
-  {
-   "name": "图片提示词库",
-   "slug": "tu-pian-ti-shi-ci-ku",
-   "color": "#6C5CE7",
-   "mark": "词库",
-   "cat": "内容创作",
-   "fav": false
-  },
-  {
-   "name": "无限画布",
-   "slug": "wu-xian-hua-bu",
-   "color": "#00CEC9",
-   "mark": "画布",
-   "cat": "内容创作",
-   "fav": false
-  },
-  {
-   "name": "云电脑出图台",
-   "slug": "yun-dian-nao-chu-tu-tai",
-   "color": "#74B9FF",
-   "mark": "出图",
-   "cat": "内容创作",
-   "fav": false
-  },
-  {
-   "name": "iOS 签名工具箱",
-   "slug": "ios-qian-ming-gong-ju-xiang",
-   "color": "#E17055",
-   "mark": "签名",
-   "cat": "工具调研",
-   "fav": false
-  },
-  {
-   "name": "Recent 案例拆解看板",
-   "slug": "recent-an-li-chai-jie-kan-ban",
-   "color": "#55E6C1",
-   "mark": "案例",
-   "cat": "工具调研",
-   "fav": false
-  },
-  {
-   "name": "Skills 管理器",
-   "slug": "skills-guan-li-qi",
-   "color": "#84CC16",
-   "mark": "技能",
-   "cat": "工具调研",
-   "fav": false,
-   "added": "2026-11-18"
-  },
-  {
-   "name": "找源技术调研",
-   "slug": "zhao-yuan-ji-shu-diao-yan",
-   "color": "#B8C2CC",
-   "mark": "找源",
-   "cat": "工具调研",
-   "fav": false
-  },
-  {
-   "name": "Apple TV 二手市场深度调查与购买决策",
-   "slug": "apple-tv",
-   "color": "#7A8699",
-   "mark": "TV",
-   "cat": "工具调研",
-   "fav": false
-  },
-  {
-   "name": "云GPU租用性价比调研",
-   "slug": "gpu",
-   "color": "#FDCB6E",
-   "mark": "GPU",
-   "cat": "工具调研",
-   "fav": false
-  },
-  {
-   "name": "多AI群聊空间",
-   "slug": "duo-aiqun-liao-kong-jian",
-   "color": "#6366F1",
-   "mark": "多A",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-19"
-  },
-  {
-   "name": "Grok Bot 还原",
-   "slug": "grok-bot-huan-yuan",
-   "color": "#84CC16",
-   "mark": "Gr",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-19"
-  },
-  {
-   "name": "Clash 看板",
-   "slug": "clash-kan-ban",
-   "color": "#818CF8",
-   "mark": "Cl",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-20"
-  },
-  {
-   "name": "四川话发音与谐音换调研究",
-   "slug": "si-chuan-hua-fa-yin-yu-xie-yin-huan-diao-yan-jiu",
-   "color": "#F472B6",
-   "mark": "四川",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-20"
-  },
-  {
-   "name": "预告标记对照样张",
-   "slug": "yu-gao-biao-ji-dui-zhao-yang-zhang",
-   "color": "#34D399",
-   "mark": "预告",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-20"
-  },
-  {
-   "name": "首页改版样张",
-   "slug": "shou-ye-gai-ban-yang-zhang",
-   "color": "#FBBF24",
-   "mark": "首页",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-21"
-  },
-  {
-   "name": "预告屏蔽根因调研",
-   "slug": "yu-gao-ping-bi-gen-yin-diao-yan",
-   "color": "#6366F1",
-   "mark": "预告",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-22"
-  },
-  {
-   "name": "家底图 · 动态看板",
-   "slug": "jia-di-tu-dong-tai-kan-ban",
-   "color": "#84CC16",
-   "mark": "家底",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-28"
-  },
-  {
-   "name": "Muse 办公室",
-   "slug": "man-you-ban-gong-shi",
-   "color": "#818CF8",
-   "mark": "Mu",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-28"
-  },
-  {
-   "name": "3D 办公室 · 公开快照",
-   "slug": "3d-ban-gong-shi-gong-kai-kuai-zhao",
-   "color": "#F472B6",
-   "mark": "3D",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "API 与 AI 管理 · 脱敏快照",
-   "slug": "api-yu-ai-guan-li-tuo-min-kuai-zhao",
-   "color": "#34D399",
-   "mark": "AP",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "AV 个性化推荐 · 私有快照",
-   "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao",
-   "color": "#FBBF24",
-   "mark": "AV",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "多AI群聊空间 · 公开快照",
-   "slug": "duo-aiqun-liao-kong-jian-gong-kai-kuai-zhao",
-   "color": "#6366F1",
-   "mark": "多A",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "搁置与未完成总览 · 公开快照",
-   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan-gong-kai-kuai-zhao",
-   "color": "#84CC16",
-   "mark": "搁置",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "薅羊毛 · 公开快照",
-   "slug": "hao-yang-mao-gong-kai-kuai-zhao",
-   "color": "#818CF8",
-   "mark": "薅羊",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "HGhub Web 看板 · 公开快照",
-   "slug": "hghub-web-kan-ban-gong-kai-kuai-zhao",
-   "color": "#F472B6",
-   "mark": "HG",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "iOS 签名工具箱 · 公开快照",
-   "slug": "ios-qian-ming-gong-ju-xiang-gong-kai-kuai-zhao",
-   "color": "#34D399",
-   "mark": "iO",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "捡垃圾情报站 · 公开快照",
-   "slug": "jian-la-ji-qing-bao-zhan-gong-kai-kuai-zhao",
-   "color": "#FBBF24",
-   "mark": "捡垃",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "Muse 办公室 · 公开快照",
-   "slug": "muse-ban-gong-shi-gong-kai-kuai-zhao",
-   "color": "#6366F1",
-   "mark": "Mu",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "Muse 宠物房 · 公开快照",
-   "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao",
-   "color": "#84CC16",
-   "mark": "Mu",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "Recent 案例拆解看板 · 公开快照",
-   "slug": "recent-an-li-chai-jie-kan-ban-gong-kai-kuai-zhao",
-   "color": "#818CF8",
-   "mark": "Re",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "Skills 管理器 · 公开快照",
-   "slug": "skills-guan-li-qi-gong-kai-kuai-zhao",
-   "color": "#F472B6",
-   "mark": "Sk",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "隧道探针",
-   "slug": "sui-dao-tan-zhen",
-   "color": "#34D399",
-   "mark": "隧道",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "Telegram 管理看板 · 脱敏快照",
-   "slug": "telegram-guan-li-kan-ban-tuo-min-kuai-zhao",
-   "color": "#FBBF24",
-   "mark": "Te",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "图片提示词库 · 私有快照",
-   "slug": "tu-pian-ti-shi-ci-ku-si-you-kuai-zhao",
-   "color": "#6366F1",
-   "mark": "图片",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "VPS 监控看板 · 脱敏快照",
-   "slug": "vps-jian-kong-kan-ban-tuo-min-kuai-zhao",
-   "color": "#84CC16",
-   "mark": "VP",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "VPS 总台 · 脱敏快照",
-   "slug": "vps-zong-tai-tuo-min-kuai-zhao",
-   "color": "#818CF8",
-   "mark": "VP",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "网名雷达 · 公开快照",
-   "slug": "wang-ming-lei-da-gong-kai-kuai-zhao",
-   "color": "#F472B6",
-   "mark": "网名",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "无限画布 · 公开快照",
-   "slug": "wu-xian-hua-bu-gong-kai-kuai-zhao",
-   "color": "#34D399",
-   "mark": "无限",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "闲鱼蹲货看板 · 公开快照",
-   "slug": "xian-yu-dun-huo-kan-ban-gong-kai-kuai-zhao",
-   "color": "#FBBF24",
-   "mark": "闲鱼",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "云电脑出图台 · 公开快照",
-   "slug": "yun-dian-nao-chu-tu-tai-gong-kai-kuai-zhao",
-   "color": "#6366F1",
-   "mark": "云电",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  },
-  {
-   "name": "自慰记录看板 · 私有快照",
-   "slug": "zi-wei-ji-lu-kan-ban-si-you-kuai-zhao",
-   "color": "#84CC16",
-   "mark": "自慰",
-   "cat": "日常总台",
-   "fav": false,
-   "added": "2026-11-29"
-  }
- ]
+  "version": 1,
+  "updated": "2026-11-29",
+  "spaces": [
+    {
+      "name": "VPS 总台",
+      "slug": "vps-zi-chan-guan-li",
+      "color": "#5B8DEF",
+      "mark": "VPS",
+      "cat": "常用",
+      "fav": true
+    },
+    {
+      "name": "API 与 AI 管理",
+      "slug": "api-yu-ai-guan-li",
+      "color": "#7C5CFC",
+      "mark": "API",
+      "cat": "常用",
+      "fav": true
+    },
+    {
+      "name": "薅羊毛",
+      "slug": "dian-zi-chan-pin-hao-yang-mao",
+      "color": "#FF9F43",
+      "mark": "羊毛",
+      "cat": "常用",
+      "fav": true
+    },
+    {
+      "name": "AV 个性化推荐",
+      "slug": "av-ge-xing-hua-tui-jian",
+      "color": "#FF5C7A",
+      "mark": "AV",
+      "cat": "常用",
+      "fav": true
+    },
+    {
+      "name": "Muse 宠物房",
+      "slug": "muse-chong-wu-fang",
+      "color": "#6366F1",
+      "mark": "宠物",
+      "cat": "内容创作",
+      "fav": false,
+      "added": "2026-11-18"
+    },
+    {
+      "name": "星核真3D小样",
+      "slug": "xing-he-zhen-3dxiao-yang",
+      "color": "#818CF8",
+      "mark": "小样",
+      "cat": "内容创作",
+      "fav": false,
+      "added": "2026-11-18"
+    },
+    {
+      "name": "3D 办公室",
+      "slug": "3d-ban-gong-shi",
+      "color": "#38B2AC",
+      "mark": "3D",
+      "cat": "日常总台",
+      "fav": false
+    },
+    {
+      "name": "搁置与未完成总览",
+      "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan",
+      "color": "#9AA3B2",
+      "mark": "搁置",
+      "cat": "日常总台",
+      "fav": false
+    },
+    {
+      "name": "Telegram 管理看板",
+      "slug": "telegram-guan-li-kan-ban",
+      "color": "#37AEE2",
+      "mark": "TG",
+      "cat": "日常总台",
+      "fav": false
+    },
+    {
+      "name": "自慰记录看板",
+      "slug": "zi-wei-ji-lu-kan-ban",
+      "color": "#A55EEA",
+      "mark": "记录",
+      "cat": "日常总台",
+      "fav": false
+    },
+    {
+      "name": "捡垃圾情报站",
+      "slug": "jian-la-ji-qing-bao-zhan",
+      "color": "#26C281",
+      "mark": "捡漏",
+      "cat": "情报羊毛",
+      "fav": false
+    },
+    {
+      "name": "闲鱼蹲货看板",
+      "slug": "xian-yu-dun-huo-kan-ban",
+      "color": "#FF7B54",
+      "mark": "闲鱼",
+      "cat": "情报羊毛",
+      "fav": false
+    },
+    {
+      "name": "VPS 监控看板",
+      "slug": "vps-jian-kong-kan-ban",
+      "color": "#4BCFFA",
+      "mark": "监控",
+      "cat": "情报羊毛",
+      "fav": false
+    },
+    {
+      "name": "网名雷达",
+      "slug": "sherlock-kan-ban",
+      "color": "#FD79A8",
+      "mark": "雷达",
+      "cat": "情报羊毛",
+      "fav": false
+    },
+    {
+      "name": "HGhub Web 看板",
+      "slug": "hghub-web-kan-ban",
+      "color": "#F6B93B",
+      "mark": "HG",
+      "cat": "内容创作",
+      "fav": false
+    },
+    {
+      "name": "图片提示词库",
+      "slug": "tu-pian-ti-shi-ci-ku",
+      "color": "#6C5CE7",
+      "mark": "词库",
+      "cat": "内容创作",
+      "fav": false
+    },
+    {
+      "name": "无限画布",
+      "slug": "wu-xian-hua-bu",
+      "color": "#00CEC9",
+      "mark": "画布",
+      "cat": "内容创作",
+      "fav": false
+    },
+    {
+      "name": "云电脑出图台",
+      "slug": "yun-dian-nao-chu-tu-tai",
+      "color": "#74B9FF",
+      "mark": "出图",
+      "cat": "内容创作",
+      "fav": false
+    },
+    {
+      "name": "iOS 签名工具箱",
+      "slug": "ios-qian-ming-gong-ju-xiang",
+      "color": "#E17055",
+      "mark": "签名",
+      "cat": "工具调研",
+      "fav": false
+    },
+    {
+      "name": "Recent 案例拆解看板",
+      "slug": "recent-an-li-chai-jie-kan-ban",
+      "color": "#55E6C1",
+      "mark": "案例",
+      "cat": "工具调研",
+      "fav": false
+    },
+    {
+      "name": "Skills 管理器",
+      "slug": "skills-guan-li-qi",
+      "color": "#84CC16",
+      "mark": "技能",
+      "cat": "工具调研",
+      "fav": false,
+      "added": "2026-11-18"
+    },
+    {
+      "name": "找源技术调研",
+      "slug": "zhao-yuan-ji-shu-diao-yan",
+      "color": "#B8C2CC",
+      "mark": "找源",
+      "cat": "工具调研",
+      "fav": false
+    },
+    {
+      "name": "Apple TV 二手市场深度调查与购买决策",
+      "slug": "apple-tv",
+      "color": "#7A8699",
+      "mark": "TV",
+      "cat": "工具调研",
+      "fav": false
+    },
+    {
+      "name": "云GPU租用性价比调研",
+      "slug": "gpu",
+      "color": "#FDCB6E",
+      "mark": "GPU",
+      "cat": "工具调研",
+      "fav": false
+    },
+    {
+      "name": "多AI群聊空间",
+      "slug": "duo-aiqun-liao-kong-jian",
+      "color": "#6366F1",
+      "mark": "多A",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-19"
+    },
+    {
+      "name": "Grok Bot 还原",
+      "slug": "grok-bot-huan-yuan",
+      "color": "#84CC16",
+      "mark": "Gr",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-19"
+    },
+    {
+      "name": "Clash 看板",
+      "slug": "clash-kan-ban",
+      "color": "#818CF8",
+      "mark": "Cl",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-20"
+    },
+    {
+      "name": "四川话发音与谐音换调研究",
+      "slug": "si-chuan-hua-fa-yin-yu-xie-yin-huan-diao-yan-jiu",
+      "color": "#F472B6",
+      "mark": "四川",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-20"
+    },
+    {
+      "name": "预告标记对照样张",
+      "slug": "yu-gao-biao-ji-dui-zhao-yang-zhang",
+      "color": "#34D399",
+      "mark": "预告",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-20"
+    },
+    {
+      "name": "首页改版样张",
+      "slug": "shou-ye-gai-ban-yang-zhang",
+      "color": "#FBBF24",
+      "mark": "首页",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-21"
+    },
+    {
+      "name": "预告屏蔽根因调研",
+      "slug": "yu-gao-ping-bi-gen-yin-diao-yan",
+      "color": "#6366F1",
+      "mark": "预告",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-22"
+    },
+    {
+      "name": "家底图 · 动态看板",
+      "slug": "jia-di-tu-dong-tai-kan-ban",
+      "color": "#84CC16",
+      "mark": "家底",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-28"
+    },
+    {
+      "name": "Muse 办公室",
+      "slug": "man-you-ban-gong-shi",
+      "color": "#818CF8",
+      "mark": "Mu",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-11-28"
+    }
+  ]
 }
