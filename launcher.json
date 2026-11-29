@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -277,6 +277,213 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-11-28"
+  },
+  {
+   "name": "3D 办公室 · 公开快照",
+   "slug": "3d-ban-gong-shi-gong-kai-kuai-zhao",
+   "color": "#F472B6",
+   "mark": "3D",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "API 与 AI 管理 · 脱敏快照",
+   "slug": "api-yu-ai-guan-li-tuo-min-kuai-zhao",
+   "color": "#34D399",
+   "mark": "AP",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "AV 个性化推荐 · 私有快照",
+   "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao",
+   "color": "#FBBF24",
+   "mark": "AV",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "多AI群聊空间 · 公开快照",
+   "slug": "duo-aiqun-liao-kong-jian-gong-kai-kuai-zhao",
+   "color": "#6366F1",
+   "mark": "多A",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "搁置与未完成总览 · 公开快照",
+   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan-gong-kai-kuai-zhao",
+   "color": "#84CC16",
+   "mark": "搁置",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "薅羊毛 · 公开快照",
+   "slug": "hao-yang-mao-gong-kai-kuai-zhao",
+   "color": "#818CF8",
+   "mark": "薅羊",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "HGhub Web 看板 · 公开快照",
+   "slug": "hghub-web-kan-ban-gong-kai-kuai-zhao",
+   "color": "#F472B6",
+   "mark": "HG",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "iOS 签名工具箱 · 公开快照",
+   "slug": "ios-qian-ming-gong-ju-xiang-gong-kai-kuai-zhao",
+   "color": "#34D399",
+   "mark": "iO",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "捡垃圾情报站 · 公开快照",
+   "slug": "jian-la-ji-qing-bao-zhan-gong-kai-kuai-zhao",
+   "color": "#FBBF24",
+   "mark": "捡垃",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "Muse 办公室 · 公开快照",
+   "slug": "muse-ban-gong-shi-gong-kai-kuai-zhao",
+   "color": "#6366F1",
+   "mark": "Mu",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "Muse 宠物房 · 公开快照",
+   "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao",
+   "color": "#84CC16",
+   "mark": "Mu",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "Recent 案例拆解看板 · 公开快照",
+   "slug": "recent-an-li-chai-jie-kan-ban-gong-kai-kuai-zhao",
+   "color": "#818CF8",
+   "mark": "Re",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "Skills 管理器 · 公开快照",
+   "slug": "skills-guan-li-qi-gong-kai-kuai-zhao",
+   "color": "#F472B6",
+   "mark": "Sk",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "隧道探针",
+   "slug": "sui-dao-tan-zhen",
+   "color": "#34D399",
+   "mark": "隧道",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "Telegram 管理看板 · 脱敏快照",
+   "slug": "telegram-guan-li-kan-ban-tuo-min-kuai-zhao",
+   "color": "#FBBF24",
+   "mark": "Te",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "图片提示词库 · 私有快照",
+   "slug": "tu-pian-ti-shi-ci-ku-si-you-kuai-zhao",
+   "color": "#6366F1",
+   "mark": "图片",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "VPS 监控看板 · 脱敏快照",
+   "slug": "vps-jian-kong-kan-ban-tuo-min-kuai-zhao",
+   "color": "#84CC16",
+   "mark": "VP",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "VPS 总台 · 脱敏快照",
+   "slug": "vps-zong-tai-tuo-min-kuai-zhao",
+   "color": "#818CF8",
+   "mark": "VP",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "网名雷达 · 公开快照",
+   "slug": "wang-ming-lei-da-gong-kai-kuai-zhao",
+   "color": "#F472B6",
+   "mark": "网名",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "无限画布 · 公开快照",
+   "slug": "wu-xian-hua-bu-gong-kai-kuai-zhao",
+   "color": "#34D399",
+   "mark": "无限",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "闲鱼蹲货看板 · 公开快照",
+   "slug": "xian-yu-dun-huo-kan-ban-gong-kai-kuai-zhao",
+   "color": "#FBBF24",
+   "mark": "闲鱼",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "云电脑出图台 · 公开快照",
+   "slug": "yun-dian-nao-chu-tu-tai-gong-kai-kuai-zhao",
+   "color": "#6366F1",
+   "mark": "云电",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
+  },
+  {
+   "name": "自慰记录看板 · 私有快照",
+   "slug": "zi-wei-ji-lu-kan-ban-si-you-kuai-zhao",
+   "color": "#84CC16",
+   "mark": "自慰",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-11-29"
   }
  ]
 }
