@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28 01:29",
+ "generated_at": "2026-11-29 01:26",
  "counts": {
-  "spaces": 34,
-  "sidebar": 7,
-  "skills_custom": 93,
-  "crons": 54,
-  "crons_high_freq": 16,
+  "spaces": 57,
+  "sidebar": 1,
+  "skills_custom": 94,
+  "crons": 56,
+  "crons_high_freq": 17,
   "goals_dirs": 65
  },
  "spaces": [
@@ -15,9 +15,19 @@
    "slug": "3d-ban-gong-shi"
   },
   {
+   "name": "3D 办公室 · 公开快照",
+   "placement": "library",
+   "slug": "3d-ban-gong-shi-gong-kai-kuai-zhao"
+  },
+  {
    "name": "API 与 AI 管理",
    "placement": "library",
    "slug": "api-yu-ai-guan-li"
+  },
+  {
+   "name": "API 与 AI 管理 · 脱敏快照",
+   "placement": "library",
+   "slug": "api-yu-ai-guan-li-tuo-min-kuai-zhao"
   },
   {
    "name": "Apple TV 二手市场深度调查与购买决策",
@@ -28,6 +38,11 @@
    "name": "AV 个性化推荐",
    "placement": "library",
    "slug": "av-ge-xing-hua-tui-jian"
+  },
+  {
+   "name": "AV 个性化推荐 · 私有快照",
+   "placement": "library",
+   "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao"
   },
   {
    "name": "Clash 看板",
@@ -41,13 +56,23 @@
   },
   {
    "name": "多AI群聊空间",
-   "placement": "sidebar",
+   "placement": "library",
    "slug": "duo-aiqun-liao-kong-jian"
+  },
+  {
+   "name": "多AI群聊空间 · 公开快照",
+   "placement": "library",
+   "slug": "duo-aiqun-liao-kong-jian-gong-kai-kuai-zhao"
   },
   {
    "name": "搁置与未完成总览",
    "placement": "library",
    "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan"
+  },
+  {
+   "name": "搁置与未完成总览 · 公开快照",
+   "placement": "library",
+   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan-gong-kai-kuai-zhao"
   },
   {
    "name": "云GPU租用性价比调研",
@@ -56,8 +81,13 @@
   },
   {
    "name": "Grok Bot 还原",
-   "placement": "sidebar",
+   "placement": "library",
    "slug": "grok-bot-huan-yuan"
+  },
+  {
+   "name": "薅羊毛 · 公开快照",
+   "placement": "library",
+   "slug": "hao-yang-mao-gong-kai-kuai-zhao"
   },
   {
    "name": "HGhub Web 看板",
@@ -65,19 +95,34 @@
    "slug": "hghub-web-kan-ban"
   },
   {
+   "name": "HGhub Web 看板 · 公开快照",
+   "placement": "library",
+   "slug": "hghub-web-kan-ban-gong-kai-kuai-zhao"
+  },
+  {
    "name": "iOS 签名工具箱",
    "placement": "library",
    "slug": "ios-qian-ming-gong-ju-xiang"
   },
   {
+   "name": "iOS 签名工具箱 · 公开快照",
+   "placement": "library",
+   "slug": "ios-qian-ming-gong-ju-xiang-gong-kai-kuai-zhao"
+  },
+  {
    "name": "家底图 · 动态看板",
-   "placement": "sidebar",
+   "placement": "library",
    "slug": "jia-di-tu-dong-tai-kan-ban"
   },
   {
    "name": "捡垃圾情报站",
    "placement": "library",
    "slug": "jian-la-ji-qing-bao-zhan"
+  },
+  {
+   "name": "捡垃圾情报站 · 公开快照",
+   "placement": "library",
+   "slug": "jian-la-ji-qing-bao-zhan-gong-kai-kuai-zhao"
   },
   {
    "name": "空间启动器",
@@ -90,14 +135,29 @@
    "slug": "man-you-ban-gong-shi"
   },
   {
+   "name": "Muse 办公室 · 公开快照",
+   "placement": "library",
+   "slug": "muse-ban-gong-shi-gong-kai-kuai-zhao"
+  },
+  {
    "name": "Muse 宠物房",
-   "placement": "sidebar",
+   "placement": "library",
    "slug": "muse-chong-wu-fang"
+  },
+  {
+   "name": "Muse 宠物房 · 公开快照",
+   "placement": "library",
+   "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao"
   },
   {
    "name": "Recent 案例拆解看板",
    "placement": "library",
    "slug": "recent-an-li-chai-jie-kan-ban"
+  },
+  {
+   "name": "Recent 案例拆解看板 · 公开快照",
+   "placement": "library",
+   "slug": "recent-an-li-chai-jie-kan-ban-gong-kai-kuai-zhao"
   },
   {
    "name": "网名雷达",
@@ -116,8 +176,18 @@
   },
   {
    "name": "Skills 管理器",
-   "placement": "sidebar",
+   "placement": "library",
    "slug": "skills-guan-li-qi"
+  },
+  {
+   "name": "Skills 管理器 · 公开快照",
+   "placement": "library",
+   "slug": "skills-guan-li-qi-gong-kai-kuai-zhao"
+  },
+  {
+   "name": "隧道探针",
+   "placement": "library",
+   "slug": "sui-dao-tan-zhen"
   },
   {
    "name": "Telegram 管理看板",
@@ -125,9 +195,19 @@
    "slug": "telegram-guan-li-kan-ban"
   },
   {
+   "name": "Telegram 管理看板 · 脱敏快照",
+   "placement": "library",
+   "slug": "telegram-guan-li-kan-ban-tuo-min-kuai-zhao"
+  },
+  {
    "name": "图片提示词库",
    "placement": "library",
    "slug": "tu-pian-ti-shi-ci-ku"
+  },
+  {
+   "name": "图片提示词库 · 私有快照",
+   "placement": "library",
+   "slug": "tu-pian-ti-shi-ci-ku-si-you-kuai-zhao"
   },
   {
    "name": "VPS 监控看板",
@@ -135,9 +215,24 @@
    "slug": "vps-jian-kong-kan-ban"
   },
   {
+   "name": "VPS 监控看板 · 脱敏快照",
+   "placement": "library",
+   "slug": "vps-jian-kong-kan-ban-tuo-min-kuai-zhao"
+  },
+  {
    "name": "VPS 总台",
    "placement": "library",
    "slug": "vps-zi-chan-guan-li"
+  },
+  {
+   "name": "VPS 总台 · 脱敏快照",
+   "placement": "library",
+   "slug": "vps-zong-tai-tuo-min-kuai-zhao"
+  },
+  {
+   "name": "网名雷达 · 公开快照",
+   "placement": "library",
+   "slug": "wang-ming-lei-da-gong-kai-kuai-zhao"
   },
   {
    "name": "无限画布",
@@ -145,13 +240,23 @@
    "slug": "wu-xian-hua-bu"
   },
   {
+   "name": "无限画布 · 公开快照",
+   "placement": "library",
+   "slug": "wu-xian-hua-bu-gong-kai-kuai-zhao"
+  },
+  {
    "name": "闲鱼蹲货看板",
    "placement": "library",
    "slug": "xian-yu-dun-huo-kan-ban"
   },
   {
+   "name": "闲鱼蹲货看板 · 公开快照",
+   "placement": "library",
+   "slug": "xian-yu-dun-huo-kan-ban-gong-kai-kuai-zhao"
+  },
+  {
    "name": "星核真3D小样",
-   "placement": "sidebar",
+   "placement": "library",
    "slug": "xing-he-zhen-3dxiao-yang"
   },
   {
@@ -170,6 +275,11 @@
    "slug": "yun-dian-nao-chu-tu-tai"
   },
   {
+   "name": "云电脑出图台 · 公开快照",
+   "placement": "library",
+   "slug": "yun-dian-nao-chu-tu-tai-gong-kai-kuai-zhao"
+  },
+  {
    "name": "找源技术调研",
    "placement": "library",
    "slug": "zhao-yuan-ji-shu-diao-yan"
@@ -178,386 +288,405 @@
    "name": "自慰记录看板",
    "placement": "library",
    "slug": "zi-wei-ji-lu-kan-ban"
+  },
+  {
+   "name": "自慰记录看板 · 私有快照",
+   "placement": "library",
+   "slug": "zi-wei-ji-lu-kan-ban-si-you-kuai-zhao"
   }
  ],
  "crons": [
   {
+   "cadence": "runonce",
+   "high_freq": false,
    "id": "akile-expiry-remind-early",
-   "title": "Akile Standard 到期提醒（提前3天）",
-   "cadence": "runonce",
    "per_day": 0,
-   "high_freq": false
+   "title": "Akile Standard 到期提醒（提前3天）"
   },
   {
+   "cadence": "runonce",
+   "high_freq": false,
    "id": "akile-expiry-remind-final",
-   "title": "Akile Standard 到期提醒（到期前一天）",
-   "cadence": "runonce",
    "per_day": 0,
-   "high_freq": false
+   "title": "Akile Standard 到期提醒（到期前一天）"
   },
   {
+   "cadence": "2h",
+   "high_freq": false,
    "id": "akile-market-monitor",
-   "title": "Akile 交易市场监控（性价比／移动／IP干净）",
-   "cadence": "2h",
    "per_day": 12,
-   "high_freq": false
+   "title": "Akile 交易市场监控（性价比／移动／IP干净）"
   },
   {
+   "cadence": "weekly",
+   "high_freq": false,
    "id": "api-ai-weekly-refresh",
-   "title": "API与AI管理每周刷新",
-   "cadence": "weekly",
    "per_day": 0.14,
-   "high_freq": false
+   "title": "API与AI管理每周刷新"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "av-daily-new-films-report",
-   "title": "AV面板每日上新汇报",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "AV面板每日上新汇报"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "av-daily-pending-drain",
-   "title": "AV 待判池每日清增量（防积压）",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "AV 待判池每日清增量（防积压）"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "av-daily-source-drain",
-   "title": "AV 待补源每日清补（抬能看数）",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "AV 待补源每日清补（抬能看数）"
   },
   {
+   "cadence": "weekly",
+   "high_freq": false,
    "id": "av-github-jav-weekly-watch",
-   "title": "GitHub JAV 项目周扫（挖接口／学逻辑）",
-   "cadence": "weekly",
    "per_day": 0.14,
-   "high_freq": false
+   "title": "GitHub JAV 项目周扫（挖接口／学逻辑）"
   },
   {
+   "cadence": "30m",
+   "high_freq": true,
    "id": "av-pipeline-heartbeat",
-   "title": "AV 管线心跳播报（结算后停）",
-   "cadence": "30m",
    "per_day": 48,
-   "high_freq": true
+   "title": "AV 管线心跳播报（结算后停）"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "av-reco-daily-refresh",
-   "title": "AV推荐每日刷新",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "AV推荐每日刷新"
   },
   {
+   "cadence": "weekly",
+   "high_freq": false,
    "id": "av-reco-weekly-deep",
-   "title": "AV推荐每周深挖",
-   "cadence": "weekly",
    "per_day": 0.14,
-   "high_freq": false
+   "title": "AV推荐每周深挖"
   },
   {
+   "cadence": "15m",
+   "high_freq": true,
    "id": "board-sync-event-dispatch",
-   "title": "看板同步事件调度（变化后自动触发受影响看板）",
-   "cadence": "15m",
    "per_day": 96,
-   "high_freq": true
+   "title": "看板同步事件调度（变化后自动触发受影响看板）"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "chat-title-daily-tidy",
-   "title": "对话标题每日智能整理",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "对话标题每日智能整理"
   },
   {
+   "cadence": "15m",
+   "high_freq": true,
    "id": "clouds666-market-monitor",
-   "title": "六六云二手市场监控（性价比／移动／IP干净）",
-   "cadence": "15m",
    "per_day": 96,
-   "high_freq": true
+   "title": "六六云二手市场监控（性价比／移动／IP干净）"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "deals-digest-morning",
-   "title": "国内优惠早间汇总",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "国内优惠早间汇总"
   },
   {
+   "cadence": "1h",
+   "high_freq": false,
    "id": "deals-hourly-scan",
-   "title": "国内优惠汇聚巡检（每小时）",
-   "cadence": "1h",
    "per_day": 24,
-   "high_freq": false
+   "title": "国内优惠汇聚巡检（每小时）"
   },
   {
+   "cadence": "2h",
+   "high_freq": false,
    "id": "dianzi-deals-daily-refresh",
-   "title": "电子产品好价刷新",
-   "cadence": "2h",
    "per_day": 12,
-   "high_freq": false
+   "title": "电子产品好价刷新"
   },
   {
-   "id": "fixed-egress-mihomo-watchdog",
-   "title": "固定出口看门狗（mihomo 自愈）",
    "cadence": "5m",
+   "high_freq": true,
+   "id": "fixed-egress-mihomo-watchdog",
    "per_day": 288,
-   "high_freq": true
+   "title": "固定出口看门狗（mihomo 自愈）"
   },
   {
+   "cadence": "15m",
+   "high_freq": true,
    "id": "fuckip-plan-monitor",
-   "title": "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
-   "cadence": "15m",
    "per_day": 96,
-   "high_freq": true
+   "title": "独角鲸云套餐监控（性价比／移动高速／IP-AI）"
   },
   {
+   "cadence": "2h",
+   "high_freq": false,
    "id": "gezhi-ledger-daily-refresh",
-   "title": "搁置总览台账刷新",
-   "cadence": "2h",
    "per_day": 12,
-   "high_freq": false
+   "title": "搁置总览台账刷新"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "giveaway-daily-entry",
-   "title": "自动抽奖每日报名",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "自动抽奖每日报名"
   },
   {
+   "cadence": "30m",
+   "high_freq": true,
    "id": "hghub-web-watchdog",
-   "title": "HGhub Web 服务自愈巡检",
-   "cadence": "30m",
    "per_day": 48,
-   "high_freq": true
+   "title": "HGhub Web 服务自愈巡检"
   },
   {
+   "cadence": "runonce",
+   "high_freq": false,
    "id": "hk-cmin2-expiry-remind",
-   "title": "香港CMIN2 到期提醒（提前2天）",
-   "cadence": "runonce",
    "per_day": 0,
-   "high_freq": false
+   "title": "香港CMIN2 到期提醒（提前2天）"
   },
   {
+   "cadence": "15m",
+   "high_freq": true,
    "id": "hk-cmin2-probe",
-   "title": "自建节点探针（断网提醒）",
-   "cadence": "15m",
    "per_day": 96,
-   "high_freq": true
+   "title": "自建节点探针（断网提醒）"
   },
   {
+   "cadence": "30m",
+   "high_freq": true,
+   "id": "homelab-board-data-push",
+   "per_day": 48,
+   "title": "家底图活数据自动推送"
+  },
+  {
+   "cadence": "15m",
+   "high_freq": true,
    "id": "invite-quota-change-alert",
-   "title": "邀请额度变化提醒",
-   "cadence": "15m",
    "per_day": 96,
-   "high_freq": true
+   "title": "邀请额度变化提醒"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "ios-signing-sources-daily-probe",
-   "title": "iOS软件源每日探活",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "iOS软件源每日探活"
   },
   {
+   "cadence": "weekly",
+   "high_freq": false,
    "id": "ios-signing-sources-weekly-recheck",
-   "title": "iOS软件源每周复检",
-   "cadence": "weekly",
    "per_day": 0.14,
-   "high_freq": false
+   "title": "iOS软件源每周复检"
   },
   {
+   "cadence": "2h",
+   "high_freq": false,
    "id": "jianlaji-intel-daily-refresh",
-   "title": "捡垃圾情报站刷新",
-   "cadence": "2h",
    "per_day": 12,
-   "high_freq": false
+   "title": "捡垃圾情报站刷新"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "launcher-audit-daily-refresh",
-   "title": "空间启动器自查数据每日刷新",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "空间启动器自查数据每日刷新"
   },
   {
+   "cadence": "15m",
+   "high_freq": true,
    "id": "lazycat-plan-monitor",
-   "title": "懒猫云套餐监控（家宽／移动高速／性价比）",
-   "cadence": "15m",
    "per_day": 96,
-   "high_freq": true
+   "title": "懒猫云套餐监控（家宽／移动高速／性价比）"
   },
   {
+   "cadence": "30m",
+   "high_freq": true,
    "id": "muse-boost-price-watch",
-   "title": "Muse 助力 16688 最低价监控",
-   "cadence": "30m",
    "per_day": 48,
-   "high_freq": true
+   "title": "Muse 助力 16688 最低价监控"
   },
   {
-   "id": "muse-usage-gist-push",
-   "title": "Muse 用量 Gist 推送（每15分钟）",
    "cadence": "15m",
+   "high_freq": true,
+   "id": "muse-usage-gist-push",
    "per_day": 96,
-   "high_freq": true
+   "title": "Muse 用量 Gist 推送（每15分钟）"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "museboost-daily-use",
-   "title": "MuseBoost 每日用一次助力次数",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "MuseBoost 每日用一次助力次数"
   },
   {
-   "id": "musepool-boost-hourly",
-   "title": "码池每小时加速",
    "cadence": "1h",
+   "high_freq": false,
+   "id": "musepool-boost-hourly",
    "per_day": 24,
-   "high_freq": false
+   "title": "码池每小时加速"
   },
   {
+   "cadence": "daily",
+   "high_freq": false,
    "id": "office-daily-refresh",
-   "title": "3D办公室每日同步",
-   "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
+   "title": "3D办公室每日同步"
   },
   {
-   "id": "promptlib-daily-refresh",
-   "title": "图片提示词库每日刷新",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "r18-library-weekly-refresh",
-   "title": "r18 本地库每周更新",
-   "cadence": "weekly",
-   "per_day": 0.14,
-   "high_freq": false
-  },
-  {
-   "id": "racknerd-round-watch",
-   "title": "RackNerd 黑五免费 VPS 新轮次盯哨",
-   "cadence": "10m",
-   "per_day": 144,
-   "high_freq": true
-  },
-  {
-   "id": "radar-daily-picks",
-   "title": "资源雷达每日精选筛分",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "recent-cases-daily-refresh",
-   "title": "Recent案例库每日刷新",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "revival-backup-daily",
-   "title": "复活包每日备份",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "roaming-office-daily-refresh",
-   "title": "漫游办公室每日刷新",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "sherlock-kan-ban-daily-status",
-   "title": "网名雷达每日状态",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "skills-manager-daily-refresh",
-   "title": "Skills 管理器每日刷新",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "telegram-daily-checkin",
-   "title": "电报机器人每日签到",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "telegram-kan-ban-refresh-daily",
-   "title": "Telegram 看板每日刷新",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "vps-assets-expiry-watch",
-   "title": "VPS 资产到期提醒",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "vps-assets-live-sync",
-   "title": "VPS 资产实时同步",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
-   "id": "vps-candidates-sync-30m",
-   "title": "VPS 候选套餐同步",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
-   "id": "xhs-index-watch",
-   "title": "小红书指数（山寨版）热度盯哨",
-   "cadence": "6h",
-   "per_day": 4,
-   "high_freq": false
-  },
-  {
-   "id": "xianyu-hat-monitor",
-   "title": "闲鱼侧绣礼帽监控（低于120）",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
-   "id": "xianyu-thinksmart-monitor",
-   "title": "闲鱼 ThinkSmart View 监控（个人闲置·150左右）",
-   "cadence": "2h",
-   "per_day": 12,
-   "high_freq": false
-  },
-  {
-   "id": "xiaodou-code-watch",
-   "title": "小豆邀请码抢码盯哨",
-   "cadence": "2m",
-   "per_day": 720,
-   "high_freq": true
-  },
-  {
-   "id": "yunamo-loc-cc-dec16-remind",
-   "title": "yunamo 免费 .loc.cc 域名领取提醒（12月16号）",
    "cadence": "runonce",
+   "high_freq": false,
+   "id": "office3d-continue-reminder-1129",
    "per_day": 0,
-   "high_freq": false
+   "title": "提醒继续看板映射任务（3D办公室隧道）"
+  },
+  {
+   "cadence": "20s",
+   "high_freq": true,
+   "id": "office3d-tunnel-cycle",
+   "per_day": 4320,
+   "title": "3D办公室隧道循环"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "promptlib-daily-refresh",
+   "per_day": 1,
+   "title": "图片提示词库每日刷新"
+  },
+  {
+   "cadence": "weekly",
+   "high_freq": false,
+   "id": "r18-library-weekly-refresh",
+   "per_day": 0.14,
+   "title": "r18 本地库每周更新"
+  },
+  {
+   "cadence": "10m",
+   "high_freq": true,
+   "id": "racknerd-round-watch",
+   "per_day": 144,
+   "title": "RackNerd 黑五免费 VPS 新轮次盯哨"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "radar-daily-picks",
+   "per_day": 1,
+   "title": "资源雷达每日精选筛分"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "recent-cases-daily-refresh",
+   "per_day": 1,
+   "title": "Recent案例库每日刷新"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "revival-backup-daily",
+   "per_day": 1,
+   "title": "复活包每日备份到 Google Drive"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "roaming-office-daily-refresh",
+   "per_day": 1,
+   "title": "漫游办公室每日刷新"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "sherlock-kan-ban-daily-status",
+   "per_day": 1,
+   "title": "网名雷达每日状态"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "skills-manager-daily-refresh",
+   "per_day": 1,
+   "title": "Skills 管理器每日刷新"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "telegram-daily-checkin",
+   "per_day": 1,
+   "title": "电报机器人每日签到"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "telegram-kan-ban-refresh-daily",
+   "per_day": 1,
+   "title": "Telegram 看板每日刷新"
+  },
+  {
+   "cadence": "daily",
+   "high_freq": false,
+   "id": "vps-assets-expiry-watch",
+   "per_day": 1,
+   "title": "VPS 资产到期提醒"
+  },
+  {
+   "cadence": "30m",
+   "high_freq": true,
+   "id": "vps-assets-live-sync",
+   "per_day": 48,
+   "title": "VPS 资产实时同步"
+  },
+  {
+   "cadence": "30m",
+   "high_freq": true,
+   "id": "vps-candidates-sync-30m",
+   "per_day": 48,
+   "title": "VPS 候选套餐同步"
+  },
+  {
+   "cadence": "6h",
+   "high_freq": false,
+   "id": "xhs-index-watch",
+   "per_day": 4,
+   "title": "小红书指数（山寨版）热度盯哨"
+  },
+  {
+   "cadence": "30m",
+   "high_freq": true,
+   "id": "xianyu-hat-monitor",
+   "per_day": 48,
+   "title": "闲鱼侧绣礼帽监控（低于120）"
+  },
+  {
+   "cadence": "2h",
+   "high_freq": false,
+   "id": "xianyu-thinksmart-monitor",
+   "per_day": 12,
+   "title": "闲鱼 ThinkSmart View 监控（个人闲置·150左右）"
+  },
+  {
+   "cadence": "runonce",
+   "high_freq": false,
+   "id": "yunamo-loc-cc-dec16-remind",
+   "per_day": 0,
+   "title": "yunamo 免费 .loc.cc 域名领取提醒（12月16号）"
   }
  ],
  "skills_custom": [
@@ -622,6 +751,7 @@
   "memory_scene_split",
   "monitor_alert_dedup",
   "motion-design",
+  "muse-board-mapping",
   "neat-freak",
   "oil-ui",
   "ponytail",
@@ -658,8 +788,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 22537,
-   "mtime": "2026-11-27"
+   "bytes": 23432,
+   "mtime": "2026-11-28"
   },
   {
    "name": "SOUL.md",
@@ -678,8 +808,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 21630,
-   "mtime": "2026-11-27"
+   "bytes": 25841,
+   "mtime": "2026-11-28"
   },
   {
    "name": "TOOLS.md",
@@ -688,9 +818,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 117,
-  "memory_files": 162,
-  "people_files": 77
+  "memory_md_lines": 121,
+  "memory_files": 173,
+  "people_files": 86
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -781,15 +911,16 @@
    "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
    "HGhub Web 服务自愈巡检",
    "自建节点探针（断网提醒）",
+   "家底图活数据自动推送",
    "邀请额度变化提醒",
    "懒猫云套餐监控（家宽／移动高速／性价比）",
    "Muse 助力 16688 最低价监控",
    "Muse 用量 Gist 推送（每15分钟）",
+   "3D办公室隧道循环",
    "RackNerd 黑五免费 VPS 新轮次盯哨",
    "VPS 资产实时同步",
    "VPS 候选套餐同步",
-   "闲鱼侧绣礼帽监控（低于120）",
-   "小豆邀请码抢码盯哨"
+   "闲鱼侧绣礼帽监控（低于120）"
   ],
   "note": "高频=每天跑48次以上（30分钟内一轮）"
  }
