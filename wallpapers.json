@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-11-28 09:34",
+ "build": "2026-11-29 09:30",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-11-28",
+   "title": "掠过海面",
+   "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-11-27",
    "title": "跨越时光的桥梁",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-21_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-21_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-11-20",
-   "title": "陶瓦屋顶下的梦",
-   "copyright": "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯 (© Siripong Kaewla-iad/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-20_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-20_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-20_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-20_1080x1920.jpg"
     ]
    }
   }
