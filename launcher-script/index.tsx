@@ -33,6 +33,9 @@ function App() {
           Widget.reloadAll()
         }}
       />
+      <Text font={11} foregroundStyle="#6E7688">
+        本脚本已接在线自动更新：新版发布后，Scripting 会在一天内自动把代码更新到最新版，不用再手动换文件。
+      </Text>
       <Spacer />
       <HStack>
         <Text font={11} foregroundStyle="#6E7688">
