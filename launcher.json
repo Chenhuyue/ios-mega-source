@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "spaces": [
     {
       "name": "VPS 总台",
@@ -277,6 +277,15 @@
       "cat": "日常总台",
       "fav": false,
       "added": "2026-11-28"
+    },
+    {
+      "name": "网站总目录",
+      "slug": "wang-zhan-zong-mu-lu",
+      "color": "#F472B6",
+      "mark": "网站",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-12-01"
     }
   ]
 }
