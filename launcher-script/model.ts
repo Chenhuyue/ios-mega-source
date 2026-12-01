@@ -26,6 +26,12 @@ export const BADGE_URLS = [
   "https://raw.githubusercontent.com/Chenhuyue/ios-mega-source/main/badges.json",
 ]
 
+export const WALLPAPER_URLS = [
+  "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/wallpapers.json",
+  "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/wallpapers.json",
+  "https://raw.githubusercontent.com/Chenhuyue/ios-mega-source/main/wallpapers.json",
+]
+
 export const ICON_BASE =
   "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/icons-png"
 
@@ -45,7 +51,11 @@ const MANUAL_AT_KEY = "launcher.manualAt.v1"
 const COUNT_KEY = "launcher.count.v1"
 const UPDATED_KEY = "launcher.updated.v1"
 const BADGES_KEY = "launcher.badges.v1"
+const WALLPAPER_KEY = "launcher.wallpaper.v1"
 const PAGES_KEY = "launcher.pages.v1"
+const ORDER_KEY = "launcher.order.v1"
+const HIDDEN_KEY = "launcher.hidden.v1"
+const EDIT_KEY = "launcher.edit.v1"
 
 export const FALLBACK: SpaceItem[] = [
   { name: "VPS 总台", slug: "vps-zi-chan-guan-li", color: "#5B8DEF", fav: true },
@@ -72,6 +82,15 @@ export const FALLBACK: SpaceItem[] = [
   { name: "找源技术调研", slug: "zhao-yuan-ji-shu-diao-yan", color: "#B8C2CC" },
   { name: "Apple TV 调研", slug: "apple-tv", color: "#7A8699" },
   { name: "云 GPU 调研", slug: "gpu", color: "#FDCB6E" },
+  { name: "多AI群聊空间", slug: "duo-aiqun-liao-kong-jian", color: "#6366F1", added: "2026-11-19" },
+  { name: "Grok Bot 还原", slug: "grok-bot-huan-yuan", color: "#84CC16", added: "2026-11-19" },
+  { name: "Clash 看板", slug: "clash-kan-ban", color: "#818CF8", added: "2026-11-20" },
+  { name: "四川话发音与谐音换调研究", slug: "si-chuan-hua-fa-yin-yu-xie-yin-huan-diao-yan-jiu", color: "#F472B6", added: "2026-11-20" },
+  { name: "预告标记对照样张", slug: "yu-gao-biao-ji-dui-zhao-yang-zhang", color: "#34D399", added: "2026-11-20" },
+  { name: "首页改版样张", slug: "shou-ye-gai-ban-yang-zhang", color: "#FBBF24", added: "2026-11-21" },
+  { name: "预告屏蔽根因调研", slug: "yu-gao-ping-bi-gen-yin-diao-yan", color: "#6366F1", added: "2026-11-22" },
+  { name: "家底图 · 动态看板", slug: "jia-di-tu-dong-tai-kan-ban", color: "#84CC16", added: "2026-11-28" },
+  { name: "Muse 办公室", slug: "man-you-ban-gong-shi", color: "#818CF8", added: "2026-11-28" },
 ]
 
 function byHitsDesc(list: SpaceItem[]): SpaceItem[] {
@@ -86,6 +105,80 @@ function sortedFavFirst(list: SpaceItem[]): SpaceItem[] {
   const favs = byHitsDesc(list.filter((x) => x.fav))
   const rest = byHitsDesc(list.filter((x) => !x.fav))
   return [...favs, ...rest]
+}
+
+// ---- 编辑态：手动顺序＋本机隐藏（只存本机 Storage，不回传、不动远程名单） ----
+
+export function getOrder(): string[] {
+  const o = Storage.get<string[]>(ORDER_KEY)
+  return Array.isArray(o) ? o.filter((s) => typeof s === "string") : []
+}
+
+export function getHidden(): string[] {
+  const h = Storage.get<string[]>(HIDDEN_KEY)
+  return Array.isArray(h) ? h.filter((s) => typeof s === "string") : []
+}
+
+export function getEdit(): boolean {
+  return Storage.get<boolean>(EDIT_KEY) === true
+}
+
+export function setEdit(on: boolean) {
+  Storage.set(EDIT_KEY, on)
+}
+
+/** 显示管线：手动顺序优先（表里没有的新卡按原序补到末尾），再滤掉本机隐藏。 */
+export function applyLocalPrefs(list: SpaceItem[]): SpaceItem[] {
+  const order = getOrder()
+  let out = list
+  if (order.length > 0) {
+    const pos = new Map(order.map((s, i) => [s, i] as const))
+    out = list
+      .map((x, i) => ({ x, i }))
+      .sort((a, b) => {
+        const pa = pos.has(a.x.slug) ? (pos.get(a.x.slug) as number) : order.length + a.i
+        const pb = pos.has(b.x.slug) ? (pos.get(b.x.slug) as number) : order.length + b.i
+        return pa - pb || a.i - b.i
+      })
+      .map((w) => w.x)
+  }
+  const hidden = getHidden()
+  if (hidden.length > 0) {
+    const hs = new Set(hidden)
+    out = out.filter((x) => !hs.has(x.slug))
+  }
+  return out
+}
+
+/** 同步读缓存名单并走完整显示管线（意图里算顺序/移动/计数用，不发网络请求）。 */
+export function visibleCachedSpaces(): SpaceItem[] {
+  const cached = Storage.get<SpaceItem[]>(SPACES_KEY)
+  const base = cached && cached.length > 0 ? cached : FALLBACK
+  return applyLocalPrefs(sortedFavFirst(base))
+}
+
+/** 把卡片在当前可见序列里前/后挪一位，整表存回（dir<0 向前，>0 向后）。 */
+export function moveSpace(slug: string, dir: number) {
+  const seq = visibleCachedSpaces()
+  const i = seq.findIndex((x) => x.slug === slug)
+  if (i < 0) return
+  const j = i + (dir < 0 ? -1 : 1)
+  if (j < 0 || j >= seq.length) return
+  const slugs = seq.map((x) => x.slug)
+  const tmp = slugs[i]
+  slugs[i] = slugs[j]
+  slugs[j] = tmp
+  Storage.set(ORDER_KEY, slugs)
+}
+
+/** 本机隐藏一张卡（可恢复：编辑态里「恢复全部」）。 */
+export function hideSpace(slug: string) {
+  const h = getHidden()
+  if (!h.includes(slug)) Storage.set(HIDDEN_KEY, [...h, slug])
+}
+
+export function unhideAll() {
+  Storage.set(HIDDEN_KEY, [])
 }
 
 /** 进名单 7 天内算新（面板与小组件的 NEW 标共用口径）。 */
@@ -166,6 +259,75 @@ export async function loadBadges(): Promise<BadgeMap> {
   return cached && typeof cached === "object" ? cached : {}
 }
 
+export type WallpaperInfo = {
+  date: string
+  title: string
+  landscape: string
+  portrait: string
+}
+
+/** 本地今天的日期串（YYYY-MM-DD），跟壁纸数据的 date 对齐用。 */
+export function todayString(): string {
+  const d = new Date()
+  const m = String(d.getMonth() + 1).padStart(2, "0")
+  const day = String(d.getDate()).padStart(2, "0")
+  return `${d.getFullYear()}-${m}-${day}`
+}
+
+/** 「12月1日 周一」——顶栏日期线，每天自动变。 */
+export function todayLabel(): string {
+  const d = new Date()
+  const wk = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"][d.getDay()]
+  return `${d.getMonth() + 1}月${d.getDate()}日 ${wk}`
+}
+
+async function fetchWallpaper(): Promise<WallpaperInfo | null> {
+  for (const url of WALLPAPER_URLS) {
+    const data = await withTimeout(
+      (async () => {
+        const res = await fetch(url)
+        if (!res.ok) return null
+        const json: any = await res.json()
+        const arr = json && json.wallpapers
+        if (!Array.isArray(arr) || arr.length === 0) return null
+        const today = todayString()
+        const pick = arr.find((x: any) => x && x.date === today) ?? arr[0]
+        if (!pick || !pick.urls) return null
+        // 自存图（jsDelivr）优先，Bing 原图兜底；urls 顺序：[cn.bing, www.bing, fastly自存, cdn自存]
+        const pickUrl = (list: any): string => {
+          if (!Array.isArray(list) || list.length === 0) return ""
+          if (pick.local && list.length > 2 && list[2]) return String(list[2])
+          return String(list[0])
+        }
+        const landscape = pickUrl(pick.urls.landscape)
+        const portrait = pickUrl(pick.urls.portrait)
+        if (!landscape && !portrait) return null
+        return {
+          date: String(pick.date ?? ""),
+          title: String(pick.title ?? ""),
+          landscape,
+          portrait,
+        } as WallpaperInfo
+      })(),
+      4000
+    )
+    if (data) return data
+  }
+  return null
+}
+
+/** 拉今日壁纸（每日由管线更新）；失败回退缓存，缓存也不是今天的就不用（宁可纯色底）。 */
+export async function loadWallpaper(): Promise<WallpaperInfo | null> {
+  const fresh = await fetchWallpaper()
+  if (fresh) {
+    Storage.set(WALLPAPER_KEY, fresh)
+    return fresh
+  }
+  const cached = Storage.get<WallpaperInfo>(WALLPAPER_KEY)
+  if (cached && cached.date === todayString() && (cached.landscape || cached.portrait)) return cached
+  return null
+}
+
 /** 拉最新名单（成功后写缓存）；失败回退缓存，再失败回退内置名单。 */
 export async function loadSpaces(): Promise<SpaceItem[]> {
   const got = await fetchList()
@@ -177,20 +339,17 @@ export async function loadSpaces(): Promise<SpaceItem[]> {
     Storage.set(SPACES_KEY, fresh)
     Storage.set(COUNT_KEY, fresh.length)
     if (got && got.updated) Storage.set(UPDATED_KEY, got.updated)
-    return sortedFavFirst(fresh)
+    return applyLocalPrefs(sortedFavFirst(fresh))
   }
   const cached = Storage.get<SpaceItem[]>(SPACES_KEY)
-  if (cached && cached.length > 0) return sortedFavFirst(cached)
+  if (cached && cached.length > 0) return applyLocalPrefs(sortedFavFirst(cached))
   Storage.set(COUNT_KEY, FALLBACK.length)
-  return FALLBACK
+  return applyLocalPrefs(sortedFavFirst(FALLBACK))
 }
 
-/** 同步读缓存名单（意图里算总页数用，不发网络请求）。 */
+/** 同步读可见卡片数（已扣掉本机隐藏；意图里算总页数用）。 */
 export function cachedCount(): number {
-  const n = Storage.get<number>(COUNT_KEY)
-  if (n && n > 0) return n
-  const cached = Storage.get<SpaceItem[]>(SPACES_KEY)
-  return cached && cached.length > 0 ? cached.length : FALLBACK.length
+  return visibleCachedSpaces().length
 }
 
 export function getPage(): number {

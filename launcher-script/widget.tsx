@@ -8,6 +8,7 @@ import {
   HStack,
   Image,
   Link,
+  Rectangle,
   RoundedRectangle,
   Spacer,
   Text,
@@ -15,19 +16,31 @@ import {
   Widget,
   ZStack,
 } from "scripting"
-import { NextPageIntent, PrevPageIntent } from "./app_intents"
+import {
+  HideSpaceIntent,
+  MoveSpaceIntent,
+  NextPageIntent,
+  PrevPageIntent,
+  ToggleEditIntent,
+  UnhideAllIntent,
+} from "./app_intents"
 import {
   BadgeMap,
   SpaceItem,
+  WallpaperInfo,
+  getEdit,
+  getHidden,
   getPage,
   iconURL,
   isNew,
   lastManualAt,
   loadBadges,
   loadSpaces,
+  loadWallpaper,
   setPage,
   setPages,
   spaceURL,
+  todayLabel,
 } from "./model"
 
 const BG = "#101218"
@@ -62,7 +75,7 @@ function MeiqiuMark() {
   )
 }
 
-function Header(total: number) {
+function Header(total: number, edit: boolean, wpTitle: string) {
   return (
     <HStack spacing={8}>
       <MeiqiuMark />
@@ -71,10 +84,22 @@ function Header(total: number) {
           空间启动器
         </Text>
         <Text font={9} foregroundStyle={SUB}>
-          常用排前面 · 自动轮播翻页
+          {edit
+            ? "编辑中 · 点箭头挪位，✕ 隐藏"
+            : `${todayLabel()} · 自动轮播${wpTitle ? ` · 今日壁纸「${wpTitle}」` : ""}`}
         </Text>
       </VStack>
       <Spacer />
+      {edit ? null : (
+        <Button intent={ToggleEditIntent(undefined)} buttonStyle="plain">
+          <ZStack frame={{ width: 40, height: 21 }}>
+            <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
+            <Text font={10} foregroundStyle="#C9D2E8">
+              编辑
+            </Text>
+          </ZStack>
+        </Button>
+      )}
       <ZStack frame={{ width: 76, height: 21 }}>
         <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
         <Text font={10} foregroundStyle="#C9D2E8">
@@ -82,6 +107,29 @@ function Header(total: number) {
         </Text>
       </ZStack>
     </HStack>
+  )
+}
+
+/** 每日壁纸底层：今日 Bing 壁纸压暗垫底；没拉到就纯色，跟旧版一模一样。 */
+function BgLayer(wp: WallpaperInfo | null, portrait: boolean) {
+  const w = Widget.displaySize.width > 0 ? Widget.displaySize.width : 380
+  const h = Widget.displaySize.height > 0 ? Widget.displaySize.height : 380
+  const url = wp ? (portrait ? wp.portrait || wp.landscape : wp.landscape || wp.portrait) : ""
+  return (
+    <ZStack frame={{ width: w, height: h }}>
+      <Rectangle fill={BG} frame={{ width: w, height: h }} />
+      {url ? (
+        <Image
+          imageUrl={url}
+          resizable={{ resizingMode: "stretch" }}
+          frame={{ width: w, height: h }}
+          width={w}
+          height={h}
+          placeholder={<Rectangle fill={BG} frame={{ width: w, height: h }} />}
+        />
+      ) : null}
+      {url ? <Rectangle fill="rgba(9,10,14,0.66)" frame={{ width: w, height: h }} /> : null}
+    </ZStack>
   )
 }
 
@@ -146,6 +194,53 @@ function Card(item: SpaceItem, showSlug: boolean, height: number, badges: BadgeM
   )
 }
 
+function ChipButton(intent: any, label: string, width: number, danger?: boolean) {
+  return (
+    <Button intent={intent} buttonStyle="plain">
+      <ZStack frame={{ width: width, height: 26 }}>
+        <RoundedRectangle
+          cornerRadius={999}
+          fill={danger ? "rgba(229,72,77,0.25)" : "rgba(255,255,255,0.12)"}
+        />
+        <Text font={11} fontWeight="semibold" foregroundStyle={danger ? "#FF9C9C" : "#E8EDFF"}>
+          {label}
+        </Text>
+      </ZStack>
+    </Button>
+  )
+}
+
+/** 编辑态卡片：不跳转，右侧 ‹ › 挪位、✕ 本机隐藏。 */
+function EditCard(item: SpaceItem, height: number) {
+  return (
+    <ZStack
+      frame={{ maxWidth: "infinity", height: height }}
+      background={<RoundedRectangle cornerRadius={12} fill={CARD} />}
+    >
+      <HStack spacing={6} padding={{ horizontal: 9 }} frame={{ maxWidth: "infinity" }}>
+        <ZStack frame={{ width: height - 18, height: height - 18 }}>
+          <RoundedRectangle cornerRadius={8} fill={item.color} />
+          <Image
+            imageUrl={iconURL(item.slug)}
+            resizable={{ resizingMode: "stretch" }}
+            frame={{ width: height - 18, height: height - 18 }}
+            width={height - 18}
+            height={height - 18}
+            placeholder={<RoundedRectangle cornerRadius={8} fill={item.color} />}
+          />
+        </ZStack>
+        <Text font={12} fontWeight="semibold" foregroundStyle="#F2F5FF">
+          {item.name}
+        </Text>
+        <Spacer />
+        {ChipButton(MoveSpaceIntent({ slug: item.slug, dir: -1 }), "‹", 24)}
+        {ChipButton(MoveSpaceIntent({ slug: item.slug, dir: 1 }), "›", 24)}
+        {ChipButton(HideSpaceIntent({ slug: item.slug }), "✕", 24, true)}
+      </HStack>
+    </ZStack>
+  )
+}
+
 function EmptyCard(height: number) {
   return (
     <ZStack
@@ -159,12 +254,57 @@ function EmptyCard(height: number) {
   )
 }
 
-function Pager(page: number, pages: number) {
+function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) {
   const dots = Array.from({ length: pages }, (_, i) => (i === page ? "●" : "○")).join(" ")
+  if (edit) {
+    return (
+      <HStack spacing={8}>
+        <Button intent={ToggleEditIntent(undefined)} buttonStyle="plain">
+          <ZStack frame={{ width: 52, height: 24 }}>
+            <RoundedRectangle cornerRadius={999} fill="#3B82F6" />
+            <Text font={11} fontWeight="bold" foregroundStyle="#FFFFFF">
+              完成
+            </Text>
+          </ZStack>
+        </Button>
+        {hiddenCount > 0 ? (
+          <Button intent={UnhideAllIntent(undefined)} buttonStyle="plain">
+            <ZStack frame={{ width: 118, height: 24 }}>
+              <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
+              <Text font={10} foregroundStyle="#E8EDFF">
+                {`已隐藏 ${hiddenCount} 张 · 恢复`}
+              </Text>
+            </ZStack>
+          </Button>
+        ) : (
+          <Text font={10} foregroundStyle={SUB}>
+            {`第 ${page + 1} / ${pages} 页`}
+          </Text>
+        )}
+        <Spacer />
+        <Button intent={PrevPageIntent(undefined)} buttonStyle="plain">
+          <ZStack frame={{ width: 62, height: 24 }}>
+            <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
+            <Text font={11} foregroundStyle="#E8EDFF">
+              ‹ 上页
+            </Text>
+          </ZStack>
+        </Button>
+        <Button intent={NextPageIntent(undefined)} buttonStyle="plain">
+          <ZStack frame={{ width: 62, height: 24 }}>
+            <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
+            <Text font={11} foregroundStyle="#E8EDFF">
+              下页 ›
+            </Text>
+          </ZStack>
+        </Button>
+      </HStack>
+    )
+  }
   return (
     <HStack spacing={8}>
       <Text font={10} foregroundStyle={SUB}>
-        {`第 ${page + 1} / ${pages} 页 · v1.2.0`}
+        {`第 ${page + 1} / ${pages} 页 · v1.4.0`}
       </Text>
       <Spacer />
       <Text font={9} foregroundStyle={SUB}>
@@ -191,83 +331,162 @@ function Pager(page: number, pages: number) {
   )
 }
 
-function LargeView(spaces: SpaceItem[], page: number, pages: number, badges: BadgeMap) {
+function LargeView(
+  spaces: SpaceItem[],
+  page: number,
+  pages: number,
+  badges: BadgeMap,
+  edit: boolean,
+  hiddenCount: number,
+  wpTitle: string
+) {
   const per = 8
   const items = spaces.slice(page * per, page * per + per)
   const rows: SpaceItem[][] = []
   for (let i = 0; i < items.length; i += 2) rows.push(items.slice(i, i + 2))
+  const cell = (it: SpaceItem) => (edit ? EditCard(it, 54) : Card(it, true, 54, badges))
   return (
-    <VStack alignment="leading" spacing={8} padding={13} background={BG}>
-      {Header(spaces.length)}
+    <VStack
+      alignment="leading"
+      spacing={8}
+      padding={13}
+      frame={{ maxWidth: "infinity", maxHeight: "infinity" }}
+    >
+      {Header(spaces.length, edit, wpTitle)}
       {rows.map((row) => (
         <HStack spacing={8}>
-          {Card(row[0], true, 54, badges)}
-          {row[1] ? Card(row[1], true, 54, badges) : EmptyCard(54)}
+          {cell(row[0])}
+          {row[1] ? cell(row[1]) : EmptyCard(54)}
         </HStack>
       ))}
       <Spacer />
-      {Pager(page, pages)}
+      {Pager(page, pages, edit, hiddenCount)}
     </VStack>
   )
 }
 
-function MediumView(spaces: SpaceItem[], page: number, pages: number, badges: BadgeMap) {
+function MediumView(
+  spaces: SpaceItem[],
+  page: number,
+  pages: number,
+  badges: BadgeMap,
+  edit: boolean,
+  hiddenCount: number,
+  wpTitle: string
+) {
   const per = 4
   const items = spaces.slice(page * per, page * per + per)
   const rows: SpaceItem[][] = []
   for (let i = 0; i < items.length; i += 2) rows.push(items.slice(i, i + 2))
+  const cell = (it: SpaceItem) => (edit ? EditCard(it, 46) : Card(it, false, 46, badges))
   return (
-    <VStack alignment="leading" spacing={8} padding={12} background={BG}>
-      {Header(spaces.length)}
+    <VStack
+      alignment="leading"
+      spacing={8}
+      padding={12}
+      frame={{ maxWidth: "infinity", maxHeight: "infinity" }}
+    >
+      {Header(spaces.length, edit, wpTitle)}
       {rows.map((row) => (
         <HStack spacing={8}>
-          {Card(row[0], false, 46, badges)}
-          {row[1] ? Card(row[1], false, 46, badges) : EmptyCard(46)}
+          {cell(row[0])}
+          {row[1] ? cell(row[1]) : EmptyCard(46)}
         </HStack>
       ))}
       <Spacer />
-      {Pager(page, pages)}
+      {Pager(page, pages, edit, hiddenCount)}
     </VStack>
   )
 }
 
-function SmallView(spaces: SpaceItem[], page: number, pages: number) {
+function SmallView(
+  spaces: SpaceItem[],
+  page: number,
+  pages: number,
+  edit: boolean,
+  hiddenCount: number,
+  badges: BadgeMap
+) {
   const per = 4
   const items = spaces.slice(page * per, page * per + per)
+  const rowIcon = (item: SpaceItem) => (
+    <ZStack frame={{ width: 24, height: 24 }}>
+      <RoundedRectangle cornerRadius={6} fill={item.color} />
+      <Image
+        imageUrl={iconURL(item.slug)}
+        resizable={{ resizingMode: "stretch" }}
+        frame={{ width: 24, height: 24 }}
+        width={24}
+        height={24}
+        placeholder={<RoundedRectangle cornerRadius={6} fill={item.color} />}
+      />
+    </ZStack>
+  )
   return (
-    <VStack alignment="leading" spacing={7} padding={11} background={BG}>
+    <VStack
+      alignment="leading"
+      spacing={7}
+      padding={11}
+      frame={{ maxWidth: "infinity", maxHeight: "infinity" }}
+    >
       <HStack spacing={6}>
         <MeiqiuMark />
         <Text font={12} fontWeight="bold" foregroundStyle="#F5F7FF">
           空间启动器
         </Text>
+        <Spacer />
+        <Button intent={ToggleEditIntent(undefined)} buttonStyle="plain">
+          <Text font={10} fontWeight="semibold" foregroundStyle={edit ? "#6FB1FF" : SUB}>
+            {edit ? "完成" : "编辑"}
+          </Text>
+        </Button>
       </HStack>
-      {items.map((item) => (
-        <Link url={spaceURL(item.slug)}>
-          <HStack spacing={7}>
-            <ZStack frame={{ width: 24, height: 24 }}>
-              <RoundedRectangle cornerRadius={6} fill={item.color} />
-              <Image
-                imageUrl={iconURL(item.slug)}
-                resizable={{ resizingMode: "stretch" }}
-                frame={{ width: 24, height: 24 }}
-                width={24}
-                height={24}
-                placeholder={<RoundedRectangle cornerRadius={6} fill={item.color} />}
-              />
-            </ZStack>
+      {items.map((item) =>
+        edit ? (
+          <HStack spacing={5}>
+            {rowIcon(item)}
             <Text font={11} foregroundStyle="#EDF1FF">
               {item.name}
             </Text>
-            {isNew(item) ? <Circle fill="#E5484D" frame={{ width: 5, height: 5 }} /> : null}
             <Spacer />
+            {ChipButton(MoveSpaceIntent({ slug: item.slug, dir: -1 }), "‹", 20)}
+            {ChipButton(MoveSpaceIntent({ slug: item.slug, dir: 1 }), "›", 20)}
+            {ChipButton(HideSpaceIntent({ slug: item.slug }), "✕", 20, true)}
           </HStack>
-        </Link>
-      ))}
+        ) : (
+          <Link url={spaceURL(item.slug)}>
+            <HStack spacing={7}>
+              {rowIcon(item)}
+              <Text font={11} foregroundStyle="#EDF1FF">
+                {item.name}
+              </Text>
+              {isNew(item) ? <Circle fill="#E5484D" frame={{ width: 5, height: 5 }} /> : null}
+              <Spacer />
+              {badges[item.slug] ? (
+                <Text
+                  font={8}
+                  fontWeight="semibold"
+                  foregroundStyle={badges[item.slug].hot ? "#FF8A8A" : "#D8C58F"}
+                >
+                  {badges[item.slug].text}
+                </Text>
+              ) : null}
+            </HStack>
+          </Link>
+        )
+      )}
       <Spacer />
-      <Text font={9} foregroundStyle={SUB}>
-        {`第 ${page + 1} / ${pages} 页 · 自动轮播`}
-      </Text>
+      {edit && hiddenCount > 0 ? (
+        <Button intent={UnhideAllIntent(undefined)} buttonStyle="plain">
+          <Text font={9} foregroundStyle="#6FB1FF">
+            {`已隐藏 ${hiddenCount} 张 · 点此恢复全部`}
+          </Text>
+        </Button>
+      ) : (
+        <Text font={9} foregroundStyle={SUB}>
+          {`第 ${page + 1} / ${pages} 页 · 自动轮播`}
+        </Text>
+      )}
     </VStack>
   )
 }
@@ -290,29 +509,52 @@ async function main() {
   } catch {
     badges = {}
   }
+  let wp: WallpaperInfo | null = null
+  try {
+    wp = await loadWallpaper()
+  } catch {
+    wp = null
+  }
+  const wpTitle = wp ? wp.title : ""
+
+  const edit = getEdit()
+  const hiddenCount = getHidden().length
 
   const per = perPageForFamily()
   const pages = Math.max(1, Math.ceil(spaces.length / per))
   setPages(pages)
 
-  // 页码决定：手动翻页后 90 秒内听用户的；其余时候每次刷新自动轮播一页。
+  // 页码决定：手动翻页后 90 秒内听用户的；编辑中不轮播；其余时候每次刷新自动轮播一页。
   let page = getPage() % pages
-  if (Date.now() - lastManualAt() > MANUAL_HOLD_MS) {
+  if (!edit && Date.now() - lastManualAt() > MANUAL_HOLD_MS) {
     page = (page + 1) % pages
     setPage(page)
   }
 
+  const portrait = Widget.family === "systemSmall"
+  const withBg = (content: any) => (
+    <ZStack>
+      {BgLayer(wp, portrait)}
+      {content}
+    </ZStack>
+  )
   try {
     switch (Widget.family) {
       case "systemMedium":
-        Widget.present(MediumView(spaces, page, pages, badges), { reloadPolicy })
+        Widget.present(withBg(MediumView(spaces, page, pages, badges, edit, hiddenCount, wpTitle)), {
+          reloadPolicy,
+        })
         break
       case "systemSmall":
-        Widget.present(SmallView(spaces, page, pages), { reloadPolicy })
+        Widget.present(withBg(SmallView(spaces, page, pages, edit, hiddenCount, badges)), {
+          reloadPolicy,
+        })
         break
       case "systemLarge":
       case "systemExtraLarge":
-        Widget.present(LargeView(spaces, page, pages, badges), { reloadPolicy })
+        Widget.present(withBg(LargeView(spaces, page, pages, badges, edit, hiddenCount, wpTitle)), {
+          reloadPolicy,
+        })
         break
       default:
         Widget.present(
