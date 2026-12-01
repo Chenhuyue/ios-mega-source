@@ -248,6 +248,12 @@ async function fetchBadges(): Promise<BadgeMap | null> {
   return null
 }
 
+/** 同步读缓存角标（不发网络请求；组件先画缓存、新数据下轮再上）。 */
+export function cachedBadges(): BadgeMap {
+  const cached = Storage.get<BadgeMap>(BADGES_KEY)
+  return cached && typeof cached === "object" ? cached : {}
+}
+
 /** 拉状态角标（成功后写缓存）；失败回退缓存，再失败为空。 */
 export async function loadBadges(): Promise<BadgeMap> {
   const fresh = await fetchBadges()

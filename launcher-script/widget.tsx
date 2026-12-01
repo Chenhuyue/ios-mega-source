@@ -28,6 +28,7 @@ import {
   BadgeMap,
   SpaceItem,
   WallpaperInfo,
+  cachedBadges,
   getEdit,
   getHidden,
   getPage,
@@ -41,6 +42,7 @@ import {
   setPages,
   spaceURL,
   todayLabel,
+  visibleCachedSpaces,
 } from "./model"
 
 const BG = "#101218"
@@ -286,7 +288,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
         )}
         <Spacer />
         <Button intent={PrevPageIntent(undefined)} buttonStyle="plain">
-          <ZStack frame={{ width: 62, height: 24 }}>
+          <ZStack frame={{ width: 80, height: 34 }}>
             <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
             <Text font={11} foregroundStyle="#E8EDFF">
               ‹ 上页
@@ -294,7 +296,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
           </ZStack>
         </Button>
         <Button intent={NextPageIntent(undefined)} buttonStyle="plain">
-          <ZStack frame={{ width: 62, height: 24 }}>
+          <ZStack frame={{ width: 80, height: 34 }}>
             <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
             <Text font={11} foregroundStyle="#E8EDFF">
               下页 ›
@@ -307,7 +309,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
   return (
     <HStack spacing={8}>
       <Text font={10} foregroundStyle={SUB}>
-        {`第 ${page + 1} / ${pages} 页 · v1.4.4`}
+        {`第 ${page + 1} / ${pages} 页 · v1.4.6`}
       </Text>
       <Spacer />
       <Text font={9} foregroundStyle={SUB}>
@@ -315,7 +317,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
       </Text>
       <Spacer />
       <Button intent={PrevPageIntent(undefined)} buttonStyle="plain">
-        <ZStack frame={{ width: 62, height: 24 }}>
+        <ZStack frame={{ width: 80, height: 34 }}>
           <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
           <Text font={11} foregroundStyle="#E8EDFF">
             ‹ 上页
@@ -323,7 +325,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
         </ZStack>
       </Button>
       <Button intent={NextPageIntent(undefined)} buttonStyle="plain">
-        <ZStack frame={{ width: 62, height: 24 }}>
+        <ZStack frame={{ width: 80, height: 34 }}>
           <RoundedRectangle cornerRadius={999} fill="rgba(255,255,255,0.10)" />
           <Text font={11} foregroundStyle="#E8EDFF">
             下页 ›
@@ -353,7 +355,7 @@ function LargeView(
       alignment="leading"
       spacing={8}
       padding={13}
-      frame={{ maxWidth: "infinity", maxHeight: "infinity" }}
+      background={BG}
     >
       {Header(spaces.length, edit, wpTitle)}
       {rows.map((row) => (
@@ -387,7 +389,7 @@ function MediumView(
       alignment="leading"
       spacing={8}
       padding={12}
-      frame={{ maxWidth: "infinity", maxHeight: "infinity" }}
+      background={BG}
     >
       {Header(spaces.length, edit, wpTitle)}
       {rows.map((row) => (
@@ -430,7 +432,7 @@ function SmallView(
       alignment="leading"
       spacing={7}
       padding={11}
-      frame={{ maxWidth: "infinity", maxHeight: "infinity" }}
+      background={BG}
     >
       <HStack spacing={6}>
         <MeiqiuMark />
@@ -500,13 +502,17 @@ async function main() {
     date: new Date(Date.now() + REFRESH_MINUTES * 60 * 1000),
   } as const
 
-  // 三路并行拉取：串行时网络一慢就叠加超时，组件被系统掐掉变白屏（2026-12-01 真机实证）
-  const [spaces, badges, wp] = await Promise.all([
-    loadSpaces().catch(() => [] as SpaceItem[]),
-    loadBadges().catch(() => ({}) as BadgeMap),
-    loadWallpaper().catch(() => null),
+  // v1.4.6：先画缓存，网络只给 1.5 秒——点翻页后组件重跑 main，网络慢时旧版要等几秒才翻页，看着像点不动
+  const fresh = await Promise.race([
+    Promise.all([
+      loadSpaces().catch(() => [] as SpaceItem[]),
+      loadBadges().catch(() => ({}) as BadgeMap),
+    ]),
+    new Promise<null>((resolve) => setTimeout(() => resolve(null), 1500)),
   ])
-  const wpTitle = wp ? wp.title : ""
+  const spaces: SpaceItem[] = fresh ? fresh[0] : visibleCachedSpaces()
+  const badges: BadgeMap = fresh ? fresh[1] : cachedBadges()
+  const wpTitle = ""
 
   const edit = getEdit()
   const hiddenCount = getHidden().length
@@ -522,28 +528,21 @@ async function main() {
     setPage(page)
   }
 
-  const portrait = Widget.family === "systemSmall"
-  const withBg = (content: any) => (
-    <ZStack>
-      {BgLayer(wp, portrait)}
-      {content}
-    </ZStack>
-  )
   try {
     switch (Widget.family) {
       case "systemMedium":
-        Widget.present(withBg(MediumView(spaces, page, pages, badges, edit, hiddenCount, wpTitle)), {
+        Widget.present(MediumView(spaces, page, pages, badges, edit, hiddenCount, wpTitle), {
           reloadPolicy,
         })
         break
       case "systemSmall":
-        Widget.present(withBg(SmallView(spaces, page, pages, edit, hiddenCount, badges)), {
+        Widget.present(SmallView(spaces, page, pages, edit, hiddenCount, badges), {
           reloadPolicy,
         })
         break
       case "systemLarge":
       case "systemExtraLarge":
-        Widget.present(withBg(LargeView(spaces, page, pages, badges, edit, hiddenCount, wpTitle)), {
+        Widget.present(LargeView(spaces, page, pages, badges, edit, hiddenCount, wpTitle), {
           reloadPolicy,
         })
         break
