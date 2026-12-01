@@ -116,8 +116,8 @@ function BgLayer(wp: WallpaperInfo | null, portrait: boolean) {
   const h = Widget.displaySize.height > 0 ? Widget.displaySize.height : 380
   const url = wp ? (portrait ? wp.portrait || wp.landscape : wp.landscape || wp.portrait) : ""
   return (
-    <ZStack frame={{ width: w, height: h }}>
-      <Rectangle fill={BG} frame={{ width: w, height: h }} />
+    <ZStack frame={{ width: w, height: h }} allowsHitTesting={false}>
+      <Rectangle fill={BG} frame={{ width: w, height: h }} allowsHitTesting={false} />
       {url ? (
         <Image
           imageUrl={url}
@@ -125,10 +125,13 @@ function BgLayer(wp: WallpaperInfo | null, portrait: boolean) {
           frame={{ width: w, height: h }}
           width={w}
           height={h}
+          allowsHitTesting={false}
           placeholder={<Rectangle fill={BG} frame={{ width: w, height: h }} />}
         />
       ) : null}
-      {url ? <Rectangle fill="rgba(9,10,14,0.66)" frame={{ width: w, height: h }} /> : null}
+      {url ? (
+        <Rectangle fill="rgba(9,10,14,0.66)" frame={{ width: w, height: h }} allowsHitTesting={false} />
+      ) : null}
     </ZStack>
   )
 }
@@ -304,7 +307,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
   return (
     <HStack spacing={8}>
       <Text font={10} foregroundStyle={SUB}>
-        {`第 ${page + 1} / ${pages} 页 · v1.4.1`}
+        {`第 ${page + 1} / ${pages} 页 · v1.4.2`}
       </Text>
       <Spacer />
       <Text font={9} foregroundStyle={SUB}>
