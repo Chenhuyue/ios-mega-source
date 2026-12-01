@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-11-30 09:34",
+ "build": "2026-12-01 09:27",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-11-30",
+   "title": "帝企鹅的家园",
+   "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-30_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-30_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-30_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-30_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-11-29",
    "title": "滑移中的斯凯岛",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-23_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-23_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-11-22",
-   "title": "自然中的几何之美",
-   "copyright": "蕨类植物的卷曲嫩叶 (© Reza Saputra/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-22_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-22_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-22_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-22_1080x1920.jpg"
     ]
    }
   }
