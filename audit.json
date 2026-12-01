@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30 01:28",
+ "generated_at": "2026-12-01 01:26",
  "counts": {
   "spaces": 57,
-  "sidebar": 1,
-  "skills_custom": 96,
-  "crons": 57,
-  "crons_high_freq": 18,
+  "sidebar": 2,
+  "skills_custom": 34,
+  "crons": 75,
+  "crons_high_freq": 36,
   "goals_dirs": 65
  },
  "spaces": [
@@ -185,11 +185,6 @@
    "slug": "skills-guan-li-qi-gong-kai-kuai-zhao"
   },
   {
-   "name": "隧道探针",
-   "placement": "library",
-   "slug": "sui-dao-tan-zhen"
-  },
-  {
    "name": "Telegram 管理看板",
    "placement": "library",
    "slug": "telegram-guan-li-kan-ban"
@@ -233,6 +228,11 @@
    "name": "网名雷达 · 公开快照",
    "placement": "library",
    "slug": "wang-ming-lei-da-gong-kai-kuai-zhao"
+  },
+  {
+   "name": "网站总目录",
+   "placement": "sidebar",
+   "slug": "wang-zhan-zong-mu-lu"
   },
   {
    "name": "无限画布",
@@ -297,13 +297,6 @@
  ],
  "crons": [
   {
-   "id": "akile-expiry-remind-early",
-   "title": "Akile Standard 到期提醒（提前3天）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "akile-expiry-remind-final",
    "title": "Akile Standard 到期提醒（到期前一天）",
    "cadence": "runonce",
@@ -330,6 +323,13 @@
    "cadence": "weekly",
    "per_day": 0.14,
    "high_freq": false
+  },
+  {
+   "id": "apiassets-tunnel-cycle",
+   "title": "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
   },
   {
    "id": "av-daily-new-films-report",
@@ -360,13 +360,6 @@
    "high_freq": false
   },
   {
-   "id": "av-pipeline-heartbeat",
-   "title": "AV 管线心跳播报（结算后停）",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
    "id": "av-reco-daily-refresh",
    "title": "AV推荐每日刷新",
    "cadence": "daily",
@@ -388,6 +381,13 @@
    "high_freq": true
   },
   {
+   "id": "avatar-sr-watchdog",
+   "title": "头像超分看门狗（断了自动拉起）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
    "id": "board-sync-event-dispatch",
    "title": "看板同步事件调度（变化后自动触发受影响看板）",
    "cadence": "15m",
@@ -400,6 +400,20 @@
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
+  },
+  {
+   "id": "chongwu-tunnel-cycle",
+   "title": "宠物房隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
+   "id": "chutu-tunnel-cycle",
+   "title": "云电脑出图台隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
   },
   {
    "id": "clouds666-market-monitor",
@@ -428,6 +442,20 @@
    "cadence": "2h",
    "per_day": 12,
    "high_freq": false
+  },
+  {
+   "id": "dianzi-tunnel-cycle",
+   "title": "薅羊毛隧道保险喊醒（30s）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
+   "id": "duo-tunnel-cycle",
+   "title": "duo隧道保险喊醒（30s）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
   },
   {
    "id": "fixed-egress-mihomo-watchdog",
@@ -486,6 +514,13 @@
    "high_freq": true
   },
   {
+   "id": "huabu-tunnel-cycle",
+   "title": "无限画布隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
    "id": "invite-quota-change-alert",
    "title": "邀请额度变化提醒",
    "cadence": "15m",
@@ -507,6 +542,27 @@
    "high_freq": false
   },
   {
+   "id": "iossign-tunnel-cycle",
+   "title": "iOS 签名工具箱隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
+   "id": "jian-tunnel-cycle",
+   "title": "捡垃圾隧道保险喊醒（30s）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
+   "id": "jiankong-tunnel-cycle",
+   "title": "VPS 监控看板隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
    "id": "jianlaji-intel-daily-refresh",
    "title": "捡垃圾情报站刷新",
    "cadence": "2h",
@@ -525,6 +581,13 @@
    "title": "懒猫云套餐监控（家宽／移动高速／性价比）",
    "cadence": "15m",
    "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "manyou-tunnel-cycle",
+   "title": "漫游办公室隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
    "high_freq": true
   },
   {
@@ -553,6 +616,13 @@
    "title": "码池每小时加速",
    "cadence": "1h",
    "per_day": 24,
+   "high_freq": false
+  },
+  {
+   "id": "nsfw-baseline-canary",
+   "title": "NSFW 口径金丝雀：每日回扫翻覆违例",
+   "cadence": "daily",
+   "per_day": 1,
    "high_freq": false
   },
   {
@@ -605,6 +675,13 @@
    "high_freq": false
   },
   {
+   "id": "recent-tunnel-cycle",
+   "title": "Recent 拆解看板隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
    "id": "revival-backup-daily",
    "title": "复活包每日备份到 Google Drive",
    "cadence": "daily",
@@ -626,11 +703,25 @@
    "high_freq": false
   },
   {
+   "id": "sherlock-tunnel-cycle",
+   "title": "网名雷达隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
    "id": "skills-manager-daily-refresh",
    "title": "Skills 管理器每日刷新",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
+  },
+  {
+   "id": "skills-tunnel-cycle",
+   "title": "技能管理器隧道保险（tunnelcycle 30 秒直调，待原板动作上线后启用）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
   },
   {
    "id": "telegram-daily-checkin",
@@ -645,6 +736,20 @@
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
+  },
+  {
+   "id": "telegram-tunnel-cycle",
+   "title": "Telegram 管理看板隧道保险喊醒（30s）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
+   "id": "tupian-tunnel-cycle",
+   "title": "图片提示词库隧道保险循环",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
   },
   {
    "id": "vps-assets-expiry-watch",
@@ -665,6 +770,13 @@
    "title": "VPS 候选套餐同步",
    "cadence": "30m",
    "per_day": 48,
+   "high_freq": true
+  },
+  {
+   "id": "vpsassets-tunnel-cycle",
+   "title": "VPS 资产台账信箱隧道循环（保险，先禁用待协调者启用）",
+   "cadence": "30s",
+   "per_day": 2880,
    "high_freq": true
   },
   {
@@ -689,105 +801,57 @@
    "high_freq": false
   },
   {
+   "id": "xianyu-tunnel-cycle",
+   "title": "闲鱼隧道保险喊醒（30s）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
+  },
+  {
    "id": "yunamo-loc-cc-dec16-remind",
    "title": "yunamo 免费 .loc.cc 域名领取提醒（12月16号）",
    "cadence": "runonce",
    "per_day": 0,
    "high_freq": false
+  },
+  {
+   "id": "ziwei-tunnel-cycle",
+   "title": "自慰记录信箱隧道循环（保险）",
+   "cadence": "30s",
+   "per_day": 2880,
+   "high_freq": true
   }
  ],
  "skills_custom": [
-  "anatomy",
-  "anatomy-reveal",
   "anti-self-limit",
   "app_creation_real_device_check",
   "av-panel",
   "board_data_sync",
+  "chat-no-ai-flavor",
   "clarify_scope_before_acting",
   "confidence-calibration",
   "confidence_calibration",
   "conversation_mainline_discipline",
-  "darwin-skill",
   "dbs",
-  "dbs-action",
-  "dbs-ai-check",
-  "dbs-benchmark",
-  "dbs-chatroom",
-  "dbs-chatroom-austrian",
-  "dbs-computer-use",
-  "dbs-content",
-  "dbs-content-risk-check",
-  "dbs-content-system",
-  "dbs-content-value",
-  "dbs-decision",
-  "dbs-deconstruct",
-  "dbs-diagnosis",
-  "dbs-goal",
-  "dbs-goal-hold",
-  "dbs-good-question",
-  "dbs-human-dispatch",
-  "dbs-install-skill",
-  "dbs-jtbd",
-  "dbs-knowledge",
-  "dbs-learning",
-  "dbs-plain-writing",
-  "dbs-report",
-  "dbs-resonate",
-  "dbs-restore",
-  "dbs-save",
-  "dbs-script-flow",
-  "dbs-skill-maker",
-  "dbs-speak-human",
-  "dbs-spread",
-  "dbs-standard-answer",
-  "dbs-theory-grounding",
-  "dbs-title-cover-intro",
-  "dbs-update",
-  "dbs-video-extract",
-  "dbs-video-navigation",
-  "dbs-wechat-html",
   "defect_discovery",
   "delivery_gate",
   "flyai",
   "grok_x_search",
-  "hairline-adopt",
-  "hairline-create",
-  "hv-analysis",
   "identity_gated_task_handoff",
   "img2threejs",
-  "leader",
-  "meituan-waimai-h5",
   "memory_scene_split",
   "monitor_alert_dedup",
   "motion-design",
+  "muse-affect-decay",
   "muse-board-mapping",
   "neat-freak",
+  "nsfw-content-baseline",
   "oil-ui",
-  "ponytail",
-  "ponytail-audit",
-  "ponytail-debt",
-  "ponytail-gain",
-  "ponytail-help",
-  "ponytail-review",
   "qws",
   "qws-interview",
   "qws-zoom-out",
   "recent-design-patterns",
-  "remotion-best-practices",
-  "remotion-captions",
-  "remotion-create",
-  "remotion-docs",
-  "remotion-interactivity",
-  "remotion-license",
-  "remotion-maps",
-  "remotion-markup",
-  "remotion-multimedia",
-  "remotion-render",
-  "remotion-saas",
-  "remotion-studio",
-  "remotion-upgrade",
   "repeated_failure_external_review",
-  "sparkjs",
   "ste_zh_fusion",
   "threejs-scene",
   "user_account_quota_use",
@@ -797,13 +861,13 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 26256,
-   "mtime": "2026-11-29"
+   "bytes": 21554,
+   "mtime": "2026-11-30"
   },
   {
    "name": "SOUL.md",
-   "bytes": 1686,
-   "mtime": "2026-11-02"
+   "bytes": 2589,
+   "mtime": "2026-11-30"
   },
   {
    "name": "IDENTITY.md",
@@ -812,24 +876,24 @@
   },
   {
    "name": "USER.md",
-   "bytes": 408,
-   "mtime": "2026-11-18"
+   "bytes": 503,
+   "mtime": "2026-11-30"
   },
   {
    "name": "MEMORY.md",
-   "bytes": 28134,
-   "mtime": "2026-11-29"
+   "bytes": 20466,
+   "mtime": "2026-12-01"
   },
   {
    "name": "TOOLS.md",
-   "bytes": 9465,
-   "mtime": "2026-11-27"
+   "bytes": 1588,
+   "mtime": "2026-11-30"
   }
  ],
  "memory": {
-  "memory_md_lines": 126,
-  "memory_files": 182,
-  "people_files": 93
+  "memory_md_lines": 143,
+  "memory_files": 190,
+  "people_files": 97
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -913,24 +977,42 @@
  ],
  "flags": {
   "high_freq_crons": [
-   "AV 管线心跳播报（结算后停）",
+   "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
    "AV 板隧道恢复岗（喊醒 tunnelcycle）",
+   "头像超分看门狗（断了自动拉起）",
    "看板同步事件调度（变化后自动触发受影响看板）",
+   "宠物房隧道保险循环",
+   "云电脑出图台隧道保险循环",
    "六六云二手市场监控（性价比／移动／IP干净）",
+   "薅羊毛隧道保险喊醒（30s）",
+   "duo隧道保险喊醒（30s）",
    "固定出口看门狗（mihomo 自愈）",
    "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
    "HGhub Web 服务自愈巡检",
    "自建节点探针（断网提醒）",
    "家底图活数据自动推送",
+   "无限画布隧道保险循环",
    "邀请额度变化提醒",
+   "iOS 签名工具箱隧道保险循环",
+   "捡垃圾隧道保险喊醒（30s）",
+   "VPS 监控看板隧道保险循环",
    "懒猫云套餐监控（家宽／移动高速／性价比）",
+   "漫游办公室隧道保险循环",
    "Muse 助力 16688 最低价监控",
    "Muse 用量 Gist 推送（每15分钟）",
    "3D办公室隧道循环",
    "RackNerd 黑五免费 VPS 新轮次盯哨",
+   "Recent 拆解看板隧道保险循环",
+   "网名雷达隧道保险循环",
+   "技能管理器隧道保险（tunnelcycle 30 秒直调，待原板动作上线后启用）",
+   "Telegram 管理看板隧道保险喊醒（30s）",
+   "图片提示词库隧道保险循环",
    "VPS 资产实时同步",
    "VPS 候选套餐同步",
-   "闲鱼侧绣礼帽监控（低于120）"
+   "VPS 资产台账信箱隧道循环（保险，先禁用待协调者启用）",
+   "闲鱼侧绣礼帽监控（低于120）",
+   "闲鱼隧道保险喊醒（30s）",
+   "自慰记录信箱隧道循环（保险）"
   ],
   "note": "高频=每天跑48次以上（30分钟内一轮）"
  }
