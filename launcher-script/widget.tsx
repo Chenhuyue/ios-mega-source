@@ -307,7 +307,7 @@ function Pager(page: number, pages: number, edit: boolean, hiddenCount: number) 
   return (
     <HStack spacing={8}>
       <Text font={10} foregroundStyle={SUB}>
-        {`第 ${page + 1} / ${pages} 页 · v1.4.3`}
+        {`第 ${page + 1} / ${pages} 页 · v1.4.4`}
       </Text>
       <Spacer />
       <Text font={9} foregroundStyle={SUB}>
@@ -500,24 +500,12 @@ async function main() {
     date: new Date(Date.now() + REFRESH_MINUTES * 60 * 1000),
   } as const
 
-  let spaces: SpaceItem[] = []
-  try {
-    spaces = await loadSpaces()
-  } catch {
-    spaces = []
-  }
-  let badges: BadgeMap = {}
-  try {
-    badges = await loadBadges()
-  } catch {
-    badges = {}
-  }
-  let wp: WallpaperInfo | null = null
-  try {
-    wp = await loadWallpaper()
-  } catch {
-    wp = null
-  }
+  // 三路并行拉取：串行时网络一慢就叠加超时，组件被系统掐掉变白屏（2026-12-01 真机实证）
+  const [spaces, badges, wp] = await Promise.all([
+    loadSpaces().catch(() => [] as SpaceItem[]),
+    loadBadges().catch(() => ({}) as BadgeMap),
+    loadWallpaper().catch(() => null),
+  ])
   const wpTitle = wp ? wp.title : ""
 
   const edit = getEdit()

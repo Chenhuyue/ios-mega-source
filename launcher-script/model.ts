@@ -218,7 +218,7 @@ async function fetchList(): Promise<{ spaces: SpaceItem[]; updated?: string } | 
           })) as SpaceItem[]
         return { spaces, updated: json && json.updated ? String(json.updated) : undefined }
       })(),
-      5000
+      3000
     )
     if (data && data.spaces.length > 0) return data
   }
@@ -241,7 +241,7 @@ async function fetchBadges(): Promise<BadgeMap | null> {
         }
         return out
       })(),
-      4000
+      2500
     )
     if (data) return data
   }
@@ -309,7 +309,7 @@ async function fetchWallpaper(): Promise<WallpaperInfo | null> {
           portrait,
         } as WallpaperInfo
       })(),
-      4000
+      2500
     )
     if (data) return data
   }
