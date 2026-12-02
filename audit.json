@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01 01:26",
+ "generated_at": "2026-12-02 01:22",
  "counts": {
   "spaces": 57,
   "sidebar": 2,
-  "skills_custom": 34,
+  "skills_custom": 37,
   "crons": 75,
   "crons_high_freq": 36,
-  "goals_dirs": 65
+  "goals_dirs": 66
  },
  "spaces": [
   {
@@ -381,8 +381,8 @@
    "high_freq": true
   },
   {
-   "id": "avatar-sr-watchdog",
-   "title": "头像超分看门狗（断了自动拉起）",
+   "id": "avatar-sr3-watchdog",
+   "title": "头像D版批次看门狗",
    "cadence": "15m",
    "per_day": 96,
    "high_freq": true
@@ -844,6 +844,7 @@
   "motion-design",
   "muse-affect-decay",
   "muse-board-mapping",
+  "muse-endocrine",
   "neat-freak",
   "nsfw-content-baseline",
   "oil-ui",
@@ -852,9 +853,11 @@
   "qws-zoom-out",
   "recent-design-patterns",
   "repeated_failure_external_review",
+  "reverse-lab",
   "ste_zh_fusion",
   "threejs-scene",
   "user_account_quota_use",
+  "x_post_fetch",
   "x_post_retrieval",
   "xiaomi_mimo_tts"
  ],
@@ -881,7 +884,7 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 20466,
+   "bytes": 19769,
    "mtime": "2026-12-01"
   },
   {
@@ -891,9 +894,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 143,
-  "memory_files": 190,
-  "people_files": 97
+  "memory_md_lines": 144,
+  "memory_files": 199,
+  "people_files": 103
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -944,6 +947,7 @@
   "n1",
   "nodaroo",
   "parallel-mcp",
+  "public-board-mapping-and-tunnel-exposure",
   "racknerd-vps",
   "recent-design",
   "shelved-and-unfinished-overview",
@@ -979,7 +983,7 @@
   "high_freq_crons": [
    "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
    "AV 板隧道恢复岗（喊醒 tunnelcycle）",
-   "头像超分看门狗（断了自动拉起）",
+   "头像D版批次看门狗",
    "看板同步事件调度（变化后自动触发受影响看板）",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
