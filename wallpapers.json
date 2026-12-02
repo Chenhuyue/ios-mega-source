@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-01 09:27",
+ "build": "2026-12-02 09:23",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-01",
+   "title": "瓦莱塔的黎明",
+   "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-11-30",
    "title": "帝企鹅的家园",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-24_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-24_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "title": "秋日的保护色",
-   "copyright": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-23_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-23_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-23_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-23_1080x1920.jpg"
     ]
    }
   }
