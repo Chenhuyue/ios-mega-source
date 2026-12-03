@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03 01:28",
+ "generated_at": "2026-12-03 14:37",
  "counts": {
   "spaces": 58,
   "sidebar": 3,
-  "skills_custom": 38,
-  "crons": 76,
+  "skills_custom": 40,
+  "crons": 77,
   "crons_high_freq": 35,
   "goals_dirs": 69
  },
@@ -694,6 +694,13 @@
    "high_freq": true
   },
   {
+   "id": "resident-weight-monthly",
+   "title": "常驻层每月称重（防反弹）",
+   "cadence": "monthly",
+   "per_day": 0.03,
+   "high_freq": false
+  },
+  {
    "id": "revival-backup-daily",
    "title": "复活包每日备份到 Google Drive",
    "cadence": "daily",
@@ -839,11 +846,13 @@
   "app_creation_real_device_check",
   "av-panel",
   "board_data_sync",
+  "brainstorming",
   "chat-no-ai-flavor",
   "clarify_scope_before_acting",
   "confidence-calibration",
   "confidence_calibration",
   "conversation_mainline_discipline",
+  "darwin-skill",
   "dbs",
   "defect_discovery",
   "delivery_gate",
@@ -877,8 +886,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 21897,
-   "mtime": "2026-12-02"
+   "bytes": 23152,
+   "mtime": "2026-12-03"
   },
   {
    "name": "SOUL.md",
@@ -897,8 +906,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 20495,
-   "mtime": "2026-12-02"
+   "bytes": 21675,
+   "mtime": "2026-12-03"
   },
   {
    "name": "TOOLS.md",
@@ -907,9 +916,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 144,
-  "memory_files": 208,
-  "people_files": 110
+  "memory_md_lines": 145,
+  "memory_files": 211,
+  "people_files": 113
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
