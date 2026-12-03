@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02 01:22",
+ "generated_at": "2026-12-03 01:28",
  "counts": {
-  "spaces": 57,
-  "sidebar": 2,
-  "skills_custom": 37,
-  "crons": 75,
-  "crons_high_freq": 36,
-  "goals_dirs": 66
+  "spaces": 58,
+  "sidebar": 3,
+  "skills_custom": 38,
+  "crons": 76,
+  "crons_high_freq": 35,
+  "goals_dirs": 69
  },
  "spaces": [
   {
@@ -148,6 +148,11 @@
    "name": "Muse 宠物房 · 公开快照",
    "placement": "library",
    "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao"
+  },
+  {
+   "name": "Polymarket 规则歧义盘看板",
+   "placement": "sidebar",
+   "slug": "polymarket-gui-ze-qi-yi-pan-kan-ban"
   },
   {
    "name": "Recent 案例拆解看板",
@@ -297,13 +302,6 @@
  ],
  "crons": [
   {
-   "id": "akile-expiry-remind-final",
-   "title": "Akile Standard 到期提醒（到期前一天）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "akile-market-monitor",
    "title": "Akile 交易市场监控（性价比／移动／IP干净）",
    "cadence": "2h",
@@ -393,6 +391,13 @@
    "cadence": "15m",
    "per_day": 96,
    "high_freq": true
+  },
+  {
+   "id": "capability-ledger-weekly-probe",
+   "title": "能力账本每周验活",
+   "cadence": "weekly",
+   "per_day": 0.14,
+   "high_freq": false
   },
   {
    "id": "chat-title-daily-tidy",
@@ -640,6 +645,20 @@
    "high_freq": true
   },
   {
+   "id": "polymarket-board-refresh-2h",
+   "title": "Polymarket 看板每 2 小时刷新",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
+   "id": "polymarket-rule-bug-monitor",
+   "title": "Polymarket 规则歧义盘监控（时间卡Bug／抠字眼）",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
    "id": "promptlib-daily-refresh",
    "title": "图片提示词库每日刷新",
    "cadence": "daily",
@@ -652,13 +671,6 @@
    "cadence": "weekly",
    "per_day": 0.14,
    "high_freq": false
-  },
-  {
-   "id": "racknerd-round-watch",
-   "title": "RackNerd 黑五免费 VPS 新轮次盯哨",
-   "cadence": "10m",
-   "per_day": 144,
-   "high_freq": true
   },
   {
    "id": "radar-daily-picks",
@@ -858,14 +870,15 @@
   "threejs-scene",
   "user_account_quota_use",
   "x_post_fetch",
+  "x_post_reader",
   "x_post_retrieval",
   "xiaomi_mimo_tts"
  ],
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 21554,
-   "mtime": "2026-11-30"
+   "bytes": 21897,
+   "mtime": "2026-12-02"
   },
   {
    "name": "SOUL.md",
@@ -884,8 +897,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 19769,
-   "mtime": "2026-12-01"
+   "bytes": 20495,
+   "mtime": "2026-12-02"
   },
   {
    "name": "TOOLS.md",
@@ -895,8 +908,8 @@
  ],
  "memory": {
   "memory_md_lines": 144,
-  "memory_files": 199,
-  "people_files": 103
+  "memory_files": 208,
+  "people_files": 110
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -905,8 +918,10 @@
   "akile-ip",
   "api-ai",
   "av",
+  "avatar-ultrasharp-v2-d-redo",
   "chat-title-daily-organization",
   "clash-bot-72",
+  "cue-manus-registration",
   "flexus-l-36",
   "goal",
   "goal-10",
@@ -947,6 +962,7 @@
   "n1",
   "nodaroo",
   "parallel-mcp",
+  "polymarket-bug",
   "public-board-mapping-and-tunnel-exposure",
   "racknerd-vps",
   "recent-design",
@@ -1005,7 +1021,6 @@
    "Muse 助力 16688 最低价监控",
    "Muse 用量 Gist 推送（每15分钟）",
    "3D办公室隧道循环",
-   "RackNerd 黑五免费 VPS 新轮次盯哨",
    "Recent 拆解看板隧道保险循环",
    "网名雷达隧道保险循环",
    "技能管理器隧道保险（tunnelcycle 30 秒直调，待原板动作上线后启用）",
