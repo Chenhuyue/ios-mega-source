@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "spaces": [
     {
       "name": "VPS 总台",
@@ -286,6 +286,15 @@
       "cat": "日常总台",
       "fav": false,
       "added": "2026-12-01"
+    },
+    {
+      "name": "Polymarket 规则歧义盘看板",
+      "slug": "polymarket-gui-ze-qi-yi-pan-kan-ban",
+      "color": "#34D399",
+      "mark": "Po",
+      "cat": "日常总台",
+      "fav": false,
+      "added": "2026-12-03"
     }
   ]
 }
