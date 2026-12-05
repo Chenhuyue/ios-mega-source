@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-03",
-  "badges": {
-    "vps-zi-chan-guan-li": {
-      "hot": true,
-      "text": "3 台将到期"
-    },
-    "skills-guan-li-qi": {
-      "hot": false,
-      "text": "98 个技能"
-    }
+ "updated": "2026-12-05",
+ "badges": {
+  "vps-zi-chan-guan-li": {
+   "hot": true,
+   "text": "3 台将到期"
+  },
+  "skills-guan-li-qi": {
+   "text": "99 个技能",
+   "hot": false
   }
+ }
 }
