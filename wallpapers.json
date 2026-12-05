@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-04 09:31",
+ "build": "2026-12-05 09:31",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-04",
+   "title": "水岸边的生命",
+   "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-04_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-04_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-04_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-04_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-03",
    "title": "让野外的斑点身影长存",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-27_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-27_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "title": "灰金交织的峡谷",
-   "copyright": "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-26_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-26_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-26_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-26_1080x1920.jpg"
     ]
    }
   }
