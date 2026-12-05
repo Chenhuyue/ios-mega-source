@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 01:22",
+ "generated_at": "2026-12-05 01:29",
  "counts": {
-  "spaces": 58,
-  "sidebar": 3,
-  "skills_custom": 40,
+  "spaces": 59,
+  "sidebar": 4,
+  "skills_custom": 41,
   "crons": 77,
   "crons_high_freq": 35,
   "goals_dirs": 69
@@ -43,6 +43,11 @@
    "name": "AV 个性化推荐 · 私有快照",
    "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "产品体验词表 · 学习版",
+   "slug": "chan-pin-ti-yan-ci-biao-xue-xi-ban",
+   "placement": "sidebar"
   },
   {
    "name": "Clash 看板",
@@ -857,6 +862,7 @@
   "defect_discovery",
   "delivery_gate",
   "flyai",
+  "generative-ui",
   "grok_x_search",
   "identity_gated_task_handoff",
   "img2threejs",
@@ -917,8 +923,8 @@
  ],
  "memory": {
   "memory_md_lines": 145,
-  "memory_files": 214,
-  "people_files": 114
+  "memory_files": 227,
+  "people_files": 125
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
