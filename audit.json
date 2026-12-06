@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05 01:29",
+ "generated_at": "2026-12-06 01:24",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
   "skills_custom": 41,
-  "crons": 77,
-  "crons_high_freq": 35,
+  "crons": 76,
+  "crons_high_freq": 34,
   "goals_dirs": 69
  },
  "spaces": [
@@ -381,13 +381,6 @@
    "title": "AV 板隧道恢复岗（喊醒 tunnelcycle）",
    "cadence": "30s",
    "per_day": 2880,
-   "high_freq": true
-  },
-  {
-   "id": "avatar-sr3-watchdog",
-   "title": "头像D版批次看门狗",
-   "cadence": "15m",
-   "per_day": 96,
    "high_freq": true
   },
   {
@@ -912,8 +905,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 21675,
-   "mtime": "2026-12-03"
+   "bytes": 22472,
+   "mtime": "2026-12-05"
   },
   {
    "name": "TOOLS.md",
@@ -923,8 +916,8 @@
  ],
  "memory": {
   "memory_md_lines": 145,
-  "memory_files": 227,
-  "people_files": 125
+  "memory_files": 232,
+  "people_files": 128
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -1014,7 +1007,6 @@
   "high_freq_crons": [
    "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
    "AV 板隧道恢复岗（喊醒 tunnelcycle）",
-   "头像D版批次看门狗",
    "看板同步事件调度（变化后自动触发受影响看板）",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
