@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-05 09:31",
+ "build": "2026-12-06 09:26",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-05",
+   "title": "童话般的全景",
+   "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-04",
    "title": "水岸边的生命",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "title": "跨越时光的桥梁",
-   "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-27_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-27_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-27_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-27_1080x1920.jpg"
     ]
    }
   }
