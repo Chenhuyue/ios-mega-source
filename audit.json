@@ -1,308 +1,308 @@
 {
- "generated_at": "2026-12-06 01:24",
+ "generated_at": "2026-12-07 01:22",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
   "skills_custom": 41,
   "crons": 76,
   "crons_high_freq": 34,
-  "goals_dirs": 69
+  "goals_dirs": 70
  },
  "spaces": [
   {
    "name": "3D 办公室",
-   "slug": "3d-ban-gong-shi",
-   "placement": "library"
+   "placement": "library",
+   "slug": "3d-ban-gong-shi"
   },
   {
    "name": "3D 办公室 · 公开快照",
-   "slug": "3d-ban-gong-shi-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "3d-ban-gong-shi-gong-kai-kuai-zhao"
   },
   {
    "name": "API 与 AI 管理",
-   "slug": "api-yu-ai-guan-li",
-   "placement": "library"
+   "placement": "library",
+   "slug": "api-yu-ai-guan-li"
   },
   {
    "name": "API 与 AI 管理 · 脱敏快照",
-   "slug": "api-yu-ai-guan-li-tuo-min-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "api-yu-ai-guan-li-tuo-min-kuai-zhao"
   },
   {
    "name": "Apple TV 二手市场深度调查与购买决策",
-   "slug": "apple-tv",
-   "placement": "library"
+   "placement": "library",
+   "slug": "apple-tv"
   },
   {
    "name": "AV 个性化推荐",
-   "slug": "av-ge-xing-hua-tui-jian",
-   "placement": "library"
+   "placement": "library",
+   "slug": "av-ge-xing-hua-tui-jian"
   },
   {
    "name": "AV 个性化推荐 · 私有快照",
-   "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao"
   },
   {
    "name": "产品体验词表 · 学习版",
-   "slug": "chan-pin-ti-yan-ci-biao-xue-xi-ban",
-   "placement": "sidebar"
+   "placement": "sidebar",
+   "slug": "chan-pin-ti-yan-ci-biao-xue-xi-ban"
   },
   {
    "name": "Clash 看板",
-   "slug": "clash-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "clash-kan-ban"
   },
   {
    "name": "薅羊毛",
-   "slug": "dian-zi-chan-pin-hao-yang-mao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "dian-zi-chan-pin-hao-yang-mao"
   },
   {
    "name": "多AI群聊空间",
-   "slug": "duo-aiqun-liao-kong-jian",
-   "placement": "library"
+   "placement": "library",
+   "slug": "duo-aiqun-liao-kong-jian"
   },
   {
    "name": "多AI群聊空间 · 公开快照",
-   "slug": "duo-aiqun-liao-kong-jian-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "duo-aiqun-liao-kong-jian-gong-kai-kuai-zhao"
   },
   {
    "name": "搁置与未完成总览",
-   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan",
-   "placement": "library"
+   "placement": "library",
+   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan"
   },
   {
    "name": "搁置与未完成总览 · 公开快照",
-   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "ge-zhi-yu-wei-wan-cheng-zong-lan-gong-kai-kuai-zhao"
   },
   {
    "name": "云GPU租用性价比调研",
-   "slug": "gpu",
-   "placement": "library"
+   "placement": "library",
+   "slug": "gpu"
   },
   {
    "name": "Grok Bot 还原",
-   "slug": "grok-bot-huan-yuan",
-   "placement": "library"
+   "placement": "library",
+   "slug": "grok-bot-huan-yuan"
   },
   {
    "name": "薅羊毛 · 公开快照",
-   "slug": "hao-yang-mao-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "hao-yang-mao-gong-kai-kuai-zhao"
   },
   {
    "name": "HGhub Web 看板",
-   "slug": "hghub-web-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "hghub-web-kan-ban"
   },
   {
    "name": "HGhub Web 看板 · 公开快照",
-   "slug": "hghub-web-kan-ban-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "hghub-web-kan-ban-gong-kai-kuai-zhao"
   },
   {
    "name": "iOS 签名工具箱",
-   "slug": "ios-qian-ming-gong-ju-xiang",
-   "placement": "library"
+   "placement": "library",
+   "slug": "ios-qian-ming-gong-ju-xiang"
   },
   {
    "name": "iOS 签名工具箱 · 公开快照",
-   "slug": "ios-qian-ming-gong-ju-xiang-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "ios-qian-ming-gong-ju-xiang-gong-kai-kuai-zhao"
   },
   {
    "name": "家底图 · 动态看板",
-   "slug": "jia-di-tu-dong-tai-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "jia-di-tu-dong-tai-kan-ban"
   },
   {
    "name": "捡垃圾情报站",
-   "slug": "jian-la-ji-qing-bao-zhan",
-   "placement": "library"
+   "placement": "library",
+   "slug": "jian-la-ji-qing-bao-zhan"
   },
   {
    "name": "捡垃圾情报站 · 公开快照",
-   "slug": "jian-la-ji-qing-bao-zhan-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "jian-la-ji-qing-bao-zhan-gong-kai-kuai-zhao"
   },
   {
    "name": "空间启动器",
-   "slug": "kong-jian-qi-dong-qi",
-   "placement": "sidebar"
+   "placement": "sidebar",
+   "slug": "kong-jian-qi-dong-qi"
   },
   {
    "name": "Muse 办公室",
-   "slug": "man-you-ban-gong-shi",
-   "placement": "library"
+   "placement": "library",
+   "slug": "man-you-ban-gong-shi"
   },
   {
    "name": "Muse 办公室 · 公开快照",
-   "slug": "muse-ban-gong-shi-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "muse-ban-gong-shi-gong-kai-kuai-zhao"
   },
   {
    "name": "Muse 宠物房",
-   "slug": "muse-chong-wu-fang",
-   "placement": "library"
+   "placement": "library",
+   "slug": "muse-chong-wu-fang"
   },
   {
    "name": "Muse 宠物房 · 公开快照",
-   "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao"
   },
   {
    "name": "Polymarket 规则歧义盘看板",
-   "slug": "polymarket-gui-ze-qi-yi-pan-kan-ban",
-   "placement": "sidebar"
+   "placement": "sidebar",
+   "slug": "polymarket-gui-ze-qi-yi-pan-kan-ban"
   },
   {
    "name": "Recent 案例拆解看板",
-   "slug": "recent-an-li-chai-jie-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "recent-an-li-chai-jie-kan-ban"
   },
   {
    "name": "Recent 案例拆解看板 · 公开快照",
-   "slug": "recent-an-li-chai-jie-kan-ban-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "recent-an-li-chai-jie-kan-ban-gong-kai-kuai-zhao"
   },
   {
    "name": "网名雷达",
-   "slug": "sherlock-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "sherlock-kan-ban"
   },
   {
    "name": "首页改版样张",
-   "slug": "shou-ye-gai-ban-yang-zhang",
-   "placement": "library"
+   "placement": "library",
+   "slug": "shou-ye-gai-ban-yang-zhang"
   },
   {
    "name": "四川话发音与谐音换调研究",
-   "slug": "si-chuan-hua-fa-yin-yu-xie-yin-huan-diao-yan-jiu",
-   "placement": "library"
+   "placement": "library",
+   "slug": "si-chuan-hua-fa-yin-yu-xie-yin-huan-diao-yan-jiu"
   },
   {
    "name": "Skills 管理器",
-   "slug": "skills-guan-li-qi",
-   "placement": "library"
+   "placement": "library",
+   "slug": "skills-guan-li-qi"
   },
   {
    "name": "Skills 管理器 · 公开快照",
-   "slug": "skills-guan-li-qi-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "skills-guan-li-qi-gong-kai-kuai-zhao"
   },
   {
    "name": "Telegram 管理看板",
-   "slug": "telegram-guan-li-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "telegram-guan-li-kan-ban"
   },
   {
    "name": "Telegram 管理看板 · 脱敏快照",
-   "slug": "telegram-guan-li-kan-ban-tuo-min-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "telegram-guan-li-kan-ban-tuo-min-kuai-zhao"
   },
   {
    "name": "图片提示词库",
-   "slug": "tu-pian-ti-shi-ci-ku",
-   "placement": "library"
+   "placement": "library",
+   "slug": "tu-pian-ti-shi-ci-ku"
   },
   {
    "name": "图片提示词库 · 私有快照",
-   "slug": "tu-pian-ti-shi-ci-ku-si-you-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "tu-pian-ti-shi-ci-ku-si-you-kuai-zhao"
   },
   {
    "name": "VPS 监控看板",
-   "slug": "vps-jian-kong-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "vps-jian-kong-kan-ban"
   },
   {
    "name": "VPS 监控看板 · 脱敏快照",
-   "slug": "vps-jian-kong-kan-ban-tuo-min-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "vps-jian-kong-kan-ban-tuo-min-kuai-zhao"
   },
   {
    "name": "VPS 总台",
-   "slug": "vps-zi-chan-guan-li",
-   "placement": "library"
+   "placement": "library",
+   "slug": "vps-zi-chan-guan-li"
   },
   {
    "name": "VPS 总台 · 脱敏快照",
-   "slug": "vps-zong-tai-tuo-min-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "vps-zong-tai-tuo-min-kuai-zhao"
   },
   {
    "name": "网名雷达 · 公开快照",
-   "slug": "wang-ming-lei-da-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "wang-ming-lei-da-gong-kai-kuai-zhao"
   },
   {
    "name": "网站总目录",
-   "slug": "wang-zhan-zong-mu-lu",
-   "placement": "sidebar"
+   "placement": "sidebar",
+   "slug": "wang-zhan-zong-mu-lu"
   },
   {
    "name": "无限画布",
-   "slug": "wu-xian-hua-bu",
-   "placement": "library"
+   "placement": "library",
+   "slug": "wu-xian-hua-bu"
   },
   {
    "name": "无限画布 · 公开快照",
-   "slug": "wu-xian-hua-bu-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "wu-xian-hua-bu-gong-kai-kuai-zhao"
   },
   {
    "name": "闲鱼蹲货看板",
-   "slug": "xian-yu-dun-huo-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "xian-yu-dun-huo-kan-ban"
   },
   {
    "name": "闲鱼蹲货看板 · 公开快照",
-   "slug": "xian-yu-dun-huo-kan-ban-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "xian-yu-dun-huo-kan-ban-gong-kai-kuai-zhao"
   },
   {
    "name": "星核真3D小样",
-   "slug": "xing-he-zhen-3dxiao-yang",
-   "placement": "library"
+   "placement": "library",
+   "slug": "xing-he-zhen-3dxiao-yang"
   },
   {
    "name": "预告标记对照样张",
-   "slug": "yu-gao-biao-ji-dui-zhao-yang-zhang",
-   "placement": "library"
+   "placement": "library",
+   "slug": "yu-gao-biao-ji-dui-zhao-yang-zhang"
   },
   {
    "name": "预告屏蔽根因调研",
-   "slug": "yu-gao-ping-bi-gen-yin-diao-yan",
-   "placement": "library"
+   "placement": "library",
+   "slug": "yu-gao-ping-bi-gen-yin-diao-yan"
   },
   {
    "name": "云电脑出图台",
-   "slug": "yun-dian-nao-chu-tu-tai",
-   "placement": "library"
+   "placement": "library",
+   "slug": "yun-dian-nao-chu-tu-tai"
   },
   {
    "name": "云电脑出图台 · 公开快照",
-   "slug": "yun-dian-nao-chu-tu-tai-gong-kai-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "yun-dian-nao-chu-tu-tai-gong-kai-kuai-zhao"
   },
   {
    "name": "找源技术调研",
-   "slug": "zhao-yuan-ji-shu-diao-yan",
-   "placement": "library"
+   "placement": "library",
+   "slug": "zhao-yuan-ji-shu-diao-yan"
   },
   {
    "name": "自慰记录看板",
-   "slug": "zi-wei-ji-lu-kan-ban",
-   "placement": "library"
+   "placement": "library",
+   "slug": "zi-wei-ji-lu-kan-ban"
   },
   {
    "name": "自慰记录看板 · 私有快照",
-   "slug": "zi-wei-ji-lu-kan-ban-si-you-kuai-zhao",
-   "placement": "library"
+   "placement": "library",
+   "slug": "zi-wei-ji-lu-kan-ban-si-you-kuai-zhao"
   }
  ],
  "crons": [
@@ -905,8 +905,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 22472,
-   "mtime": "2026-12-05"
+   "bytes": 23022,
+   "mtime": "2026-12-06"
   },
   {
    "name": "TOOLS.md",
@@ -915,8 +915,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 145,
-  "memory_files": 232,
+  "memory_md_lines": 147,
+  "memory_files": 234,
   "people_files": 128
  },
  "goals_dirs": [
@@ -985,6 +985,7 @@
   "thinksmart-view",
   "urnetwork-vps",
   "us-s-vps",
+  "via-apk-reverse-audit-and-pipeline-test",
   "vps",
   "vps-2",
   "workbuddy",
