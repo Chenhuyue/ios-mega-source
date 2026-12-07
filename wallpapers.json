@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-06 09:26",
+ "build": "2026-12-07 09:23",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-06",
+   "title": "冬日的静谧雪境",
+   "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-05",
    "title": "童话般的全景",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-29_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-29_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "title": "掠过海面",
-   "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-11-28_1080x1920.jpg"
     ]
    }
   }
