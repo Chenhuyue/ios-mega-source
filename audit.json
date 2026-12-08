@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07 01:22",
+ "generated_at": "2026-12-08 01:24",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 41,
-  "crons": 76,
-  "crons_high_freq": 34,
+  "skills_custom": 42,
+  "crons": 75,
+  "crons_high_freq": 33,
   "goals_dirs": 70
  },
  "spaces": [
@@ -510,13 +510,6 @@
    "high_freq": true
   },
   {
-   "id": "homelab-board-data-push",
-   "title": "家底图活数据自动推送",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
    "id": "huabu-tunnel-cycle",
    "title": "无限画布隧道保险循环",
    "cadence": "30s",
@@ -868,6 +861,7 @@
   "neat-freak",
   "nsfw-content-baseline",
   "oil-ui",
+  "quark-nfd-trial",
   "qws",
   "qws-interview",
   "qws-zoom-out",
@@ -916,8 +910,8 @@
  ],
  "memory": {
   "memory_md_lines": 147,
-  "memory_files": 234,
-  "people_files": 128
+  "memory_files": 239,
+  "people_files": 131
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -1018,7 +1012,6 @@
    "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
    "HGhub Web 服务自愈巡检",
    "自建节点探针（断网提醒）",
-   "家底图活数据自动推送",
    "无限画布隧道保险循环",
    "邀请额度变化提醒",
    "iOS 签名工具箱隧道保险循环",
