@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08 01:24",
+ "generated_at": "2026-12-09 01:21",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
   "skills_custom": 42,
-  "crons": 75,
-  "crons_high_freq": 33,
-  "goals_dirs": 70
+  "crons": 76,
+  "crons_high_freq": 34,
+  "goals_dirs": 71
  },
  "spaces": [
   {
@@ -489,6 +489,13 @@
    "high_freq": false
   },
   {
+   "id": "hermes-ios-beta-watch",
+   "title": "Hermes iOS TestFlight 开放盯哨",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
    "id": "hghub-web-watchdog",
    "title": "HGhub Web 服务自愈巡检",
    "cadence": "30m",
@@ -899,8 +906,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 23022,
-   "mtime": "2026-12-06"
+   "bytes": 23503,
+   "mtime": "2026-12-08"
   },
   {
    "name": "TOOLS.md",
@@ -909,9 +916,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 147,
-  "memory_files": 239,
-  "people_files": 131
+  "memory_md_lines": 148,
+  "memory_files": 245,
+  "people_files": 133
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -944,6 +951,7 @@
   "grok-x",
   "hermes-agent-ios-availability-watch",
   "hghub-web",
+  "hoody",
   "hoody-free-cloud-pc-registration",
   "instabox-comfyui",
   "ios",
@@ -1010,6 +1018,7 @@
    "duo隧道保险喊醒（30s）",
    "固定出口看门狗（mihomo 自愈）",
    "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
+   "Hermes iOS TestFlight 开放盯哨",
    "HGhub Web 服务自愈巡检",
    "自建节点探针（断网提醒）",
    "无限画布隧道保险循环",
