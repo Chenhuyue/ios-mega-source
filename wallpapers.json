@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-09 09:23",
+ "build": "2026-12-10 09:27",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-09",
+   "title": "荒野的呼吸",
+   "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-08",
    "title": "历史的金色光芒",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-02_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-02_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "title": "瓦莱塔的黎明",
-   "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-01_1080x1920.jpg"
     ]
    }
   }
