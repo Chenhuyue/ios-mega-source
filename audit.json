@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10 01:25",
+ "generated_at": "2026-12-11 01:23",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 43,
-  "crons": 76,
+  "skills_custom": 44,
+  "crons": 78,
   "crons_high_freq": 34,
-  "goals_dirs": 71
+  "goals_dirs": 72
  },
  "spaces": [
   {
@@ -461,6 +461,13 @@
    "high_freq": true
   },
   {
+   "id": "expiry-manager-daily-check",
+   "title": "到期总管每日检查（证件／会员／订阅）",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
    "id": "fixed-egress-mihomo-watchdog",
    "title": "固定出口看门狗（mihomo 自愈）",
    "cadence": "5m",
@@ -619,6 +626,13 @@
    "title": "码池每小时加速",
    "cadence": "1h",
    "per_day": 24,
+   "high_freq": false
+  },
+  {
+   "id": "nanchong-weather-change-alert",
+   "title": "南充天气突变提醒（手册010落地）",
+   "cadence": "daily",
+   "per_day": 1,
    "high_freq": false
   },
   {
@@ -876,6 +890,7 @@
   "recent-design-patterns",
   "repeated_failure_external_review",
   "reverse-lab",
+  "stagger_scheduled_wakeups",
   "ste_zh_fusion",
   "threejs-scene",
   "user_account_quota_use",
@@ -907,8 +922,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 24316,
-   "mtime": "2026-12-09"
+   "bytes": 20480,
+   "mtime": "2026-12-10"
   },
   {
    "name": "TOOLS.md",
@@ -917,9 +932,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 150,
-  "memory_files": 249,
-  "people_files": 135
+  "memory_md_lines": 112,
+  "memory_files": 252,
+  "people_files": 136
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -970,6 +985,7 @@
   "muse-ai",
   "muse-early-access-program-application-wonder-model-testing",
   "muse-scriptable-gist",
+  "muse-skills",
   "n1",
   "nodaroo",
   "parallel-mcp",
