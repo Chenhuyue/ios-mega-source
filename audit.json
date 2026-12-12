@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11 01:23",
+ "generated_at": "2026-12-12 09:20",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 44,
-  "crons": 78,
-  "crons_high_freq": 34,
-  "goals_dirs": 72
+  "skills_custom": 45,
+  "crons": 79,
+  "crons_high_freq": 35,
+  "goals_dirs": 74
  },
  "spaces": [
   {
@@ -496,6 +496,13 @@
    "high_freq": false
   },
   {
+   "id": "gullix-direct-selfheal",
+   "title": "Gullix 直管自愈（换机恢复）",
+   "cadence": "7m",
+   "per_day": 205.71,
+   "high_freq": true
+  },
+  {
    "id": "hermes-ios-beta-watch",
    "title": "Hermes iOS TestFlight 开放盯哨",
    "cadence": "15m",
@@ -880,6 +887,7 @@
   "muse-affect-decay",
   "muse-board-mapping",
   "muse-endocrine",
+  "muse-skill-fusion",
   "neat-freak",
   "nsfw-content-baseline",
   "oil-ui",
@@ -890,20 +898,20 @@
   "recent-design-patterns",
   "repeated_failure_external_review",
   "reverse-lab",
+  "self-serve-gate",
   "stagger_scheduled_wakeups",
   "ste_zh_fusion",
   "threejs-scene",
   "user_account_quota_use",
-  "x_post_fetch",
-  "x_post_reader",
-  "x_post_retrieval",
+  "web_fetch",
+  "x_intel",
   "xiaomi_mimo_tts"
  ],
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 23766,
-   "mtime": "2026-12-03"
+   "bytes": 24417,
+   "mtime": "2026-12-11"
   },
   {
    "name": "SOUL.md",
@@ -913,7 +921,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-11-02"
+   "mtime": "2026-12-12"
   },
   {
    "name": "USER.md",
@@ -922,19 +930,19 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 20480,
-   "mtime": "2026-12-10"
+   "bytes": 19971,
+   "mtime": "2026-12-12"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-11-30"
+   "mtime": "2026-12-12"
   }
  ],
  "memory": {
-  "memory_md_lines": 112,
-  "memory_files": 252,
-  "people_files": 136
+  "memory_md_lines": 106,
+  "memory_files": 257,
+  "people_files": 139
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -965,6 +973,7 @@
   "goal-8",
   "goal-9",
   "grok-x",
+  "gullix",
   "hermes-agent-ios-availability-watch",
   "hghub-web",
   "hoody",
@@ -997,6 +1006,7 @@
   "sherlock",
   "sichuan-female-voice-cloning-with-voicestudio",
   "skills",
+  "solare-free-vps-registration-and-spec-verification",
   "telegram",
   "telegram-2",
   "telegram-api",
@@ -1035,6 +1045,7 @@
    "duo隧道保险喊醒（30s）",
    "固定出口看门狗（mihomo 自愈）",
    "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
+   "Gullix 直管自愈（换机恢复）",
    "Hermes iOS TestFlight 开放盯哨",
    "HGhub Web 服务自愈巡检",
    "自建节点探针（断网提醒）",
