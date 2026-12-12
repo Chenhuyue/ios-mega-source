@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-11 09:23",
+ "build": "2026-12-12 09:20",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-11",
+   "title": "礼赞节日宠儿",
+   "copyright": "一品红植株 (© egiadone/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-11_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-11_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-11_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-11_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-10",
    "title": "礼赞大自然的巨人",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-04_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-04_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "让野外的斑点身影长存",
-   "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-03_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-03_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-03_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-03_1080x1920.jpg"
     ]
    }
   }
