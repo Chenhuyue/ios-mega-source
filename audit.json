@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12 09:20",
+ "generated_at": "2026-12-13 09:22",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 45,
+  "skills_custom": 46,
   "crons": 79,
   "crons_high_freq": 35,
   "goals_dirs": 74
@@ -861,6 +861,7 @@
   }
  ],
  "skills_custom": [
+  "anti-reflex-refusal",
   "anti-self-limit",
   "app_creation_real_device_check",
   "av-panel",
@@ -925,13 +926,13 @@
   },
   {
    "name": "USER.md",
-   "bytes": 503,
-   "mtime": "2026-11-30"
+   "bytes": 507,
+   "mtime": "2026-12-12"
   },
   {
    "name": "MEMORY.md",
-   "bytes": 19971,
-   "mtime": "2026-12-12"
+   "bytes": 20253,
+   "mtime": "2026-12-13"
   },
   {
    "name": "TOOLS.md",
@@ -940,8 +941,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 106,
-  "memory_files": 257,
+  "memory_md_lines": 108,
+  "memory_files": 259,
   "people_files": 139
  },
  "goals_dirs": [
