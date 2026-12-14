@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13 09:22",
+ "generated_at": "2026-12-14 09:22",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
   "skills_custom": 46,
-  "crons": 79,
-  "crons_high_freq": 35,
-  "goals_dirs": 74
+  "crons": 81,
+  "crons_high_freq": 36,
+  "goals_dirs": 76
  },
  "spaces": [
   {
@@ -601,6 +601,13 @@
    "high_freq": true
   },
   {
+   "id": "magpie-gz-patrol",
+   "title": "广州喜鹊巡逻（15分钟）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
    "id": "manyou-tunnel-cycle",
    "title": "漫游办公室隧道保险循环",
    "cadence": "30s",
@@ -783,6 +790,13 @@
    "high_freq": true
   },
   {
+   "id": "tower-subscription-health-check",
+   "title": "塔台订阅每日健康与漂移检查",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
    "id": "tupian-tunnel-cycle",
    "title": "图片提示词库隧道保险循环",
    "cadence": "30s",
@@ -931,8 +945,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 20253,
-   "mtime": "2026-12-13"
+   "bytes": 19718,
+   "mtime": "2026-12-14"
   },
   {
    "name": "TOOLS.md",
@@ -941,9 +955,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 108,
-  "memory_files": 259,
-  "people_files": 139
+  "memory_md_lines": 100,
+  "memory_files": 262,
+  "people_files": 140
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -965,6 +979,8 @@
   "goal-14",
   "goal-15",
   "goal-16",
+  "goal-17",
+  "goal-18",
   "goal-2",
   "goal-3",
   "goal-4",
@@ -1056,6 +1072,7 @@
    "捡垃圾隧道保险喊醒（30s）",
    "VPS 监控看板隧道保险循环",
    "懒猫云套餐监控（家宽／移动高速／性价比）",
+   "广州喜鹊巡逻（15分钟）",
    "漫游办公室隧道保险循环",
    "Muse 助力 16688 最低价监控",
    "Muse 用量 Gist 推送（每15分钟）",
