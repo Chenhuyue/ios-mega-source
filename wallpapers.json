@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-13 09:23",
+ "build": "2026-12-14 09:22",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-13",
+   "title": "观鸟爱好者，集合！",
+   "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-12",
    "title": "身形虽小，强健坚韧",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "title": "童话般的全景",
-   "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-05_1080x1920.jpg"
     ]
    }
   }
