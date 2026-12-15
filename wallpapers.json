@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-14 09:22",
+ "build": "2026-12-15 09:22",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-14",
+   "title": "黑森林中的璀璨灯火",
+   "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-14_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-14_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-14_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-14_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-13",
    "title": "观鸟爱好者，集合！",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-07_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-07_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "title": "冬日的静谧雪境",
-   "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-06_1080x1920.jpg"
     ]
    }
   }
