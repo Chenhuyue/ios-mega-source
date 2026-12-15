@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14 09:22",
+ "generated_at": "2026-12-15 01:22",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 46,
+  "skills_custom": 48,
   "crons": 81,
   "crons_high_freq": 36,
-  "goals_dirs": 76
+  "goals_dirs": 77
  },
  "spaces": [
   {
@@ -903,6 +903,8 @@
   "muse-board-mapping",
   "muse-endocrine",
   "muse-skill-fusion",
+  "muse_self_guide",
+  "muse_skill_scout",
   "neat-freak",
   "nsfw-content-baseline",
   "oil-ui",
@@ -925,8 +927,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 24417,
-   "mtime": "2026-12-11"
+   "bytes": 25682,
+   "mtime": "2026-12-14"
   },
   {
    "name": "SOUL.md",
@@ -936,7 +938,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   },
   {
    "name": "USER.md",
@@ -945,19 +947,19 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 19718,
+   "bytes": 22068,
    "mtime": "2026-12-14"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   }
  ],
  "memory": {
-  "memory_md_lines": 100,
-  "memory_files": 262,
-  "people_files": 140
+  "memory_md_lines": 103,
+  "memory_files": 264,
+  "people_files": 143
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -992,6 +994,7 @@
   "grok-x",
   "gullix",
   "hermes-agent-ios-availability-watch",
+  "hermesagent-independent-deployment",
   "hghub-web",
   "hoody",
   "hoody-free-cloud-pc-registration",
