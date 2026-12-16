@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15 01:22",
+ "generated_at": "2026-12-16 09:21",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 48,
-  "crons": 81,
+  "skills_custom": 50,
+  "crons": 82,
   "crons_high_freq": 36,
-  "goals_dirs": 77
+  "goals_dirs": 78
  },
  "spaces": [
   {
@@ -321,6 +321,13 @@
    "high_freq": false
   },
   {
+   "id": "antigravity-reset-watch",
+   "title": "Antigravity 全员额度重置盯哨",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
    "id": "api-ai-weekly-refresh",
    "title": "API与AI管理每周刷新",
    "cadence": "weekly",
@@ -452,6 +459,13 @@
    "cadence": "30s",
    "per_day": 2880,
    "high_freq": true
+  },
+  {
+   "id": "dnshe-2000822-renewal-remind",
+   "title": "DNSHE 三个免费域名续期提醒（2027年6月）",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
   },
   {
    "id": "duo-tunnel-cycle",
@@ -860,13 +874,6 @@
    "high_freq": true
   },
   {
-   "id": "yunamo-loc-cc-dec16-remind",
-   "title": "yunamo 免费 .loc.cc 域名领取提醒（12月16号）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "ziwei-tunnel-cycle",
    "title": "自慰记录信箱隧道循环（保险）",
    "cadence": "30s",
@@ -882,6 +889,7 @@
   "board_data_sync",
   "brainstorming",
   "chat-no-ai-flavor",
+  "chosen_model_no_substitution",
   "clarify_scope_before_acting",
   "confidence-calibration",
   "confidence_calibration",
@@ -907,6 +915,7 @@
   "muse_skill_scout",
   "neat-freak",
   "nsfw-content-baseline",
+  "nsfw-video-probe",
   "oil-ui",
   "quark-nfd-trial",
   "qws",
@@ -927,8 +936,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 25682,
-   "mtime": "2026-12-14"
+   "bytes": 26307,
+   "mtime": "2026-12-15"
   },
   {
    "name": "SOUL.md",
@@ -938,7 +947,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   },
   {
    "name": "USER.md",
@@ -947,25 +956,26 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 22068,
-   "mtime": "2026-12-14"
+   "bytes": 29196,
+   "mtime": "2026-12-16"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   }
  ],
  "memory": {
-  "memory_md_lines": 103,
-  "memory_files": 264,
-  "people_files": 143
+  "memory_md_lines": 108,
+  "memory_files": 277,
+  "people_files": 145
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
   "3d",
   "ai",
   "akile-ip",
+  "antigravity",
   "api-ai",
   "av",
   "avatar-ultrasharp-v2-d-redo",
