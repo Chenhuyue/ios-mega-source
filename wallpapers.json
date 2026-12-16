@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-15 09:22",
+ "build": "2026-12-16 09:23",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-15",
+   "title": "白雪与山辉",
+   "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-15_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-15_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-15_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-15_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-14",
    "title": "黑森林中的璀璨灯火",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-08_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-08_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "title": "北极光之舞",
-   "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-07_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-07_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-07_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-07_1080x1920.jpg"
     ]
    }
   }
