@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16 09:21",
+ "generated_at": "2026-12-17 01:34",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 50,
+  "skills_custom": 51,
   "crons": 82,
   "crons_high_freq": 36,
-  "goals_dirs": 78
+  "goals_dirs": 81
  },
  "spaces": [
   {
@@ -510,17 +510,17 @@
    "high_freq": false
   },
   {
+   "id": "gpt-codex-reset-watch",
+   "title": "GPT/Codex 全员额度重置盯哨",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
    "id": "gullix-direct-selfheal",
    "title": "Gullix 直管自愈（换机恢复）",
    "cadence": "7m",
    "per_day": 205.71,
-   "high_freq": true
-  },
-  {
-   "id": "hermes-ios-beta-watch",
-   "title": "Hermes iOS TestFlight 开放盯哨",
-   "cadence": "15m",
-   "per_day": 96,
    "high_freq": true
   },
   {
@@ -885,6 +885,7 @@
   "anti-reflex-refusal",
   "anti-self-limit",
   "app_creation_real_device_check",
+  "apple-design",
   "av-panel",
   "board_data_sync",
   "brainstorming",
@@ -947,7 +948,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   },
   {
    "name": "USER.md",
@@ -956,18 +957,18 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 29196,
+   "bytes": 33196,
    "mtime": "2026-12-16"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   }
  ],
  "memory": {
-  "memory_md_lines": 108,
-  "memory_files": 277,
+  "memory_md_lines": 114,
+  "memory_files": 279,
   "people_files": 145
  },
  "goals_dirs": [
@@ -1001,6 +1002,8 @@
   "goal-7",
   "goal-8",
   "goal-9",
+  "google-ai-pro",
+  "gpt-codex",
   "grok-x",
   "gullix",
   "hermes-agent-ios-availability-watch",
@@ -1020,6 +1023,7 @@
   "muse-16688",
   "muse-2",
   "muse-24",
+  "muse-3",
   "muse-account-email-change",
   "muse-ai",
   "muse-early-access-program-application-wonder-model-testing",
@@ -1075,8 +1079,8 @@
    "duo隧道保险喊醒（30s）",
    "固定出口看门狗（mihomo 自愈）",
    "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
+   "GPT/Codex 全员额度重置盯哨",
    "Gullix 直管自愈（换机恢复）",
-   "Hermes iOS TestFlight 开放盯哨",
    "HGhub Web 服务自愈巡检",
    "自建节点探针（断网提醒）",
    "无限画布隧道保险循环",
