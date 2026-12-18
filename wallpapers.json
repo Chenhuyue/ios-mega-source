@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-17 09:37",
+ "build": "2026-12-18 09:24",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-17",
+   "title": "灵感闪耀的光芒",
+   "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-17_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-17_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-17_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-17_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-16",
    "title": "沿途皆是风景",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-10_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-10_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "title": "荒野的呼吸",
-   "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-09_1080x1920.jpg"
     ]
    }
   }
