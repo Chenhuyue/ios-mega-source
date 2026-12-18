@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17 01:34",
+ "generated_at": "2026-12-18 01:22",
  "counts": {
   "spaces": 59,
   "sidebar": 4,
-  "skills_custom": 51,
+  "skills_custom": 57,
   "crons": 82,
   "crons_high_freq": 36,
-  "goals_dirs": 81
+  "goals_dirs": 82
  },
  "spaces": [
   {
@@ -889,9 +889,12 @@
   "av-panel",
   "board_data_sync",
   "brainstorming",
+  "browser_execution_surface_pin",
   "chat-no-ai-flavor",
   "chosen_model_no_substitution",
   "clarify_scope_before_acting",
+  "cloudflare",
+  "cloudflare-one",
   "confidence-calibration",
   "confidence_calibration",
   "conversation_mainline_discipline",
@@ -918,6 +921,7 @@
   "nsfw-content-baseline",
   "nsfw-video-probe",
   "oil-ui",
+  "prices_in_rmb_currency_check",
   "quark-nfd-trial",
   "qws",
   "qws-interview",
@@ -931,6 +935,8 @@
   "threejs-scene",
   "user_account_quota_use",
   "web_fetch",
+  "workers-best-practices",
+  "wrangler",
   "x_intel",
   "xiaomi_mimo_tts"
  ],
@@ -957,8 +963,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 33196,
-   "mtime": "2026-12-16"
+   "bytes": 41101,
+   "mtime": "2026-12-17"
   },
   {
    "name": "TOOLS.md",
@@ -967,9 +973,9 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 114,
-  "memory_files": 279,
-  "people_files": 145
+  "memory_md_lines": 128,
+  "memory_files": 287,
+  "people_files": 151
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
@@ -981,6 +987,7 @@
   "av",
   "avatar-ultrasharp-v2-d-redo",
   "chat-title-daily-organization",
+  "chatgpt-plus-codex",
   "clash-bot-72",
   "cue-manus-registration",
   "flexus-l-36",
