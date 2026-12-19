@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-19",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -304,6 +304,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-05"
+  },
+  {
+   "name": "煤球成长时间线",
+   "slug": "mei-qiu-cheng-chang-shi-jian-xian",
+   "color": "#6366F1",
+   "mark": "煤球",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-19"
   }
  ]
 }
