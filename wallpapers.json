@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-18 09:24",
+ "build": "2026-12-19 09:22",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-18",
+   "title": "黑白相映的冬天",
+   "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-18_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-18_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-18_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-18_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-17",
    "title": "灵感闪耀的光芒",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-11_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-11_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "title": "礼赞大自然的巨人",
-   "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-10_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-10_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-10_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-10_1080x1920.jpg"
     ]
    }
   }
