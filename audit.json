@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18 01:22",
+ "generated_at": "2026-12-19 01:22",
  "counts": {
-  "spaces": 59,
-  "sidebar": 4,
-  "skills_custom": 57,
-  "crons": 82,
+  "spaces": 60,
+  "sidebar": 5,
+  "skills_custom": 60,
+  "crons": 84,
   "crons_high_freq": 36,
-  "goals_dirs": 82
+  "goals_dirs": 84
  },
  "spaces": [
   {
@@ -138,6 +138,11 @@
    "name": "Muse 办公室",
    "slug": "man-you-ban-gong-shi",
    "placement": "library"
+  },
+  {
+   "name": "煤球成长时间线",
+   "slug": "mei-qiu-cheng-chang-shi-jian-xian",
+   "placement": "sidebar"
   },
   {
    "name": "Muse 办公室 · 公开快照",
@@ -342,6 +347,13 @@
    "high_freq": true
   },
   {
+   "id": "av-daily-missav-discovery",
+   "title": "AV MissAV 发现腿每日入池",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
    "id": "av-daily-new-films-report",
    "title": "AV面板每日上新汇报",
    "cadence": "daily",
@@ -431,6 +443,13 @@
    "cadence": "15m",
    "per_day": 96,
    "high_freq": true
+  },
+  {
+   "id": "daily-self-learning",
+   "title": "每日自学岗交作业",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
   },
   {
    "id": "deals-digest-morning",
@@ -529,13 +548,6 @@
    "cadence": "30m",
    "per_day": 48,
    "high_freq": true
-  },
-  {
-   "id": "hk-cmin2-expiry-remind",
-   "title": "香港CMIN2 到期提醒（提前2天）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
   },
   {
    "id": "hk-cmin2-probe",
@@ -769,6 +781,13 @@
    "high_freq": true
   },
   {
+   "id": "skill-ledger-weekly",
+   "title": "技能吃灰周巡查",
+   "cadence": "weekly",
+   "per_day": 0.14,
+   "high_freq": false
+  },
+  {
    "id": "skills-manager-daily-refresh",
    "title": "Skills 管理器每日刷新",
    "cadence": "daily",
@@ -882,6 +901,7 @@
   }
  ],
  "skills_custom": [
+  "algorithm-scout",
   "anti-reflex-refusal",
   "anti-self-limit",
   "app_creation_real_device_check",
@@ -902,6 +922,7 @@
   "dbs",
   "defect_discovery",
   "delivery_gate",
+  "douyin-share-dl",
   "flyai",
   "generative-ui",
   "grok_x_search",
@@ -932,6 +953,7 @@
   "self-serve-gate",
   "stagger_scheduled_wakeups",
   "ste_zh_fusion",
+  "stuck_queue_zero_output_alarm",
   "threejs-scene",
   "user_account_quota_use",
   "web_fetch",
@@ -963,8 +985,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 41101,
-   "mtime": "2026-12-17"
+   "bytes": 53455,
+   "mtime": "2026-12-18"
   },
   {
    "name": "TOOLS.md",
@@ -973,8 +995,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 128,
-  "memory_files": 287,
+  "memory_md_lines": 144,
+  "memory_files": 289,
   "people_files": 151
  },
  "goals_dirs": [
@@ -983,6 +1005,7 @@
   "ai",
   "akile-ip",
   "antigravity",
+  "antigravity-30",
   "api-ai",
   "av",
   "avatar-ultrasharp-v2-d-redo",
@@ -1059,6 +1082,7 @@
   "vps",
   "vps-2",
   "workbuddy",
+  "x",
   "x-suggestive-image-prompt-collection"
  ],
  "services": [
