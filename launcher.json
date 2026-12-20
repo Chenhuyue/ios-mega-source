@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -313,6 +313,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-19"
+  },
+  {
+   "name": "空间连通性测试",
+   "slug": "kong-jian-lian-tong-xing-ce-shi",
+   "color": "#84CC16",
+   "mark": "空间",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-20"
   }
  ]
 }
