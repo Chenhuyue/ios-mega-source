@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19 01:22",
+ "generated_at": "2026-12-20 01:22",
  "counts": {
-  "spaces": 60,
-  "sidebar": 5,
+  "spaces": 61,
+  "sidebar": 7,
   "skills_custom": 60,
-  "crons": 84,
+  "crons": 86,
   "crons_high_freq": 36,
-  "goals_dirs": 84
+  "goals_dirs": 86
  },
  "spaces": [
   {
@@ -37,7 +37,7 @@
   {
    "name": "AV 个性化推荐",
    "slug": "av-ge-xing-hua-tui-jian",
-   "placement": "library"
+   "placement": "sidebar"
   },
   {
    "name": "AV 个性化推荐 · 私有快照",
@@ -128,6 +128,11 @@
    "name": "捡垃圾情报站 · 公开快照",
    "slug": "jian-la-ji-qing-bao-zhan-gong-kai-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "空间连通性测试",
+   "slug": "kong-jian-lian-tong-xing-ce-shi",
+   "placement": "sidebar"
   },
   {
    "name": "空间启动器",
@@ -319,6 +324,13 @@
    "high_freq": false
   },
   {
+   "id": "amd-daily-exchange",
+   "title": "AMD积分每日兑换",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
    "id": "anti-limit-canary",
    "title": "反设限金丝雀：每日回扫设限断言违例",
    "cadence": "daily",
@@ -396,10 +408,17 @@
    "high_freq": false
   },
   {
-   "id": "av-tunnel-cycle",
-   "title": "AV 板隧道恢复岗（喊醒 tunnelcycle）",
-   "cadence": "30s",
-   "per_day": 2880,
+   "id": "av-reverify-baseline-check-20261220",
+   "title": "AV 提取重验基线核查（一次性）",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
+   "id": "av-reverify-batch",
+   "title": "AV 提取重验跑批",
+   "cadence": "5m",
+   "per_day": 288,
    "high_freq": true
   },
   {
@@ -985,8 +1004,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 53455,
-   "mtime": "2026-12-18"
+   "bytes": 64108,
+   "mtime": "2026-12-19"
   },
   {
    "name": "TOOLS.md",
@@ -995,15 +1014,17 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 144,
-  "memory_files": 289,
-  "people_files": 151
+  "memory_md_lines": 151,
+  "memory_files": 300,
+  "people_files": 157
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
   "3d",
   "ai",
   "akile-ip",
+  "altare",
+  "amd",
   "antigravity",
   "antigravity-30",
   "api-ai",
@@ -1101,7 +1122,7 @@
  "flags": {
   "high_freq_crons": [
    "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
-   "AV 板隧道恢复岗（喊醒 tunnelcycle）",
+   "AV 提取重验跑批",
    "看板同步事件调度（变化后自动触发受影响看板）",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
