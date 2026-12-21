@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-20 09:22",
+ "build": "2026-12-21 09:19",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-20",
+   "title": "班夫的美景",
+   "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-19",
    "title": "温暖极夜",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "title": "身形虽小，强健坚韧",
-   "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-12_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-12_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-12_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-12_1080x1920.jpg"
     ]
    }
   }
