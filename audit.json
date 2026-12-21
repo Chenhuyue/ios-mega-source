@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20 01:22",
+ "generated_at": "2026-12-21 09:19",
  "counts": {
   "spaces": 61,
   "sidebar": 7,
   "skills_custom": 60,
   "crons": 86,
   "crons_high_freq": 36,
-  "goals_dirs": 86
+  "goals_dirs": 87
  },
  "spaces": [
   {
@@ -408,13 +408,6 @@
    "high_freq": false
   },
   {
-   "id": "av-reverify-baseline-check-20261220",
-   "title": "AV 提取重验基线核查（一次性）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "av-reverify-batch",
    "title": "AV 提取重验跑批",
    "cadence": "5m",
@@ -800,6 +793,13 @@
    "high_freq": true
   },
   {
+   "id": "simsalasim-launch-watch",
+   "title": "simsalasim-launch-watch",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
    "id": "skill-ledger-weekly",
    "title": "技能吃灰周巡查",
    "cadence": "weekly",
@@ -995,7 +995,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   },
   {
    "name": "USER.md",
@@ -1004,18 +1004,18 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 64108,
-   "mtime": "2026-12-19"
+   "bytes": 70103,
+   "mtime": "2026-12-21"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   }
  ],
  "memory": {
-  "memory_md_lines": 151,
-  "memory_files": 300,
+  "memory_md_lines": 160,
+  "memory_files": 302,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1090,6 +1090,7 @@
   "shelved-and-unfinished-overview",
   "sherlock",
   "sichuan-female-voice-cloning-with-voicestudio",
+  "simsalasim",
   "skills",
   "solare-free-vps-registration-and-spec-verification",
   "telegram",
