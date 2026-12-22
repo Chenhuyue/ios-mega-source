@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 09:19",
+ "generated_at": "2026-12-22 09:21",
  "counts": {
   "spaces": 61,
   "sidebar": 7,
@@ -1004,7 +1004,7 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 70103,
+   "bytes": 70944,
    "mtime": "2026-12-21"
   },
   {
@@ -1014,8 +1014,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 160,
-  "memory_files": 302,
+  "memory_md_lines": 161,
+  "memory_files": 304,
   "people_files": 157
  },
  "goals_dirs": [
