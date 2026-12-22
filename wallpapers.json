@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-21 09:19",
+ "build": "2026-12-22 09:22",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-21",
+   "title": "最长之夜的金色光芒",
+   "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-21_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-21_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-21_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-21_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-20",
    "title": "班夫的美景",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-14_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-14_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-13",
-   "title": "观鸟爱好者，集合！",
-   "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-13_1080x1920.jpg"
     ]
    }
   }
