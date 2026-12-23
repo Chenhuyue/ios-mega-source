@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22 09:21",
+ "generated_at": "2026-12-23 09:20",
  "counts": {
   "spaces": 61,
   "sidebar": 7,
   "skills_custom": 60,
-  "crons": 86,
+  "crons": 87,
   "crons_high_freq": 36,
-  "goals_dirs": 87
+  "goals_dirs": 88
  },
  "spaces": [
   {
@@ -455,6 +455,13 @@
    "cadence": "15m",
    "per_day": 96,
    "high_freq": true
+  },
+  {
+   "id": "daily-podcast-mix",
+   "title": "每日大杂烩播客",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
   },
   {
    "id": "daily-self-learning",
@@ -1004,8 +1011,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 70944,
-   "mtime": "2026-12-21"
+   "bytes": 75633,
+   "mtime": "2026-12-23"
   },
   {
    "name": "TOOLS.md",
@@ -1014,8 +1021,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 161,
-  "memory_files": 304,
+  "memory_md_lines": 162,
+  "memory_files": 306,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1045,6 +1052,7 @@
   "goal-16",
   "goal-17",
   "goal-18",
+  "goal-19",
   "goal-2",
   "goal-3",
   "goal-4",
