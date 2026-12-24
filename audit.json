@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23 09:20",
+ "generated_at": "2026-12-24 01:21",
  "counts": {
-  "spaces": 61,
-  "sidebar": 7,
-  "skills_custom": 60,
-  "crons": 87,
+  "spaces": 62,
+  "sidebar": 8,
+  "skills_custom": 61,
+  "crons": 88,
   "crons_high_freq": 36,
-  "goals_dirs": 88
+  "goals_dirs": 89
  },
  "spaces": [
   {
@@ -147,6 +147,11 @@
   {
    "name": "煤球成长时间线",
    "slug": "mei-qiu-cheng-chang-shi-jian-xian",
+   "placement": "sidebar"
+  },
+  {
+   "name": "煤球语音视频空间",
+   "slug": "mei-qiu-yu-yin-shi-pin-kong-jian",
    "placement": "sidebar"
   },
   {
@@ -459,6 +464,13 @@
   {
    "id": "daily-podcast-mix",
    "title": "每日大杂烩播客",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "daily-prompt-translator-podcast",
+   "title": "每日提示词翻译器播客",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -968,6 +980,7 @@
   "nsfw-content-baseline",
   "nsfw-video-probe",
   "oil-ui",
+  "pose-to-video-prompt",
   "prices_in_rmb_currency_check",
   "quark-nfd-trial",
   "qws",
@@ -991,8 +1004,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 26307,
-   "mtime": "2026-12-15"
+   "bytes": 26771,
+   "mtime": "2026-12-23"
   },
   {
    "name": "SOUL.md",
@@ -1002,7 +1015,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   },
   {
    "name": "USER.md",
@@ -1011,18 +1024,18 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 75633,
+   "bytes": 82240,
    "mtime": "2026-12-23"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   }
  ],
  "memory": {
-  "memory_md_lines": 162,
-  "memory_files": 306,
+  "memory_md_lines": 169,
+  "memory_files": 308,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1054,6 +1067,7 @@
   "goal-18",
   "goal-19",
   "goal-2",
+  "goal-20",
   "goal-3",
   "goal-4",
   "goal-5",
