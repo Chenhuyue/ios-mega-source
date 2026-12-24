@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -322,6 +322,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-20"
+  },
+  {
+   "name": "煤球语音视频空间",
+   "slug": "mei-qiu-yu-yin-shi-pin-kong-jian",
+   "color": "#818CF8",
+   "mark": "煤球",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-24"
   }
  ]
 }
