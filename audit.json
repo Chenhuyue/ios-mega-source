@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 01:21",
+ "generated_at": "2026-12-25 09:21",
  "counts": {
   "spaces": 62,
   "sidebar": 8,
-  "skills_custom": 61,
+  "skills_custom": 62,
   "crons": 88,
   "crons_high_freq": 36,
   "goals_dirs": 89
@@ -945,6 +945,7 @@
   "app_creation_real_device_check",
   "apple-design",
   "av-panel",
+  "backview-image-series",
   "board_data_sync",
   "brainstorming",
   "browser_execution_surface_pin",
@@ -1004,8 +1005,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 26771,
-   "mtime": "2026-12-23"
+   "bytes": 27436,
+   "mtime": "2026-12-24"
   },
   {
    "name": "SOUL.md",
@@ -1015,7 +1016,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   },
   {
    "name": "USER.md",
@@ -1024,18 +1025,18 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 82240,
-   "mtime": "2026-12-23"
+   "bytes": 25443,
+   "mtime": "2026-12-25"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   }
  ],
  "memory": {
-  "memory_md_lines": 169,
-  "memory_files": 308,
+  "memory_md_lines": 68,
+  "memory_files": 315,
   "people_files": 157
  },
  "goals_dirs": [
