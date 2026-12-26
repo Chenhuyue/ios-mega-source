@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -331,6 +331,33 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-24"
+  },
+  {
+   "name": "煤球 360° 展台",
+   "slug": "mei-qiu-360deg-zhan-tai",
+   "color": "#F472B6",
+   "mark": "煤球",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-26"
+  },
+  {
+   "name": "Succubai 中文看板",
+   "slug": "succubai-zhong-wen-kan-ban",
+   "color": "#34D399",
+   "mark": "Su",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-26"
+  },
+  {
+   "name": "图书馆看板",
+   "slug": "tu-shu-guan-kan-ban",
+   "color": "#FBBF24",
+   "mark": "图书",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-26"
   }
  ]
 }
