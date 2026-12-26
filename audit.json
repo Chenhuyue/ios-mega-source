@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25 09:21",
+ "generated_at": "2026-12-26 01:22",
  "counts": {
-  "spaces": 62,
-  "sidebar": 8,
-  "skills_custom": 62,
-  "crons": 88,
+  "spaces": 65,
+  "sidebar": 11,
+  "skills_custom": 64,
+  "crons": 89,
   "crons_high_freq": 36,
-  "goals_dirs": 89
+  "goals_dirs": 92
  },
  "spaces": [
   {
@@ -145,6 +145,11 @@
    "placement": "library"
   },
   {
+   "name": "煤球 360° 展台",
+   "slug": "mei-qiu-360deg-zhan-tai",
+   "placement": "sidebar"
+  },
+  {
    "name": "煤球成长时间线",
    "slug": "mei-qiu-cheng-chang-shi-jian-xian",
    "placement": "sidebar"
@@ -210,6 +215,11 @@
    "placement": "library"
   },
   {
+   "name": "Succubai 中文看板",
+   "slug": "succubai-zhong-wen-kan-ban",
+   "placement": "sidebar"
+  },
+  {
    "name": "Telegram 管理看板",
    "slug": "telegram-guan-li-kan-ban",
    "placement": "library"
@@ -228,6 +238,11 @@
    "name": "图片提示词库 · 私有快照",
    "slug": "tu-pian-ti-shi-ci-ku-si-you-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "图书馆看板",
+   "slug": "tu-shu-guan-kan-ban",
+   "placement": "sidebar"
   },
   {
    "name": "VPS 监控看板",
@@ -644,6 +659,13 @@
    "high_freq": false
   },
   {
+   "id": "kz-ticket-refund-check",
+   "title": "哈萨克工单3天检查退款",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
    "id": "launcher-audit-daily-refresh",
    "title": "空间启动器自查数据每日刷新",
    "cadence": "daily",
@@ -990,10 +1012,12 @@
   "recent-design-patterns",
   "repeated_failure_external_review",
   "reverse-lab",
+  "roleplay-dual-check",
   "self-serve-gate",
   "stagger_scheduled_wakeups",
   "ste_zh_fusion",
   "stuck_queue_zero_output_alarm",
+  "telegram-resource-search",
   "threejs-scene",
   "user_account_quota_use",
   "web_fetch",
@@ -1016,7 +1040,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   },
   {
    "name": "USER.md",
@@ -1025,23 +1049,24 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 25443,
+   "bytes": 33895,
    "mtime": "2026-12-25"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   }
  ],
  "memory": {
-  "memory_md_lines": 68,
-  "memory_files": 315,
+  "memory_md_lines": 70,
+  "memory_files": 317,
   "people_files": 157
  },
  "goals_dirs": [
   "2000822-remote-service-domain",
   "3d",
+  "6-3",
   "ai",
   "akile-ip",
   "altare",
@@ -1069,6 +1094,7 @@
   "goal-19",
   "goal-2",
   "goal-20",
+  "goal-21",
   "goal-3",
   "goal-4",
   "goal-5",
@@ -1116,6 +1142,7 @@
   "simsalasim",
   "skills",
   "solare-free-vps-registration-and-spec-verification",
+  "swarmholler",
   "telegram",
   "telegram-2",
   "telegram-api",
