@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26 01:22",
+ "generated_at": "2026-12-27 09:21",
  "counts": {
   "spaces": 65,
   "sidebar": 11,
-  "skills_custom": 64,
-  "crons": 89,
-  "crons_high_freq": 36,
-  "goals_dirs": 92
+  "skills_custom": 66,
+  "crons": 86,
+  "crons_high_freq": 24,
+  "goals_dirs": 93
  },
  "spaces": [
   {
@@ -435,17 +435,24 @@
    "high_freq": true
   },
   {
-   "id": "board-sync-event-dispatch",
-   "title": "看板同步事件调度（变化后自动触发受影响看板）",
-   "cadence": "15m",
-   "per_day": 96,
-   "high_freq": true
-  },
-  {
    "id": "capability-ledger-weekly-probe",
    "title": "能力账本每周验活",
    "cadence": "weekly",
    "per_day": 0.14,
+   "high_freq": false
+  },
+  {
+   "id": "capcut-credits-check",
+   "title": "复核 CapCut 30000 积分到账",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
+   "id": "capcut-wrap-reminder",
+   "title": "提醒 CapCut 积分封装需求",
+   "cadence": "runonce",
+   "per_day": 0,
    "high_freq": false
   },
   {
@@ -467,13 +474,6 @@
    "title": "云电脑出图台隧道保险循环",
    "cadence": "30s",
    "per_day": 2880,
-   "high_freq": true
-  },
-  {
-   "id": "clouds666-market-monitor",
-   "title": "六六云二手市场监控（性价比／移动／IP干净）",
-   "cadence": "15m",
-   "per_day": 96,
    "high_freq": true
   },
   {
@@ -547,17 +547,10 @@
    "high_freq": false
   },
   {
-   "id": "fixed-egress-mihomo-watchdog",
-   "title": "固定出口看门狗（mihomo 自愈）",
-   "cadence": "5m",
-   "per_day": 288,
-   "high_freq": true
-  },
-  {
    "id": "fuckip-plan-monitor",
-   "title": "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
-   "cadence": "15m",
-   "per_day": 96,
+   "title": "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
+   "cadence": "30m",
+   "per_day": 48,
    "high_freq": true
   },
   {
@@ -577,29 +570,15 @@
   {
    "id": "gpt-codex-reset-watch",
    "title": "GPT/Codex 全员额度重置盯哨",
-   "cadence": "15m",
-   "per_day": 96,
-   "high_freq": true
-  },
-  {
-   "id": "gullix-direct-selfheal",
-   "title": "Gullix 直管自愈（换机恢复）",
-   "cadence": "7m",
-   "per_day": 205.71,
-   "high_freq": true
+   "cadence": "12h",
+   "per_day": 2,
+   "high_freq": false
   },
   {
    "id": "hghub-web-watchdog",
    "title": "HGhub Web 服务自愈巡检",
    "cadence": "30m",
    "per_day": 48,
-   "high_freq": true
-  },
-  {
-   "id": "hk-cmin2-probe",
-   "title": "自建节点探针（断网提醒）",
-   "cadence": "15m",
-   "per_day": 96,
    "high_freq": true
   },
   {
@@ -612,9 +591,9 @@
   {
    "id": "invite-quota-change-alert",
    "title": "邀请额度变化提醒",
-   "cadence": "15m",
-   "per_day": 96,
-   "high_freq": true
+   "cadence": "12h",
+   "per_day": 2,
+   "high_freq": false
   },
   {
    "id": "ios-signing-sources-daily-probe",
@@ -673,17 +652,10 @@
    "high_freq": false
   },
   {
-   "id": "lazycat-plan-monitor",
-   "title": "懒猫云套餐监控（家宽／移动高速／性价比）",
-   "cadence": "15m",
-   "per_day": 96,
-   "high_freq": true
-  },
-  {
    "id": "magpie-gz-patrol",
-   "title": "广州喜鹊巡逻（15分钟）",
-   "cadence": "15m",
-   "per_day": 96,
+   "title": "广州喜鹊巡逻（30分钟）",
+   "cadence": "30m",
+   "per_day": 48,
    "high_freq": true
   },
   {
@@ -696,16 +668,9 @@
   {
    "id": "muse-boost-price-watch",
    "title": "Muse 助力 16688 最低价监控",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
-   "id": "muse-usage-gist-push",
-   "title": "Muse 用量 Gist 推送（每15分钟）",
-   "cadence": "15m",
-   "per_day": 96,
-   "high_freq": true
+   "cadence": "1h",
+   "per_day": 24,
+   "high_freq": false
   },
   {
    "id": "museboost-daily-use",
@@ -748,6 +713,20 @@
    "cadence": "10s",
    "per_day": 8640,
    "high_freq": true
+  },
+  {
+   "id": "pirten-levelup-care",
+   "title": "Pirten 升档养护",
+   "cadence": "12h",
+   "per_day": 2,
+   "high_freq": false
+  },
+  {
+   "id": "pojia-board-daily-learn",
+   "title": "破甲心得版每日扫描学习",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
   },
   {
    "id": "polymarket-board-refresh-2h",
@@ -835,7 +814,7 @@
   },
   {
    "id": "simsalasim-launch-watch",
-   "title": "simsalasim-launch-watch",
+   "title": "Simsalasim 上线盯哨",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -913,9 +892,9 @@
   {
    "id": "vps-candidates-sync-30m",
    "title": "VPS 候选套餐同步",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
+   "cadence": "1h",
+   "per_day": 24,
+   "high_freq": false
   },
   {
    "id": "vpsassets-tunnel-cycle",
@@ -934,9 +913,9 @@
   {
    "id": "xianyu-hat-monitor",
    "title": "闲鱼侧绣礼帽监控（低于120）",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
+   "cadence": "1h",
+   "per_day": 24,
+   "high_freq": false
   },
   {
    "id": "xianyu-thinksmart-monitor",
@@ -990,6 +969,7 @@
   "identity_gated_task_handoff",
   "img2threejs",
   "local-turnstile-route",
+  "media-image",
   "memory_scene_split",
   "monitor_alert_dedup",
   "motion-design",
@@ -1014,6 +994,7 @@
   "reverse-lab",
   "roleplay-dual-check",
   "self-serve-gate",
+  "side-chat-governance",
   "stagger_scheduled_wakeups",
   "ste_zh_fusion",
   "stuck_queue_zero_output_alarm",
@@ -1029,8 +1010,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 27436,
-   "mtime": "2026-12-24"
+   "bytes": 29245,
+   "mtime": "2026-12-27"
   },
   {
    "name": "SOUL.md",
@@ -1040,7 +1021,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   },
   {
    "name": "USER.md",
@@ -1049,18 +1030,18 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 33895,
-   "mtime": "2026-12-25"
+   "bytes": 19985,
+   "mtime": "2026-12-27"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-11"
+   "mtime": "2026-12-12"
   }
  ],
  "memory": {
-  "memory_md_lines": 70,
-  "memory_files": 317,
+  "memory_md_lines": 75,
+  "memory_files": 319,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1076,6 +1057,7 @@
   "api-ai",
   "av",
   "avatar-ultrasharp-v2-d-redo",
+  "capcut-30000",
   "chat-title-daily-organization",
   "chatgpt-plus-codex",
   "clash-bot-72",
@@ -1174,28 +1156,18 @@
   "high_freq_crons": [
    "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
    "AV 提取重验跑批",
-   "看板同步事件调度（变化后自动触发受影响看板）",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
-   "六六云二手市场监控（性价比／移动／IP干净）",
    "薅羊毛隧道保险喊醒（30s）",
    "duo隧道保险喊醒（30s）",
-   "固定出口看门狗（mihomo 自愈）",
-   "独角鲸云套餐监控（性价比／移动高速／IP-AI）",
-   "GPT/Codex 全员额度重置盯哨",
-   "Gullix 直管自愈（换机恢复）",
+   "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
    "HGhub Web 服务自愈巡检",
-   "自建节点探针（断网提醒）",
    "无限画布隧道保险循环",
-   "邀请额度变化提醒",
    "iOS 签名工具箱隧道保险循环",
    "捡垃圾隧道保险喊醒（30s）",
    "VPS 监控看板隧道保险循环",
-   "懒猫云套餐监控（家宽／移动高速／性价比）",
-   "广州喜鹊巡逻（15分钟）",
+   "广州喜鹊巡逻（30分钟）",
    "漫游办公室隧道保险循环",
-   "Muse 助力 16688 最低价监控",
-   "Muse 用量 Gist 推送（每15分钟）",
    "3D办公室隧道循环",
    "Recent 拆解看板隧道保险循环",
    "网名雷达隧道保险循环",
@@ -1203,9 +1175,7 @@
    "Telegram 管理看板隧道保险喊醒（30s）",
    "图片提示词库隧道保险循环",
    "VPS 资产实时同步",
-   "VPS 候选套餐同步",
    "VPS 资产台账信箱隧道循环（保险，先禁用待协调者启用）",
-   "闲鱼侧绣礼帽监控（低于120）",
    "闲鱼隧道保险喊醒（30s）",
    "自慰记录信箱隧道循环（保险）"
   ],
