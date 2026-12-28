@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27 09:21",
+ "generated_at": "2026-12-28 09:22",
  "counts": {
-  "spaces": 65,
-  "sidebar": 11,
-  "skills_custom": 66,
-  "crons": 86,
+  "spaces": 67,
+  "sidebar": 13,
+  "skills_custom": 68,
+  "crons": 90,
   "crons_high_freq": 24,
   "goals_dirs": 93
  },
@@ -155,6 +155,11 @@
    "placement": "sidebar"
   },
   {
+   "name": "煤球 rig 原型",
+   "slug": "mei-qiu-rig-yuan-xing",
+   "placement": "sidebar"
+  },
+  {
    "name": "煤球语音视频空间",
    "slug": "mei-qiu-yu-yin-shi-pin-kong-jian",
    "placement": "sidebar"
@@ -173,6 +178,11 @@
    "name": "Muse 宠物房 · 公开快照",
    "slug": "muse-chong-wu-fang-gong-kai-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "Pixel Worlds 小世界看板",
+   "slug": "pixel-worlds-xiao-shi-jie-kan-ban",
+   "placement": "sidebar"
   },
   {
    "name": "Polymarket 规则歧义盘看板",
@@ -379,6 +389,13 @@
    "high_freq": true
   },
   {
+   "id": "apoul-try-reminder",
+   "title": "apoul 中转站试用",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
    "id": "av-daily-missav-discovery",
    "title": "AV MissAV 发现腿每日入池",
    "cadence": "daily",
@@ -458,8 +475,8 @@
   {
    "id": "chat-title-daily-tidy",
    "title": "对话标题每日智能整理",
-   "cadence": "daily",
-   "per_day": 1,
+   "cadence": "weekly",
+   "per_day": 0.14,
    "high_freq": false
   },
   {
@@ -575,6 +592,13 @@
    "high_freq": false
   },
   {
+   "id": "gpt-codex-third-reset-confirm-20261228",
+   "title": "确认 GPT/Codex 第三次重置落地",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
    "id": "hghub-web-watchdog",
    "title": "HGhub Web 服务自愈巡检",
    "cadence": "30m",
@@ -668,7 +692,7 @@
   {
    "id": "muse-boost-price-watch",
    "title": "Muse 助力 16688 最低价监控",
-   "cadence": "1h",
+   "cadence": "60m",
    "per_day": 24,
    "high_freq": false
   },
@@ -740,6 +764,13 @@
    "title": "Polymarket 规则歧义盘监控（时间卡Bug／抠字眼）",
    "cadence": "2h",
    "per_day": 12,
+   "high_freq": false
+  },
+  {
+   "id": "prompt-free-channels-daily",
+   "title": "提示词库免费通道每日收集",
+   "cadence": "daily",
+   "per_day": 1,
    "high_freq": false
   },
   {
@@ -869,6 +900,13 @@
    "high_freq": false
   },
   {
+   "id": "truejpeg-prompt-monitor",
+   "title": "TrueJPEG prompt 上新监控",
+   "cadence": "6h",
+   "per_day": 4,
+   "high_freq": false
+  },
+  {
    "id": "tupian-tunnel-cycle",
    "title": "图片提示词库隧道保险循环",
    "cadence": "30s",
@@ -892,7 +930,7 @@
   {
    "id": "vps-candidates-sync-30m",
    "title": "VPS 候选套餐同步",
-   "cadence": "1h",
+   "cadence": "60m",
    "per_day": 24,
    "high_freq": false
   },
@@ -913,7 +951,7 @@
   {
    "id": "xianyu-hat-monitor",
    "title": "闲鱼侧绣礼帽监控（低于120）",
-   "cadence": "1h",
+   "cadence": "60m",
    "per_day": 24,
    "high_freq": false
   },
@@ -983,6 +1021,7 @@
   "nsfw-content-baseline",
   "nsfw-video-probe",
   "oil-ui",
+  "pixel-worlds",
   "pose-to-video-prompt",
   "prices_in_rmb_currency_check",
   "quark-nfd-trial",
@@ -993,6 +1032,7 @@
   "repeated_failure_external_review",
   "reverse-lab",
   "roleplay-dual-check",
+  "seek-vault-universal",
   "self-serve-gate",
   "side-chat-governance",
   "stagger_scheduled_wakeups",
@@ -1010,7 +1050,7 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 29245,
+   "bytes": 30360,
    "mtime": "2026-12-27"
   },
   {
@@ -1030,8 +1070,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 19985,
-   "mtime": "2026-12-27"
+   "bytes": 20161,
+   "mtime": "2026-12-28"
   },
   {
    "name": "TOOLS.md",
@@ -1040,8 +1080,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 75,
-  "memory_files": 319,
+  "memory_md_lines": 76,
+  "memory_files": 323,
   "people_files": 157
  },
  "goals_dirs": [
