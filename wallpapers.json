@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-27 09:21",
+ "build": "2026-12-28 09:23",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-27",
+   "title": "砂岩上的雕刻",
+   "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-27_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-27_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-27_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-27_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-26",
    "title": "冰山诞生的地方",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "title": "温暖极夜",
-   "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-19_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-19_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-19_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-19_1080x1920.jpg"
     ]
    }
   }
