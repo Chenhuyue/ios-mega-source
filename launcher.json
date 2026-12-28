@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -358,6 +358,24 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-26"
+  },
+  {
+   "name": "煤球 rig 原型",
+   "slug": "mei-qiu-rig-yuan-xing",
+   "color": "#6366F1",
+   "mark": "煤球",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "Pixel Worlds 小世界看板",
+   "slug": "pixel-worlds-xiao-shi-jie-kan-ban",
+   "color": "#84CC16",
+   "mark": "Pi",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-28"
   }
  ]
 }
