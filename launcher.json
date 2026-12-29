@@ -403,6 +403,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-29"
+  },
+  {
+   "name": "煤球 OS",
+   "slug": "mei-qiu-os",
+   "color": "#FBBF24",
+   "mark": "煤球",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-29"
   }
  ]
 }
