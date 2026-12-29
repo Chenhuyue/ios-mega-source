@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28 12:15",
+ "generated_at": "2026-12-29 09:21",
  "counts": {
-  "spaces": 67,
-  "sidebar": 13,
-  "skills_custom": 67,
-  "crons": 86,
+  "spaces": 69,
+  "sidebar": 15,
+  "skills_custom": 69,
+  "crons": 89,
   "crons_high_freq": 24,
-  "goals_dirs": 93
+  "goals_dirs": 96
  },
  "spaces": [
   {
@@ -240,6 +240,11 @@
    "placement": "library"
   },
   {
+   "name": "提示词测试词库",
+   "slug": "ti-shi-ci-ce-shi-ci-ku",
+   "placement": "sidebar"
+  },
+  {
    "name": "图片提示词库",
    "slug": "tu-pian-ti-shi-ci-ku",
    "placement": "library"
@@ -252,6 +257,11 @@
   {
    "name": "图书馆看板",
    "slug": "tu-shu-guan-kan-ban",
+   "placement": "sidebar"
+  },
+  {
+   "name": "UncensoredLabs Harness",
+   "slug": "uncensoredlabs-harness",
    "placement": "sidebar"
   },
   {
@@ -508,6 +518,13 @@
    "high_freq": false
   },
   {
+   "id": "devsky-queue-watch",
+   "title": "Devsky 免费机排队盯哨",
+   "cadence": "6h",
+   "per_day": 4,
+   "high_freq": false
+  },
+  {
    "id": "dianzi-deals-daily-refresh",
    "title": "电子产品好价刷新",
    "cadence": "2h",
@@ -634,13 +651,6 @@
    "high_freq": false
   },
   {
-   "id": "kz-ticket-refund-check",
-   "title": "哈萨克工单3天检查退款",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "launcher-audit-daily-refresh",
    "title": "空间启动器自查数据每日刷新",
    "cadence": "daily",
@@ -666,6 +676,13 @@
    "title": "Muse 助力 16688 最低价监控",
    "cadence": "60m",
    "per_day": 24,
+   "high_freq": false
+  },
+  {
+   "id": "muse-ops-weekly-audit",
+   "title": "三层钩子每周审计",
+   "cadence": "weekly",
+   "per_day": 0.14,
    "high_freq": false
   },
   {
@@ -734,6 +751,13 @@
   {
    "id": "prompt-free-channels-daily",
    "title": "提示词库免费通道每日收集",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "prompt-x-daily-collect",
+   "title": "推特擦边图片提示词每日收集",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -851,6 +875,13 @@
    "high_freq": true
   },
   {
+   "id": "social-api-weekly-audit",
+   "title": "社媒 API 路由台账周审计",
+   "cadence": "weekly",
+   "per_day": 0.14,
+   "high_freq": false
+  },
+  {
    "id": "telegram-daily-checkin",
    "title": "电报机器人每日签到",
    "cadence": "daily",
@@ -961,6 +992,7 @@
   "brainstorming",
   "browser_execution_surface_pin",
   "chat-no-ai-flavor",
+  "china-shopping-assistant",
   "chosen_model_no_substitution",
   "clarify_scope_before_acting",
   "cloudflare",
@@ -1006,6 +1038,7 @@
   "seek-vault-universal",
   "self-serve-gate",
   "side-chat-governance",
+  "social-api-router",
   "stagger_scheduled_wakeups",
   "ste_zh_fusion",
   "stuck_queue_zero_output_alarm",
@@ -1021,13 +1054,13 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 30360,
-   "mtime": "2026-12-27"
+   "bytes": 35573,
+   "mtime": "2026-12-28"
   },
   {
    "name": "SOUL.md",
-   "bytes": 2589,
-   "mtime": "2026-11-30"
+   "bytes": 2651,
+   "mtime": "2026-12-28"
   },
   {
    "name": "IDENTITY.md",
@@ -1041,18 +1074,18 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 21660,
-   "mtime": "2026-12-28"
+   "bytes": 24278,
+   "mtime": "2026-12-29"
   },
   {
    "name": "TOOLS.md",
    "bytes": 1588,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-28"
   }
  ],
  "memory": {
-  "memory_md_lines": 76,
-  "memory_files": 323,
+  "memory_md_lines": 83,
+  "memory_files": 325,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1073,6 +1106,7 @@
   "chatgpt-plus-codex",
   "clash-bot-72",
   "cue-manus-registration",
+  "devsky",
   "flexus-l-36",
   "goal",
   "goal-10",
@@ -1088,6 +1122,8 @@
   "goal-2",
   "goal-20",
   "goal-21",
+  "goal-22",
+  "goal-23",
   "goal-3",
   "goal-4",
   "goal-5",
