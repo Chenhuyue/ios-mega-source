@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29 09:21",
+ "generated_at": "2026-12-29 12:15",
  "counts": {
-  "spaces": 69,
-  "sidebar": 15,
+  "spaces": 70,
+  "sidebar": 16,
   "skills_custom": 69,
-  "crons": 89,
+  "crons": 90,
   "crons_high_freq": 24,
   "goals_dirs": 96
  },
@@ -68,6 +68,11 @@
    "name": "多AI群聊空间 · 公开快照",
    "slug": "duo-aiqun-liao-kong-jian-gong-kai-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "额度快照看板",
+   "slug": "e-du-kuai-zhao-kan-ban",
+   "placement": "sidebar"
   },
   {
    "name": "搁置与未完成总览",
@@ -446,6 +451,13 @@
    "cadence": "5m",
    "per_day": 288,
    "high_freq": true
+  },
+  {
+   "id": "board-sync-accept-followup-20261229",
+   "title": "看板同步验收与基线推进（12-29）",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
   },
   {
    "id": "capability-ledger-weekly-probe",
@@ -1074,7 +1086,7 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 24278,
+   "bytes": 25607,
    "mtime": "2026-12-29"
   },
   {
