@@ -394,6 +394,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-29"
+  },
+  {
+   "name": "额度快照看板",
+   "slug": "e-du-kuai-zhao-kan-ban",
+   "color": "#34D399",
+   "mark": "额度",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-29"
   }
  ]
 }
