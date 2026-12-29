@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-28 12:13",
+ "build": "2026-12-29 09:22",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-28",
+   "title": "初尝巧克力山",
+   "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-28_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-28_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-28_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-28_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-27",
    "title": "砂岩上的雕刻",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-21_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-21_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "title": "班夫的美景",
-   "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-20_1080x1920.jpg"
     ]
    }
   }
