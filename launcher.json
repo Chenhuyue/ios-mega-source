@@ -421,6 +421,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-30"
+  },
+  {
+   "name": "赛博伴侣·隔离版",
+   "slug": "sai-bo-ban-lu-ge-chi-ban",
+   "color": "#FBBF24",
+   "mark": "赛博",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-30"
   }
  ],
  "hidden_spaces": [
