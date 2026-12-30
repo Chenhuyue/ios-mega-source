@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -412,6 +412,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-29"
+  },
+  {
+   "name": "AI 灵魂控制台",
+   "slug": "ai-ling-hun-kong-zhi-tai",
+   "color": "#34D399",
+   "mark": "AI",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-30"
   }
  ],
  "hidden_spaces": [
