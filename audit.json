@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30 01:20",
+ "generated_at": "2026-12-30 04:14",
  "counts": {
-  "spaces": 71,
-  "sidebar": 16,
+  "spaces": 72,
+  "sidebar": 17,
   "skills_custom": 69,
-  "crons": 92,
-  "crons_high_freq": 25,
+  "crons": 79,
+  "crons_high_freq": 21,
   "goals_dirs": 98
  },
  "spaces": [
@@ -18,6 +18,11 @@
    "name": "3D 办公室 · 公开快照",
    "slug": "3d-ban-gong-shi-gong-kai-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "AI 灵魂控制台",
+   "slug": "ai-ling-hun-kong-zhi-tai",
+   "placement": "sidebar"
   },
   {
    "name": "API 与 AI 管理",
@@ -368,7 +373,7 @@
  "crons": [
   {
    "id": "amd-daily-exchange",
-   "title": "AMD积分每日兑换",
+   "title": "AMD每日签到",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -378,13 +383,6 @@
    "title": "反设限金丝雀：每日回扫设限断言违例",
    "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "antigravity-reset-watch",
-   "title": "Antigravity 全员额度重置盯哨",
-   "cadence": "2h",
-   "per_day": 12,
    "high_freq": false
   },
   {
@@ -458,6 +456,13 @@
    "high_freq": true
   },
   {
+   "id": "board-sync-accept-followup-20261230",
+   "title": "看板同步验收与基线推进（12-30）",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
    "id": "capability-ledger-weekly-probe",
    "title": "能力账本每周验活",
    "cadence": "weekly",
@@ -522,17 +527,17 @@
   },
   {
    "id": "deals-hourly-scan",
-   "title": "国内优惠汇聚巡检（每小时）",
-   "cadence": "1h",
-   "per_day": 24,
+   "title": "国内优惠汇聚巡检（每6小时全量+每小时探针）",
+   "cadence": "6h",
+   "per_day": 4,
    "high_freq": false
   },
   {
    "id": "devsky-queue-watch",
    "title": "Devsky 免费机排队盯哨",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
   },
   {
    "id": "dianzi-deals-daily-refresh",
@@ -563,20 +568,6 @@
    "high_freq": true
   },
   {
-   "id": "expiry-manager-daily-check",
-   "title": "到期总管每日检查（证件／会员／订阅）",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "fuckip-plan-monitor",
-   "title": "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
    "id": "gezhi-ledger-daily-refresh",
    "title": "搁置总览台账刷新",
    "cadence": "2h",
@@ -603,13 +594,6 @@
    "cadence": "12h",
    "per_day": 2,
    "high_freq": false
-  },
-  {
-   "id": "hghub-web-watchdog",
-   "title": "HGhub Web 服务自愈巡检",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
   },
   {
    "id": "huabu-tunnel-cycle",
@@ -689,13 +673,6 @@
    "high_freq": false
   },
   {
-   "id": "magpie-gz-patrol",
-   "title": "广州喜鹊巡逻（30分钟）",
-   "cadence": "30m",
-   "per_day": 48,
-   "high_freq": true
-  },
-  {
    "id": "manyou-tunnel-cycle",
    "title": "漫游办公室隧道保险循环",
    "cadence": "60s",
@@ -703,31 +680,10 @@
    "high_freq": true
   },
   {
-   "id": "muse-boost-price-watch",
-   "title": "Muse 助力 16688 最低价监控",
-   "cadence": "60m",
-   "per_day": 24,
-   "high_freq": false
-  },
-  {
    "id": "muse-ops-weekly-audit",
    "title": "三层钩子每周审计",
    "cadence": "weekly",
    "per_day": 0.14,
-   "high_freq": false
-  },
-  {
-   "id": "musepool-boost-hourly",
-   "title": "码池每小时加速",
-   "cadence": "1h",
-   "per_day": 24,
-   "high_freq": false
-  },
-  {
-   "id": "nanchong-weather-change-alert",
-   "title": "南充天气突变提醒（手册010落地）",
-   "cadence": "daily",
-   "per_day": 1,
    "high_freq": false
   },
   {
@@ -796,13 +752,6 @@
   {
    "id": "promptlib-daily-refresh",
    "title": "图片提示词库每日刷新",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "quota-gate-shadow-daily",
-   "title": "额度分饭影子账本（每日记账）",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -878,13 +827,6 @@
    "high_freq": true
   },
   {
-   "id": "simsalasim-launch-watch",
-   "title": "Simsalasim 上线盯哨",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
    "id": "skill-ledger-weekly",
    "title": "技能吃灰周巡查",
    "cadence": "weekly",
@@ -934,20 +876,6 @@
    "high_freq": true
   },
   {
-   "id": "tower-subscription-health-check",
-   "title": "塔台订阅每日健康与漂移检查",
-   "cadence": "daily",
-   "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "truejpeg-prompt-monitor",
-   "title": "TrueJPEG prompt 上新监控",
-   "cadence": "6h",
-   "per_day": 4,
-   "high_freq": false
-  },
-  {
    "id": "tupian-tunnel-cycle",
    "title": "图片提示词库隧道保险循环",
    "cadence": "60s",
@@ -981,20 +909,6 @@
    "cadence": "60s",
    "per_day": 1440,
    "high_freq": true
-  },
-  {
-   "id": "xhs-index-watch",
-   "title": "小红书指数（山寨版）热度盯哨",
-   "cadence": "6h",
-   "per_day": 4,
-   "high_freq": false
-  },
-  {
-   "id": "xianyu-hat-monitor",
-   "title": "闲鱼侧绣礼帽监控（低于120）",
-   "cadence": "60m",
-   "per_day": 24,
-   "high_freq": false
   },
   {
    "id": "xianyu-tunnel-cycle",
@@ -1085,8 +999,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 40232,
-   "mtime": "2026-12-29"
+   "bytes": 40614,
+   "mtime": "2026-12-30"
   },
   {
    "name": "SOUL.md",
@@ -1238,16 +1152,12 @@
    "AV 提取重验跑批",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
-   "Devsky 免费机排队盯哨",
    "薅羊毛隧道保险喊醒（30s）",
    "duo隧道保险喊醒（30s）",
-   "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
-   "HGhub Web 服务自愈巡检",
    "无限画布隧道保险循环",
    "iOS 签名工具箱隧道保险循环",
    "捡垃圾隧道保险喊醒（30s）",
    "VPS 监控看板隧道保险循环",
-   "广州喜鹊巡逻（30分钟）",
    "漫游办公室隧道保险循环",
    "3D办公室隧道循环",
    "Recent 拆解看板隧道保险循环",
