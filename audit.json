@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29 12:15",
+ "generated_at": "2026-12-30 01:20",
  "counts": {
-  "spaces": 70,
+  "spaces": 71,
   "sidebar": 16,
   "skills_custom": 69,
-  "crons": 90,
-  "crons_high_freq": 24,
-  "goals_dirs": 96
+  "crons": 92,
+  "crons_high_freq": 25,
+  "goals_dirs": 98
  },
  "spaces": [
   {
@@ -158,6 +158,11 @@
    "name": "煤球成长时间线",
    "slug": "mei-qiu-cheng-chang-shi-jian-xian",
    "placement": "sidebar"
+  },
+  {
+   "name": "煤球 OS",
+   "slug": "mei-qiu-os",
+   "placement": "library"
   },
   {
    "name": "煤球 rig 原型",
@@ -453,13 +458,6 @@
    "high_freq": true
   },
   {
-   "id": "board-sync-accept-followup-20261229",
-   "title": "看板同步验收与基线推进（12-29）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "capability-ledger-weekly-probe",
    "title": "能力账本每周验活",
    "cadence": "weekly",
@@ -475,7 +473,7 @@
   },
   {
    "id": "chat-title-daily-tidy",
-   "title": "对话标题每日智能整理",
+   "title": "对话标题每周审计（被动触发为主）",
    "cadence": "weekly",
    "per_day": 0.14,
    "high_freq": false
@@ -532,9 +530,9 @@
   {
    "id": "devsky-queue-watch",
    "title": "Devsky 免费机排队盯哨",
-   "cadence": "6h",
-   "per_day": 4,
-   "high_freq": false
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
   },
   {
    "id": "dianzi-deals-daily-refresh",
@@ -590,6 +588,13 @@
    "title": "自动抽奖每日报名",
    "cadence": "daily",
    "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "google-student-invite-check-20261231",
+   "title": "复核 Google 学生免费延期邀请",
+   "cadence": "runonce",
+   "per_day": 0,
    "high_freq": false
   },
   {
@@ -665,6 +670,20 @@
   {
    "id": "launcher-audit-daily-refresh",
    "title": "空间启动器自查数据每日刷新",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "launcher-list-reconcile-1307",
+   "title": "启动器名单轻量对账（午间）",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "launcher-list-reconcile-2107",
+   "title": "启动器名单轻量对账（晚间）",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -1066,8 +1085,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 35573,
-   "mtime": "2026-12-28"
+   "bytes": 40232,
+   "mtime": "2026-12-29"
   },
   {
    "name": "SOUL.md",
@@ -1077,7 +1096,7 @@
   {
    "name": "IDENTITY.md",
    "bytes": 255,
-   "mtime": "2026-12-12"
+   "mtime": "2026-12-11"
   },
   {
    "name": "USER.md",
@@ -1086,7 +1105,7 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 25607,
+   "bytes": 36689,
    "mtime": "2026-12-29"
   },
   {
@@ -1096,8 +1115,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 83,
-  "memory_files": 325,
+  "memory_md_lines": 91,
+  "memory_files": 327,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1143,6 +1162,7 @@
   "goal-7",
   "goal-8",
   "goal-9",
+  "google",
   "google-ai-pro",
   "gpt-codex",
   "grok-x",
@@ -1172,6 +1192,7 @@
   "muse-skills",
   "n1",
   "nodaroo",
+  "pachat",
   "parallel-mcp",
   "polymarket-bug",
   "public-board-mapping-and-tunnel-exposure",
@@ -1217,6 +1238,7 @@
    "AV 提取重验跑批",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
+   "Devsky 免费机排队盯哨",
    "薅羊毛隧道保险喊醒（30s）",
    "duo隧道保险喊醒（30s）",
    "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
