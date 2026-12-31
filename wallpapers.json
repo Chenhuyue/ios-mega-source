@@ -1,8 +1,28 @@
 {
  "source": "bing",
- "build": "2026-12-30 12:14",
+ "build": "2026-12-31 09:21",
  "days": 8,
  "wallpapers": [
+  {
+   "date": "2026-12-30",
+   "title": "再见，2026！",
+   "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+   "local": true,
+   "urls": {
+    "landscape": [
+     "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg",
+     "https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-30_1920x1080.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-30_1920x1080.jpg"
+    ],
+    "portrait": [
+     "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1080x1920.jpg",
+     "https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1080x1920.jpg",
+     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-30_1080x1920.jpg",
+     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-30_1080x1920.jpg"
+    ]
+   }
+  },
   {
    "date": "2026-12-29",
    "title": "云端堡垒",
@@ -140,26 +160,6 @@
      "https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1080x1920.jpg",
      "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-23_1080x1920.jpg",
      "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-23_1080x1920.jpg"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "title": "披上璀璨灯饰",
-   "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
-   "local": true,
-   "urls": {
-    "landscape": [
-     "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg",
-     "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-22_1920x1080.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-22_1920x1080.jpg"
-    ],
-    "portrait": [
-     "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1080x1920.jpg",
-     "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1080x1920.jpg",
-     "https://fastly.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-22_1080x1920.jpg",
-     "https://cdn.jsdelivr.net/gh/Chenhuyue/ios-mega-source@main/img/2026-12-22_1080x1920.jpg"
     ]
    }
   }
