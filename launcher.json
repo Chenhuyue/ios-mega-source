@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -430,6 +430,15 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-30"
+  },
+  {
+   "name": "胸部物理玩具",
+   "slug": "xiong-bu-wu-li-wan-ju-3",
+   "color": "#6366F1",
+   "mark": "胸部",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2026-12-31"
   }
  ],
  "hidden_spaces": [
