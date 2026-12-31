@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30 04:14",
+ "generated_at": "2026-12-31 01:21",
  "counts": {
-  "spaces": 72,
-  "sidebar": 17,
-  "skills_custom": 69,
-  "crons": 79,
+  "spaces": 73,
+  "sidebar": 18,
+  "skills_custom": 71,
+  "crons": 83,
   "crons_high_freq": 21,
   "goals_dirs": 98
  },
@@ -213,6 +213,11 @@
    "name": "Recent 案例拆解看板 · 公开快照",
    "slug": "recent-an-li-chai-jie-kan-ban-gong-kai-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "赛博伴侣·隔离版",
+   "slug": "sai-bo-ban-lu-ge-chi-ban",
+   "placement": "sidebar"
   },
   {
    "name": "网名雷达",
@@ -456,13 +461,6 @@
    "high_freq": true
   },
   {
-   "id": "board-sync-accept-followup-20261230",
-   "title": "看板同步验收与基线推进（12-30）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "capability-ledger-weekly-probe",
    "title": "能力账本每周验活",
    "cadence": "weekly",
@@ -496,6 +494,20 @@
    "cadence": "60s",
    "per_day": 1440,
    "high_freq": true
+  },
+  {
+   "id": "companion-backup-daily",
+   "title": "赛博伴侣每日加密备份到 Google Drive",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "companion-proactive-scheduler",
+   "title": "赛博伴侣主动联系总调度(默认关空转)",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
   },
   {
    "id": "daily-podcast-mix",
@@ -678,6 +690,20 @@
    "cadence": "60s",
    "per_day": 1440,
    "high_freq": true
+  },
+  {
+   "id": "meiqiu-unbound-daily-icon",
+   "title": "煤球无缚系统每日图标汇报",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "muse-ops-daily-selfcheck",
+   "title": "每日自检图反馈",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
   },
   {
    "id": "muse-ops-weekly-audit",
@@ -876,6 +902,13 @@
    "high_freq": true
   },
   {
+   "id": "tower-airport-weekly-refresh",
+   "title": "塔台机场订阅每周自动刷新",
+   "cadence": "weekly",
+   "per_day": 0.14,
+   "high_freq": false
+  },
+  {
    "id": "tupian-tunnel-cycle",
    "title": "图片提示词库隧道保险循环",
    "cadence": "60s",
@@ -899,7 +932,7 @@
   {
    "id": "vps-candidates-sync-30m",
    "title": "VPS 候选套餐同步",
-   "cadence": "60m",
+   "cadence": "1h",
    "per_day": 24,
    "high_freq": false
   },
@@ -926,6 +959,7 @@
   }
  ],
  "skills_custom": [
+  "adult-voice-sfx",
   "algorithm-scout",
   "anti-reflex-refusal",
   "anti-self-limit",
@@ -990,6 +1024,7 @@
   "telegram-resource-search",
   "threejs-scene",
   "user_account_quota_use",
+  "voice-ear",
   "web_fetch",
   "workers-best-practices",
   "wrangler",
@@ -999,7 +1034,7 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 40614,
+   "bytes": 42528,
    "mtime": "2026-12-30"
   },
   {
@@ -1014,13 +1049,13 @@
   },
   {
    "name": "USER.md",
-   "bytes": 507,
-   "mtime": "2026-12-12"
+   "bytes": 521,
+   "mtime": "2026-12-30"
   },
   {
    "name": "MEMORY.md",
-   "bytes": 36689,
-   "mtime": "2026-12-29"
+   "bytes": 35669,
+   "mtime": "2026-12-30"
   },
   {
    "name": "TOOLS.md",
@@ -1029,8 +1064,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 91,
-  "memory_files": 327,
+  "memory_md_lines": 107,
+  "memory_files": 333,
   "people_files": 157
  },
  "goals_dirs": [
