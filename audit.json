@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31 01:21",
+ "generated_at": "2026-12-31 04:16",
  "counts": {
-  "spaces": 73,
-  "sidebar": 18,
-  "skills_custom": 71,
-  "crons": 83,
-  "crons_high_freq": 21,
+  "spaces": 74,
+  "sidebar": 19,
+  "skills_custom": 72,
+  "crons": 118,
+  "crons_high_freq": 40,
   "goals_dirs": 98
  },
  "spaces": [
@@ -340,6 +340,11 @@
    "placement": "library"
   },
   {
+   "name": "胸部物理玩具",
+   "slug": "xiong-bu-wu-li-wan-ju-3",
+   "placement": "sidebar"
+  },
+  {
    "name": "预告标记对照样张",
    "slug": "yu-gao-biao-ji-dui-zhao-yang-zhang",
    "placement": "library"
@@ -377,6 +382,13 @@
  ],
  "crons": [
   {
+   "id": "akile-market-monitor",
+   "title": "Akile 交易市场监控（性价比／移动／IP干净）",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
    "id": "amd-daily-exchange",
    "title": "AMD每日签到",
    "cadence": "daily",
@@ -391,8 +403,15 @@
    "high_freq": false
   },
   {
+   "id": "antigravity-reset-watch",
+   "title": "Antigravity 全员额度重置盯哨",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
    "id": "api-ai-weekly-refresh",
-   "title": "API与AI管理每周刷新",
+   "title": "api-ai-weekly-refresh",
    "cadence": "weekly",
    "per_day": 0.14,
    "high_freq": false
@@ -400,8 +419,8 @@
   {
    "id": "apiassets-tunnel-cycle",
    "title": "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -440,25 +459,60 @@
    "high_freq": false
   },
   {
+   "id": "av-pipeline-heartbeat",
+   "title": "AV 管线心跳播报（结算后停）",
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
+  },
+  {
    "id": "av-reco-daily-refresh",
-   "title": "AV推荐每日刷新",
+   "title": "av-reco-daily-refresh",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
   },
   {
    "id": "av-reco-weekly-deep",
-   "title": "AV推荐每周深挖",
+   "title": "av-reco-weekly-deep",
    "cadence": "weekly",
    "per_day": 0.14,
    "high_freq": false
   },
   {
    "id": "av-reverify-batch",
-   "title": "AV 提取重验跑批",
-   "cadence": "5m",
-   "per_day": 288,
+   "title": "av-reverify-batch",
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
+  },
+  {
+   "id": "av-tunnel-cycle",
+   "title": "AV 板隧道恢复岗（喊醒 tunnelcycle）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "board-sync-accept-followup-20261231",
+   "title": "看板同步验收与基线推进（12-31）",
+   "cadence": "runonce",
+   "per_day": 0,
+   "high_freq": false
+  },
+  {
+   "id": "board-sync-event-dispatch",
+   "title": "看板同步事件调度（变化后自动触发受影响看板）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "board-sync-reconcile-daily",
+   "title": "看板自动发现对账（新增聊天／空间／技能自动登记）",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
   },
   {
    "id": "capability-ledger-weekly-probe",
@@ -468,7 +522,7 @@
    "high_freq": false
   },
   {
-   "id": "capcut-credits-check",
+   "id": "capcut-credits-check-jan5",
    "title": "复核 CapCut 30000 积分到账",
    "cadence": "runonce",
    "per_day": 0,
@@ -484,15 +538,22 @@
   {
    "id": "chongwu-tunnel-cycle",
    "title": "宠物房隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "chutu-tunnel-cycle",
    "title": "云电脑出图台隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "clouds666-market-monitor",
+   "title": "六六云二手市场监控（性价比／移动／IP干净）",
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -540,8 +601,8 @@
   {
    "id": "deals-hourly-scan",
    "title": "国内优惠汇聚巡检（每6小时全量+每小时探针）",
-   "cadence": "6h",
-   "per_day": 4,
+   "cadence": "2h",
+   "per_day": 12,
    "high_freq": false
   },
   {
@@ -553,7 +614,7 @@
   },
   {
    "id": "dianzi-deals-daily-refresh",
-   "title": "电子产品好价刷新",
+   "title": "dianzi-deals-daily-refresh",
    "cadence": "2h",
    "per_day": 12,
    "high_freq": false
@@ -561,8 +622,8 @@
   {
    "id": "dianzi-tunnel-cycle",
    "title": "薅羊毛隧道保险喊醒（30s）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -575,13 +636,41 @@
   {
    "id": "duo-tunnel-cycle",
    "title": "duo隧道保险喊醒（30s）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "expiry-manager-daily-check",
+   "title": "到期总管每日检查（证件／会员／订阅）",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "fixed-egress-mihomo-watchdog",
+   "title": "固定出口看门狗（mihomo 自愈）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "fixed-egress-watchdog",
+   "title": "固定出口巡检（西雅图 VPS）",
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
+  },
+  {
+   "id": "fuckip-plan-monitor",
+   "title": "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
+   "cadence": "30m",
+   "per_day": 48,
    "high_freq": true
   },
   {
    "id": "gezhi-ledger-daily-refresh",
-   "title": "搁置总览台账刷新",
+   "title": "gezhi-ledger-daily-refresh",
    "cadence": "2h",
    "per_day": 12,
    "high_freq": false
@@ -603,34 +692,76 @@
   {
    "id": "gpt-codex-reset-watch",
    "title": "GPT/Codex 全员额度重置盯哨",
-   "cadence": "12h",
-   "per_day": 2,
+   "cadence": "2h",
+   "per_day": 12,
    "high_freq": false
+  },
+  {
+   "id": "gullix-direct-selfheal",
+   "title": "Gullix 直管自愈（换机恢复）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "hermes-ios-beta-watch",
+   "title": "Hermes iOS TestFlight 开放盯哨",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "hghub-cache-warmer",
+   "title": "HGhub 看板缓存预热（feed／封面／清单）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "hghub-web-watchdog",
+   "title": "HGhub Web 服务自愈巡检",
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
+  },
+  {
+   "id": "hk-cmin2-probe",
+   "title": "自建节点探针（断网提醒）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "homelab-board-data-push",
+   "title": "家底图活数据自动推送",
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
   },
   {
    "id": "huabu-tunnel-cycle",
    "title": "无限画布隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "invite-quota-change-alert",
    "title": "邀请额度变化提醒",
-   "cadence": "12h",
-   "per_day": 2,
+   "cadence": "2h",
+   "per_day": 12,
    "high_freq": false
   },
   {
    "id": "ios-signing-sources-daily-probe",
-   "title": "iOS软件源每日探活",
+   "title": "ios-signing-sources-daily-probe",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
   },
   {
    "id": "ios-signing-sources-weekly-recheck",
-   "title": "iOS软件源每周复检",
+   "title": "ios-signing-sources-weekly-recheck",
    "cadence": "weekly",
    "per_day": 0.14,
    "high_freq": false
@@ -638,27 +769,27 @@
   {
    "id": "iossign-tunnel-cycle",
    "title": "iOS 签名工具箱隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "jian-tunnel-cycle",
    "title": "捡垃圾隧道保险喊醒（30s）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "jiankong-tunnel-cycle",
    "title": "VPS 监控看板隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "jianlaji-intel-daily-refresh",
-   "title": "捡垃圾情报站刷新",
+   "title": "jianlaji-intel-daily-refresh",
    "cadence": "2h",
    "per_day": 12,
    "high_freq": false
@@ -685,10 +816,24 @@
    "high_freq": false
   },
   {
+   "id": "lazycat-plan-monitor",
+   "title": "懒猫云套餐监控（家宽／移动高速／性价比）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "magpie-gz-patrol",
+   "title": "广州喜鹊巡逻（30分钟）",
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
+  },
+  {
    "id": "manyou-tunnel-cycle",
    "title": "漫游办公室隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -696,6 +841,13 @@
    "title": "煤球无缚系统每日图标汇报",
    "cadence": "daily",
    "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "muse-boost-price-watch",
+   "title": "Muse 助力 16688 最低价监控",
+   "cadence": "1h",
+   "per_day": 24,
    "high_freq": false
   },
   {
@@ -713,6 +865,34 @@
    "high_freq": false
   },
   {
+   "id": "muse-usage-gist-push",
+   "title": "Muse 用量 Gist 推送（每15分钟）",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "museboost-daily-use",
+   "title": "MuseBoost 每日用一次助力次数",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "musepool-boost-hourly",
+   "title": "码池每小时加速",
+   "cadence": "1h",
+   "per_day": 24,
+   "high_freq": false
+  },
+  {
+   "id": "nanchong-weather-change-alert",
+   "title": "南充天气突变提醒（手册010落地）",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
    "id": "nsfw-baseline-canary",
    "title": "NSFW 口径金丝雀：每日回扫翻覆违例",
    "cadence": "daily",
@@ -721,23 +901,30 @@
   },
   {
    "id": "office-daily-refresh",
-   "title": "3D办公室每日同步",
+   "title": "office-daily-refresh",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
   },
   {
    "id": "office3d-tunnel-cycle",
-   "title": "3D办公室隧道循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "title": "office3d-tunnel-cycle",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
+   "id": "pachat-inbox-watch",
+   "title": "Pachat inbox watch",
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "pirten-levelup-care",
    "title": "Pirten 升档养护",
-   "cadence": "12h",
-   "per_day": 2,
+   "cadence": "2h",
+   "per_day": 12,
    "high_freq": false
   },
   {
@@ -749,7 +936,7 @@
   },
   {
    "id": "polymarket-board-refresh-2h",
-   "title": "Polymarket 看板每 2 小时刷新",
+   "title": "polymarket-board-refresh-2h",
    "cadence": "2h",
    "per_day": 12,
    "high_freq": false
@@ -777,7 +964,14 @@
   },
   {
    "id": "promptlib-daily-refresh",
-   "title": "图片提示词库每日刷新",
+   "title": "promptlib-daily-refresh",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "quota-gate-shadow-daily",
+   "title": "额度分饭影子账本（每日记账）",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -797,6 +991,13 @@
    "high_freq": false
   },
   {
+   "id": "racknerd-round-watch",
+   "title": "RackNerd 黑五免费 VPS 新轮次盯哨",
+   "cadence": "15m",
+   "per_day": 96,
+   "high_freq": true
+  },
+  {
    "id": "radar-daily-picks",
    "title": "资源雷达每日精选筛分",
    "cadence": "daily",
@@ -805,7 +1006,7 @@
   },
   {
    "id": "recent-cases-daily-refresh",
-   "title": "Recent案例库每日刷新",
+   "title": "recent-cases-daily-refresh",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -813,15 +1014,15 @@
   {
    "id": "recent-tunnel-cycle",
    "title": "Recent 拆解看板隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "resident-weight-monthly",
    "title": "常驻层每月称重（防反弹）",
-   "cadence": "monthly",
-   "per_day": 0.03,
+   "cadence": "weekly",
+   "per_day": 0.14,
    "high_freq": false
   },
   {
@@ -833,14 +1034,14 @@
   },
   {
    "id": "roaming-office-daily-refresh",
-   "title": "漫游办公室每日刷新",
+   "title": "roaming-office-daily-refresh",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
   },
   {
    "id": "sherlock-kan-ban-daily-status",
-   "title": "网名雷达每日状态",
+   "title": "sherlock-kan-ban-daily-status",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -848,9 +1049,16 @@
   {
    "id": "sherlock-tunnel-cycle",
    "title": "网名雷达隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
+  },
+  {
+   "id": "simsalasim-launch-watch",
+   "title": "Simsalasim 上线盯哨",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
   },
   {
    "id": "skill-ledger-weekly",
@@ -861,7 +1069,7 @@
   },
   {
    "id": "skills-manager-daily-refresh",
-   "title": "Skills 管理器每日刷新",
+   "title": "skills-manager-daily-refresh",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -869,8 +1077,8 @@
   {
    "id": "skills-tunnel-cycle",
    "title": "技能管理器隧道保险（tunnelcycle 30 秒直调，待原板动作上线后启用）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -889,7 +1097,7 @@
   },
   {
    "id": "telegram-kan-ban-refresh-daily",
-   "title": "Telegram 看板每日刷新",
+   "title": "telegram-kan-ban-refresh-daily",
    "cadence": "daily",
    "per_day": 1,
    "high_freq": false
@@ -897,8 +1105,8 @@
   {
    "id": "telegram-tunnel-cycle",
    "title": "Telegram 管理看板隧道保险喊醒（30s）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -909,10 +1117,24 @@
    "high_freq": false
   },
   {
+   "id": "tower-subscription-health-check",
+   "title": "塔台订阅每日健康与漂移检查",
+   "cadence": "daily",
+   "per_day": 1,
+   "high_freq": false
+  },
+  {
+   "id": "truejpeg-prompt-monitor",
+   "title": "TrueJPEG prompt 上新监控",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
    "id": "tupian-tunnel-cycle",
    "title": "图片提示词库隧道保险循环",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
@@ -924,14 +1146,21 @@
   },
   {
    "id": "vps-assets-live-sync",
-   "title": "VPS 资产实时同步",
+   "title": "vps-assets-live-sync",
+   "cadence": "30m",
+   "per_day": 48,
+   "high_freq": true
+  },
+  {
+   "id": "vps-board-sync",
+   "title": "vps-board-sync",
    "cadence": "30m",
    "per_day": 48,
    "high_freq": true
   },
   {
    "id": "vps-candidates-sync-30m",
-   "title": "VPS 候选套餐同步",
+   "title": "vps-candidates-sync-30m",
    "cadence": "1h",
    "per_day": 24,
    "high_freq": false
@@ -939,22 +1168,43 @@
   {
    "id": "vpsassets-tunnel-cycle",
    "title": "VPS 资产台账信箱隧道循环（保险，先禁用待协调者启用）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
+  },
+  {
+   "id": "xhs-index-watch",
+   "title": "小红书指数（山寨版）热度盯哨",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
+  },
+  {
+   "id": "xianyu-hat-monitor",
+   "title": "闲鱼侧绣礼帽监控（低于120）",
+   "cadence": "1h",
+   "per_day": 24,
+   "high_freq": false
+  },
+  {
+   "id": "xianyu-thinksmart-monitor",
+   "title": "闲鱼 ThinkSmart View 监控（个人闲置·150左右）",
+   "cadence": "2h",
+   "per_day": 12,
+   "high_freq": false
   },
   {
    "id": "xianyu-tunnel-cycle",
    "title": "闲鱼隧道保险喊醒（30s）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   },
   {
    "id": "ziwei-tunnel-cycle",
    "title": "自慰记录信箱隧道循环（保险）",
-   "cadence": "60s",
-   "per_day": 1440,
+   "cadence": "15m",
+   "per_day": 96,
    "high_freq": true
   }
  ],
@@ -985,11 +1235,11 @@
   "douyin-share-dl",
   "flyai",
   "generative-ui",
-  "grok_x_search",
   "identity_gated_task_handoff",
   "img2threejs",
   "local-turnstile-route",
   "media-image",
+  "media-system",
   "memory_scene_split",
   "monitor_alert_dedup",
   "motion-design",
@@ -1025,6 +1275,7 @@
   "threejs-scene",
   "user_account_quota_use",
   "voice-ear",
+  "voice-system",
   "web_fetch",
   "workers-best-practices",
   "wrangler",
@@ -1184,23 +1435,42 @@
  "flags": {
   "high_freq_crons": [
    "API 与 AI 管理信箱隧道循环（保险，先禁用待协调者启用）",
-   "AV 提取重验跑批",
+   "AV 管线心跳播报（结算后停）",
+   "av-reverify-batch",
+   "AV 板隧道恢复岗（喊醒 tunnelcycle）",
+   "看板同步事件调度（变化后自动触发受影响看板）",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
+   "六六云二手市场监控（性价比／移动／IP干净）",
    "薅羊毛隧道保险喊醒（30s）",
    "duo隧道保险喊醒（30s）",
+   "固定出口看门狗（mihomo 自愈）",
+   "固定出口巡检（西雅图 VPS）",
+   "市场监控合并（独角鲸／六六云／懒猫云，30分钟）",
+   "Gullix 直管自愈（换机恢复）",
+   "Hermes iOS TestFlight 开放盯哨",
+   "HGhub 看板缓存预热（feed／封面／清单）",
+   "HGhub Web 服务自愈巡检",
+   "自建节点探针（断网提醒）",
+   "家底图活数据自动推送",
    "无限画布隧道保险循环",
    "iOS 签名工具箱隧道保险循环",
    "捡垃圾隧道保险喊醒（30s）",
    "VPS 监控看板隧道保险循环",
+   "懒猫云套餐监控（家宽／移动高速／性价比）",
+   "广州喜鹊巡逻（30分钟）",
    "漫游办公室隧道保险循环",
-   "3D办公室隧道循环",
+   "Muse 用量 Gist 推送（每15分钟）",
+   "office3d-tunnel-cycle",
+   "Pachat inbox watch",
+   "RackNerd 黑五免费 VPS 新轮次盯哨",
    "Recent 拆解看板隧道保险循环",
    "网名雷达隧道保险循环",
    "技能管理器隧道保险（tunnelcycle 30 秒直调，待原板动作上线后启用）",
    "Telegram 管理看板隧道保险喊醒（30s）",
    "图片提示词库隧道保险循环",
-   "VPS 资产实时同步",
+   "vps-assets-live-sync",
+   "vps-board-sync",
    "VPS 资产台账信箱隧道循环（保险，先禁用待协调者启用）",
    "闲鱼隧道保险喊醒（30s）",
    "自慰记录信箱隧道循环（保险）"
