@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "spaces": [
   {
    "name": "VPS 总台",
@@ -439,6 +439,24 @@
    "cat": "日常总台",
    "fav": false,
    "added": "2026-12-31"
+  },
+  {
+   "name": "玻璃卡动效 Demo",
+   "slug": "bo-li-qia-dong-xiao-demo",
+   "color": "#84CC16",
+   "mark": "玻璃",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Yura 声のシミュレーター",
+   "slug": "yura-sheng-nosimiyureta-xrm7cxi7kxrfjd",
+   "color": "#818CF8",
+   "mark": "Yu",
+   "cat": "日常总台",
+   "fav": false,
+   "added": "2027-01-01"
   }
  ],
  "hidden_spaces": [
