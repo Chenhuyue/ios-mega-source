@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01 01:21",
+ "generated_at": "2027-01-02 01:20",
  "counts": {
-  "spaces": 74,
-  "sidebar": 19,
-  "skills_custom": 73,
-  "crons": 119,
-  "crons_high_freq": 40,
+  "spaces": 76,
+  "sidebar": 21,
+  "skills_custom": 74,
+  "crons": 117,
+  "crons_high_freq": 39,
   "goals_dirs": 98
  },
  "spaces": [
@@ -48,6 +48,11 @@
    "name": "AV 个性化推荐 · 私有快照",
    "slug": "av-ge-xing-hua-tui-jian-si-you-kuai-zhao",
    "placement": "library"
+  },
+  {
+   "name": "玻璃卡动效 Demo",
+   "slug": "bo-li-qia-dong-xiao-demo",
+   "placement": "sidebar"
   },
   {
    "name": "产品体验词表 · 学习版",
@@ -365,6 +370,11 @@
    "placement": "library"
   },
   {
+   "name": "Yura 声のシミュレーター",
+   "slug": "yura-sheng-nosimiyureta-xrm7cxi7kxrfjd",
+   "placement": "sidebar"
+  },
+  {
    "name": "找源技术调研",
    "slug": "zhao-yuan-ji-shu-diao-yan",
    "placement": "library"
@@ -496,22 +506,15 @@
   {
    "id": "board-sync-event-dispatch",
    "title": "看板同步事件调度（变化后自动触发受影响看板）",
-   "cadence": "15m",
-   "per_day": 96,
-   "high_freq": true
+   "cadence": "1h",
+   "per_day": 24,
+   "high_freq": false
   },
   {
    "id": "board-sync-reconcile-daily",
    "title": "看板自动发现对账（新增聊天／空间／技能自动登记）",
    "cadence": "daily",
    "per_day": 1,
-   "high_freq": false
-  },
-  {
-   "id": "board-sync-skills-accept-20270101",
-   "title": "技能基线验收收口（01-01）",
-   "cadence": "runonce",
-   "per_day": 0,
    "high_freq": false
   },
   {
@@ -690,13 +693,6 @@
    "high_freq": false
   },
   {
-   "id": "gpt-codex-reset-landing-check-20270101",
-   "title": "GPT/Codex 第六次重置落地确认（1月1日下午）",
-   "cadence": "runonce",
-   "per_day": 0,
-   "high_freq": false
-  },
-  {
    "id": "gpt-codex-reset-watch",
    "title": "GPT/Codex 全员额度重置盯哨",
    "cadence": "12h",
@@ -853,7 +849,7 @@
   {
    "id": "muse-boost-price-watch",
    "title": "Muse 助力 16688 最低价监控",
-   "cadence": "1h",
+   "cadence": "60m",
    "per_day": 24,
    "high_freq": false
   },
@@ -1168,7 +1164,7 @@
   {
    "id": "vps-candidates-sync-30m",
    "title": "vps-candidates-sync-30m",
-   "cadence": "1h",
+   "cadence": "60m",
    "per_day": 24,
    "high_freq": false
   },
@@ -1189,7 +1185,7 @@
   {
    "id": "xianyu-hat-monitor",
    "title": "闲鱼侧绣礼帽监控（低于120）",
-   "cadence": "1h",
+   "cadence": "60m",
    "per_day": 24,
    "high_freq": false
   },
@@ -1261,6 +1257,7 @@
   "nsfw-video-probe",
   "oil-ui",
   "pixel-worlds",
+  "playbook-router",
   "pose-to-video-prompt",
   "prices_in_rmb_currency_check",
   "quark-nfd-trial",
@@ -1293,8 +1290,8 @@
  "system_files": [
   {
    "name": "AGENTS.md",
-   "bytes": 42528,
-   "mtime": "2026-12-30"
+   "bytes": 18707,
+   "mtime": "2027-01-01"
   },
   {
    "name": "SOUL.md",
@@ -1313,8 +1310,8 @@
   },
   {
    "name": "MEMORY.md",
-   "bytes": 44795,
-   "mtime": "2026-12-31"
+   "bytes": 31411,
+   "mtime": "2027-01-01"
   },
   {
    "name": "TOOLS.md",
@@ -1323,8 +1320,8 @@
   }
  ],
  "memory": {
-  "memory_md_lines": 111,
-  "memory_files": 335,
+  "memory_md_lines": 113,
+  "memory_files": 340,
   "people_files": 157
  },
  "goals_dirs": [
@@ -1446,7 +1443,6 @@
    "AV 管线心跳播报（结算后停）",
    "av-reverify-batch",
    "AV 板隧道恢复岗（喊醒 tunnelcycle）",
-   "看板同步事件调度（变化后自动触发受影响看板）",
    "宠物房隧道保险循环",
    "云电脑出图台隧道保险循环",
    "六六云二手市场监控（性价比／移动／IP干净）",
